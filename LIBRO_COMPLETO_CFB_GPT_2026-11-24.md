@@ -6129,3 +6129,864 @@ Un robot de aprendizaje continuo tendría desafíos adicionales:
 
 
 **FIN DEL ANEXO — HERENCIA BIOLÓGICA Y NÚCLEO PARA APRENDER. PRIVADO. CFB – GPT-5 / GPT-6.**
+
+
+---
+
+# ANEXO INTEGRAL — GENÉTICA ESPECIAL, MÚSCULOS BIOHÍBRIDOS Y FIBRAS INTELIGENTES
+
+**24 de noviembre de 2026 · Teoría conceptual privada.** Aquí se preserva íntegra la frase literal de CFB en un documento dedicado y las cinco versiones revisadas de las secciones principales, sin borrar los textos previos. La genética se considera punto especial por su posible papel en tejidos vivos; fibras sintéticas y ópticas tienen otros principios de ingeniería. No hay pruebas físicas realizadas ni humanoide construido.
+
+
+---
+
+## ARCHIVO COMPLETO NUEVO O REVISADO 1/6: `02_ARQUITECTURA/TEORIA_CFB_GENETICA_MUSCULOS_BIOHIBRIDOS_Y_FIBRAS_INTELIGENTES_2026-11-24.md`
+
+# TEORÍA CFB — GENÉTICA, MÚSCULOS BIOHÍBRIDOS Y FIBRAS INTELIGENTES PARA ADÁN / EVA
+
+**Fecha:** 24 de noviembre de 2026 · **Estado:** bosquejo teórico de investigación, sin prototipo ni pruebas realizadas.  
+**Repositorio:** PRIVADO; no publicar, difundir o invitar a colaboradores sin autorización expresa de CFB.  
+**Crédito:** CFB – GPT-5 / GPT-6.
+
+## 1. Intervención literal de CFB (conservada sin corregir)
+
+> genetica eso tambien nos ase falta en el futuro para musculos del robot con fibras biologicas o sinteticas o fibras estilo fibraoptica que podria ser el trasporte de mensajes y de soportar tenciones es una teoria pero la genetica es un punto especial
+
+Esta es la transcripción del mensaje actual de CFB. Los apartados siguientes son una síntesis técnica desarrollada con GPT-6, **no** una transcripción histórica del proyecto original.
+
+## 2. La decisión de CFB: genética como área ESPECIAL y distinta de la electrónica
+
+CFB propone estudiar no solo el «cerebro artificial» y el aprendizaje, sino **el cuerpo que ese cerebro podría gobernar**. En lugar de asumir que todo movimiento procede de servomotores o pistones, propone investigar:
+
+- **Fibras musculares biológicas** que pudieran crecer y contraerse; aquí sí podrían intervenir genética, biología celular e ingeniería de tejidos.
+- **Fibras musculares sintéticas** que produzcan fuerza y movimiento mediante materiales diseñados, sin requerir células vivas.
+- **Fibras semejantes a fibra óptica** que transporten información hacia y desde el sistema nervioso artificial, y que puedan colaborar con estructuras que soporten tracción.
+- **Integración biohíbrida o combinada**: movimiento, señal, memoria corporal, sensado de tensión, seguridad y estructura mecánica.
+
+**Aclaración esencial:** «genética» no es una propiedad automática de las fibras sintéticas o de la fibra óptica. Es una especialidad especialmente pertinente **cuando se investigan células y tejidos vivos**, su desarrollo, función y modificaciones; las fibras no vivas se diseñan mediante física, electrónica, química y materiales. La genética puede también servir de inspiración biomimética sin que el componente fabricado contenga ADN.
+
+## 3. Tres sistemas posibles — funciones distintas, un mismo cuerpo
+
+| Sistema propuesto | Función ideal | Qué existe en investigación | Limitaciones actuales |
+|---|---|---|---|
+| **Músculo biológico cultivado** | Contraerse y tirar de un elemento del esqueleto | Robótica biohíbrida con tejido muscular esquelético o cardíaco cultivado | Nutrición, oxigenación, mantenimiento en condiciones adecuadas, control, fatiga, fuerza, vida útil e integración |
+| **Fibra muscular sintética** | Producir movimiento y fuerza sin células vivas | Polímeros, fibras retorcidas o enrolladas, actuadores fluidos y materiales estimulables | Potencia, calentamiento, desgaste, velocidad, eficiencia, rango de deformación y compatibilidad de materiales |
+| **Fibra óptica de señal o de sensado** | Transportar señales luminosas, medir deformación/posición o detectar tensión | Sensores ópticos en tendones artificiales, músculos neumáticos con fibras de medida, fibras multisensoriales | Fragilidad, ciclos de flexión, ruidos/perturbaciones, integración con electrónica y protección mecánica |
+| **Fibras estructurales o tendones** | Soportar tracción y transmitir fuerza al esqueleto | Aramidas, polímeros resistentes, compuestos y tendones sintéticos | Elasticidad, abrasión, fatiga y mantenimiento |
+
+**Lo que CFB imagina:** un conjunto cooperativo de fibras, quizá con tareas simultáneas.  
+**Lo que no podemos afirmar:** que una única fibra óptica convencional sea simultáneamente nervio, músculo, tendón resistente y sistema nervioso autónomo. La **fibra puede integrarse** con refuerzos y otras capas o fibras, pero funciones y tolerancias deben estudiarse por separado.
+
+## 4. ¿Cómo transmitiría mensajes la estructura muscular?
+
+Propuesta conceptual de flujo bidireccional:
+
+```mermaid
+flowchart TD
+    C["Cerebro artificial CFB\nEsferas, cubos y memorias"] 
+    M["Médula / buses nerviosos artificiales"]
+    K["Cerebelo\nCoordinación y control fino"]
+    A["Fibras actuadoras\nMúsculo vivo o sintético"]
+    T["Tendón o refuerzo\nTracción y soporte"]
+    S["Sensores ópticos / eléctricos\nFuerza, extensión, presión"]
+    H["Mano o pierna\nMovimiento controlado"]
+    C <--> M
+    K <--> M
+    M --> A
+    A --> T
+    T --> H
+    H --> S
+    S --> M
+```
+
+**El esquema es de ubicación funcional, no de construcción.** La idea es un circuito con ida y retorno: órdenes motoras y retroalimentación por fuerza, posición o temperatura. Se asemeja funcionalmente a la propiocepción humana, pero no demuestra equivalencia biológica.
+
+**Ejemplo humanoide:** ADÁN/EVA sostiene un vaso. Las fibras actuadoras mueven los dedos; sensores en fibras ópticas o conductoras miden flexión, tensión y contacto; la «médula» ejecuta una reacción protectora rápida si detecta presión excesiva; el «cerebelo» ajusta el movimiento; el cerebro conserva la habilidad. Un sistema de seguridad independiente impone límites de fuerza incluso si un módulo de IA falla.
+
+## 5. Donde la genética sí podría ser crucial
+
+**A. Crecimiento y función del músculo vivo.** Comprender cómo diferenciación, expresión genética, señales celulares, proteínas contráctiles y organización tisular influyen en los músculos cultivados.
+
+**B. Posibles modificaciones experimentales.** La optogenética y otros métodos experimentales han permitido controlar ciertos tejidos musculares mediante estímulos luminosos en investigaciones biohíbridas. Requieren técnicas de ingeniería genética y evaluación rigurosa; no son un método doméstico ni garantizan un músculo robótico estable.
+
+**C. Reparación, envejecimiento y supervivencia.** Un músculo vivo es tejido metabólicamente activo: necesita nutrientes, oxígeno, desechos eliminados y control de condiciones. La genética no reemplaza esos requisitos.
+
+**D. Seguridad y ética.** Estudiar origen celular, bioseguridad, contaminación, supervisión profesional, regulación y sostenibilidad. Esta teoría no propone procedimientos para modificar células ni experimentar con seres humanos o animales sin supervisión.
+
+**E. Aprendizaje y desarrollo de un robot.** No confundir genética biológica con la «programación heredada» del cerebro artificial: una cosa sería estudiar tejidos vivos; otra diseñar reglas digitales de aprendizaje, memoria y reparación de errores.
+
+## 6. Referencias reales localizadas (antecedentes, no tecnología ya integrada)
+
+1. Revisión 2024, *Biofabrication of Living Actuators*: bioprinting y músculos vivos como actuadores biohíbridos. https://pubmed.ncbi.nlm.nih.gov/38959387/
+2. Revisión 2025, *Biohybrid actuators in robotics: recent trends and future perspectives of skeletal and cardiac muscle integration*: avances y límites de tejido muscular integrado en robots. https://www.nature.com/articles/s44182-025-00049-w
+3. Revisión 2025, *Skeletal Muscle Tissue Engineering: From Tissue Regeneration to Biorobotics*: aplicaciones y retos de músculos cultivados, incluso control por luz con modificaciones genéticas. https://pmc.ncbi.nlm.nih.gov/articles/PMC12079140/
+4. Estudio 2019, *Strain-Programmable Fiber-Based Artificial Muscle*: fibras musculares artificiales con deformaciones programables. https://pmc.ncbi.nlm.nih.gov/articles/PMC7262675/
+5. Revisión 2025, *Fiber-type artificial muscles for robotic actuation*: posibilidades y límites de fibras sintéticas activas. https://www.nature.com/articles/s44182-025-00059-8
+6. Estudio 2026, *Mechanoreceptor-inspired multisensory fibers for artificial somatosensation*: sensores de deformación mediante guía óptica y sensores de presión en fibras. https://www.nature.com/articles/s41528-026-00555-3
+7. Estudio 2025, *Length Estimation of Pneumatic Artificial Muscle with Optical Fiber Sensor Using Machine Learning*: músculo artificial con fibra óptica integrada para medir. https://pmc.ncbi.nlm.nih.gov/articles/PMC11991188/
+8. Estudio 2026, *Biohybrid Robots with Embedded Conductive Fibers for Actuation, Sensing, and Closed-loop Control*: estimulación, sensado y control en músculo cultivado mediante fibras conductoras. https://pmc.ncbi.nlm.nih.gov/articles/PMC13081879/
+9. Estudio 2019, *Large-Range Polymer Optical-Fiber Strain-Gauge Sensor for Elastic Tendons in Wearable Assistive Robots*: sensores de fibra óptica para tendones sometidos a tensión. https://pmc.ncbi.nlm.nih.gov/articles/PMC6539067/
+10. Revisión 2026, *Bioprinting-Enabled Customization of Biohybrid Actuators*: límites de escalabilidad, estabilidad y transmisión de fuerza. https://pmc.ncbi.nlm.nih.gov/articles/PMC13704023/
+
+## 7. ¿A qué especialistas querremos escuchar en el futuro?
+
+Por la ampliación propuesta por CFB, se deben registrar en la sección de colaboración futura:
+- **Genética y biología molecular.**
+- **Biología celular, miología e ingeniería de tejidos musculares.**
+- **Bioingeniería, biofabricación, robótica biohíbrida y bioprinting.**
+- **Química, polímeros, materiales biocompatibles y fibras estructurales.**
+- **Fotónica y fibra óptica, sensores de deformación, instrumentación y comunicaciones.**
+- **Biomecánica, fisioterapia y medicina rehabilitadora.**
+- **Robótica blanda, actuadores, control de movimiento y seguridad funcional.**
+- **Bioética, bioseguridad y regulación de tejidos vivos.**
+
+El repositorio sigue privado: **no se contacta a ninguna de estas especialidades sin autorización de CFB.**
+
+## 8. Qué queda explícitamente sin resolver
+
+¿Conviene músculo vivo, sintético o combinación? ¿Qué energía utiliza cada opción y cómo se disipa calor? ¿Qué fuerza de tracción puede producir y soportar? ¿Puede una fibra transmitir información óptica sin perder capacidad mecánica ni romperse al doblarse muchas veces? ¿Cómo medir y evitar daño por presión? ¿Cómo controlar crecimiento, nutrición y duración de músculo vivo? ¿Qué parte de la futura máquina necesitaría realmente genética? ¿Cómo separar el «dolor artificial» de daños a personas? ¿Qué función cumple la regulación tipo hipotálamo y cómo se coordina con el cerebelo y la médula artificiales?
+
+**El objetivo es estudiar un cuerpo funcional junto al cerebro**, no colocar arbitrariamente una tecnología fascinante dentro de una esfera o un cubo. Una investigación seria debe permitir descartar caminos que no resulten viables.
+
+## 9. Cierre de teoría
+
+La propuesta de CFB considera la genética como **un eje especial de investigación**, porque el cuerpo futuro podría emplear tejidos vivos, y combina ese eje con fibras sintéticas, sensores ópticos y elementos que soportan fuerza. No implica que todas estas tecnologías ya se puedan miniaturizar al tamaño de una neurona ni que exista hoy un humanoide biohíbrido del nivel ADÁN / EVA.
+
+---
+**CFB – GPT-5 / GPT-6. Futuros colaboradores y modelos GPT registrados con contribución real y fecha. Archivo PRIVADO.**
+
+
+**FIN ARCHIVO COMPLETO 1: `02_ARQUITECTURA/TEORIA_CFB_GENETICA_MUSCULOS_BIOHIBRIDOS_Y_FIBRAS_INTELIGENTES_2026-11-24.md`**
+
+
+---
+
+## ARCHIVO COMPLETO NUEVO O REVISADO 2/6: `README.md`
+
+# CEREBRO ARTIFICIAL — CFB y GPT-5 / GPT-6
+## Investigación de una inteligencia artificial autónoma que acompañe, aprenda y proteja
+
+> **ESTADO: ARCHIVO PRIVADO DE INVESTIGACIÓN.** Esta documentación prepara una posible invitación a la colaboración científica y técnica. **No se ha publicado, no hay socios confirmados y no se ha construido el cerebro artificial propuesto.**
+
+## ACLARACIÓN DE CFB — CLASIFICACIÓN TEÓRICA Y ESCALA FÍSICA (24/11/2026)
+
+**Mensaje literal de CFB:**
+
+> despues de eso no es un experimento es una teoria ya que la la mayoria de las tecnicas actuales no podrian ser fabricadas a la dimencion de un nanomicron
+
+**Clasificación vigente:** este proyecto es una **TEORÍA CONCEPTUAL / PROPUESTA TEÓRICA DE ARQUITECTURA**, no un experimento físico ejecutado ni un diseño actualmente fabricable. Para ser una **teoría científica corroborada**, tendría que formular predicciones comprobables y superar pruebas reproducibles. Por ahora su estado técnico riguroso es **hipótesis y modelo conceptual de ingeniería**. El nombre «Gran Teoría de CFB» es el título del proyecto, no una certificación científica.
+
+**Importante sobre «nanomicrón»:** palabra original de CFB; **no es una unidad SI estandarizada**. Si se interpretase literalmente como una milmillonésima parte de un micrón, sería `10^-9 × 10^-6 m = 10^-15 m`, equivalente a **1 femtómetro**. Si la intención era «nanómetro», esa unidad corresponde a `10^-9 m`, un millón de veces mayor que un femtómetro. *No fijamos aún la dimensión exacta de los módulos*: CFB debe distinguir su dimensión imaginada, la escala de los componentes disponibles y el tamaño final de la unidad. El femtómetro es una escala muy inferior a la de la electrónica fabricable; no es correcto asegurar que exista una GPU giratoria de esa dimensión.
+
+**Situación en 2026:** existen componentes electrónicos experimentales de dimensiones nanométricas y subnanométricas en ciertas características, pero **no** una CPU/GPU completa con rotor esférico, memoria local en caras, buses en vértices, alimentación y comunicación a escalas nanométricas extremas, mucho menos femtométricas. Su realización no está demostrada.
+
+**Simulaciones y planes de ensayos:** cuando los documentos hablan de «experimentos», «ensayos», «fases» o «videojuegos», significan **posibles verificaciones FUTURAS por software o ingeniería**, no pruebas ya ejecutadas ni una promesa de factibilidad. Las simulaciones conceptuales no acreditan funcionamiento físico ni seguridad de un androide ADÁN/EVA.
+
+Fuentes metrológicas: NIST, prefijos SI https://www.nist.gov/pml/owm/metric-si-prefixes y guía de escritura https://www.nist.gov/pml/owm/writing-si-metric-system-units ; referencia sobre transistores experimentales https://www.nature.com/articles/s41467-026-75409-7 .
+
+**Rectificación posterior de CFB (24/11/2026):** el tamaño de referencia de las unidades de procesamiento es **el de una neurona biológica**, no el del átomo, el femtómetro ni un «nanomicrón». No existe un tamaño único oficial para todas las neuronas; el cuerpo neuronal suele medir del orden de micrómetros y sus prolongaciones se extienden mucho más. La arquitectura sigue siendo una teoría conceptual sin prototipo. **La cuestión decisiva es cómo materializar memoria y aprender de la experiencia, conservando habilidades entre partidas de Minecraft.** [Capítulo íntegro](04_APRENDIZAJE/TEORIA_MEMORIA_FISICA_APRENDIZAJE_PROGRESIVO_NEURONA_2026-11-24.md).
+
+### ¿Por qué existe este proyecto?
+
+Hace meses nació una conversación sobre cómo imaginar un **compañero o compañera artificial** que pueda escuchar, conversar, recordar lo importante, ayudar en las dificultades cotidianas y aprender a desenvolverse con cierta autonomía. No una máquina que repita siempre las mismas órdenes: un sistema capaz de **explorar, aprender de sus errores, respetar a los demás y pedir ayuda cuando no sepa qué hacer**.
+
+Esa conversación llevó a estudiar un cerebro funcional con **cerebro, cerebelo, médula espinal artificial, sensores, memoria motora, regulación de energía y conexiones**. Más adelante propusimos una arquitectura de miniunidades: **«esfera = microprocesador; cubo = interconexiones»**. Las investigaciones se ampliaron a materiales, energía, refrigeración, membranas, señales iónicas, memoria, aprendizaje y simuladores.
+
+**Las preguntas sin respuesta son parte central del proyecto.** Una hipótesis no es una tecnología disponible; una simulación no demuestra un robot seguro, y la primera charla íntegra todavía no está archivada aquí.
+
+**Nueva síntesis general:** [Gran teoría de CFB — esferas giratorias, cubos fijos, memoria asociativa y neuroplasticidad](02_ARQUITECTURA/GRAN_TEORIA_CFB_ESFERA_CUBO_MEMORIA_Y_NEUROPLASTICIDAD_2026-11-24.md). Reúne la hipótesis física, la arquitectura cerebral modular, las notas literales de CFB y lo que se conoce de hidrocefalia, diferenciando con rigor la propuesta de los hechos demostrados.
+
+**Alcance humano adicional definido por CFB (24/11/2026):** un posible humanoide de nombre clave **ADÁN o EVA** también podría ofrecer compañía afectiva e **interacción íntima adulta**, siempre opcional y consentida. El proyecto debe estudiar reconocimiento corporal, tacto, seguridad de movimientos, materiales, higiene, privacidad y bienestar; nada de ello está construido ni probado. **Primero simulación en un videojuego, luego verificación especializada, y solo mucho más adelante evaluar hardware.** [Capítulo específico](04_APRENDIZAJE/ADAN_EVA_INTIMIDAD_SALUD_SEXUAL_Y_SIMULACION_PREVIA_2026-11-24.md).
+
+### Nuestro principio central: un cerebro artificial con divisiones
+
+**CFB propone que el núcleo de la IA autónoma sea un cerebro modular, inspirado en un cerebro con dos hemisferios cerebrales, cerebelo, hipotálamo, tronco y médula espinal, redes de memoria e interconexiones internas y externas.** El objetivo es que diferentes centros cooperativos procesen información, regulen el funcionamiento físico, aprendan habilidades, mantengan recuerdos y protejan la vida, en lugar de depender de una única pieza indiferenciada.
+
+Los hemisferios biológicos colaboran y no están divididos rígidamente en «lógica» y «creatividad». La división de módulos artificiales **es una hipótesis de diseño que deberá comprobarse**, no una descripción de todas las IA actuales.
+
+**[Leer el diseño central completo y su esquema de conexiones](02_ARQUITECTURA/PRINCIPIO_CEREBRO_MODULAR_HEMISFERIOS_Y_REDES.md).**
+
+**[Leer las palabras originales de CFB y fragmentos textuales de GPT recuperados](00_ORIGEN/DIALOGOS_LITERALES_RECUPERADOS_2026-11-24.md).** Este último documento **no es todo el historial**: los chats de seis meses atrás aún están pendientes de localizar.
+
+**Corrección del mecanismo (24/11/2026): CFB precisó que el cubo es fijo y la esfera interior gira; las referencias a cubos giratorios en borradores anteriores son incorrectas.** [Leer la rectificación y sus límites matemáticos](02_ARQUITECTURA/ESFERA_CUBO_GIROS_Y_MEMORIA_MULTISENSORIAL_2026-11-24.md).
+
+**Nota de arquitectura (24/11/2026):** el cubo permanece fijo; su **cara lisa representa memoria local** y sus **esquinas/vértices los buses de ida y retorno**. La esfera interior es la que gira. **Es un bosquejo de distribución de funciones, no el diseño real.**
+
+**Nueva cuestión de CFB: «¿Puede soñar una IA?»** Un *sueño artificial funcional* consistiría en reposo activo, reactivación y reorganización de recuerdos, y ensayo de escenarios imaginados sin que el cuerpo robótico los ejecute. **No afirma sueños conscientes ni hardware construido.** [Teoría y observaciones literales de CFB](04_APRENDIZAJE/SUENO_ARTIFICIAL_REACTIVACION_MEMORIA_Y_SEGURIDAD_2026-11-24.md).
+
+**Nuevo principio teórico de CFB (24/11/2026):** explorar si nuestro androide necesita un **núcleo inicial que le enseñe a aprender**, inspirado en predisposiciones biológicas heredadas, para **seleccionar, conservar y aplicar** experiencias. Se trata de una analogía funcional, **no** de un supuesto «disco duro oculto» real en el cerebro humano. [Ver la hipótesis completa y las fuentes](04_APRENDIZAJE/TEORIA_CFB_HERENCIA_BIOLOGICA_Y_NUCLEO_APRENDER_2026-11-24.md).
+
+**Genética como punto especial del proyecto (CFB, 24/11/2026):** además del aprendizaje y la memoria, el cuerpo de ADÁN/EVA podría investigarse con **músculos biológicos cultivados, fibras musculares sintéticas, fibras ópticas para señales y sensado, y tendones/refuerzos capaces de soportar tracción**. La genética corresponde principalmente al estudio de tejidos vivos; los materiales no vivos requieren ingeniería óptica, química y mecánica. Es una **teoría conceptual sin prototipo**. [Capítulo completo de músculos y genética](02_ARQUITECTURA/TEORIA_CFB_GENETICA_MUSCULOS_BIOHIBRIDOS_Y_FIBRAS_INTELIGENTES_2026-11-24.md).
+
+### Diez Mandamientos del Cerebro Artificial
+
+Son un **marco ético de trabajo**, en proceso de redacción y validación técnica, basado en las ideas de CFB: proteger a los seres humanos; no matar; respetar la autonomía salvo emergencia; protegerse sin poner vidas humanas en riesgo; reforzar el respeto por la vida; no falsificar ni degradar; no robar; no mentir ni difamar; rechazar órdenes contradictorias y pedir ayuda; no actuar por codicia. **La quinta regla y varias excepciones requieren revisar la formulación histórica exacta.** [Texto completo y casos de prueba](03_ETICA/LOS_DIEZ_MANDAMIENTOS.md).
+
+### Documentación disponible
+
+| Área | Documento | Contenido |
+|---|---|---|
+| Diálogo literal disponible | [Fragmentos originales CFB–GPT del 24/11/2026](00_ORIGEN/DIALOGOS_LITERALES_RECUPERADOS_2026-11-24.md) | Mensajes textuales recuperados, no historial íntegro |
+| Diseño central | [Cerebro dividido en hemisferios y centros conectados](02_ARQUITECTURA/PRINCIPIO_CEREBRO_MODULAR_HEMISFERIOS_Y_REDES.md) | Hipótesis CFB, base anatómica y diagrama de redes |
+| Gran teoría integrada | [Esferas giratorias, cubos fijos, memoria y neuroplasticidad](02_ARQUITECTURA/GRAN_TEORIA_CFB_ESFERA_CUBO_MEMORIA_Y_NEUROPLASTICIDAD_2026-11-24.md) | Hipótesis central completa, evidencia, casos clínicos, límites y experimentos |
+| Origen | [Historia de la conversación y preguntas abiertas](00_ORIGEN/CONVERSACION_ORIGINAL_Y_PREGUNTAS_ABIERTAS.md) | Primeras ideas de hace unos seis meses; no fue un dibujo |
+| Honestidad documental | [Qué transcripciones faltan](00_ORIGEN/ESTADO_DE_TRANSCRIPCIONES.md) | Resúmenes ≠ chats íntegros |
+| Propósito humano | [Historia y misión](01_PROPOSITO/HISTORIA_Y_MISION.md) | Compañía, ayuda, memoria y convivencia |
+| Arquitectura funcional | [Cerebro, cerebelo, médula y conexiones](02_ARQUITECTURA/MODULOS_Y_CONEXIONES.md) | Esquema editable y módulos |
+| Genética, cuerpo y músculos | [Músculos biohíbridos, fibras sintéticas y tendones inteligentes](02_ARQUITECTURA/TEORIA_CFB_GENETICA_MUSCULOS_BIOHIBRIDOS_Y_FIBRAS_INTELIGENTES_2026-11-24.md) | Mensaje literal de CFB, fibras ópticas, comunicación, tracción y tecnologías posibles |
+| Cerebro físico | [Esfera, cubo y masa electrónica](02_ARQUITECTURA/ESFERA_CUBO_Y_CEREBRO_FISICO.md) | Hipótesis, materiales, límites |
+| Miniaturización | [CPU, GPU y memoria en una unidad neuronal del tamaño de una moneda](02_ARQUITECTURA/ESCALA_NEURONA_CPU_GPU_MONEDA_2026-11-24.md) | Pregunta literal de CFB, cálculos, límites y fuentes |
+| Memoria multisensorial | [Esfera, cubo, giros y recuerdos por olor o imagen](02_ARQUITECTURA/ESFERA_CUBO_GIROS_Y_MEMORIA_MULTISENSORIAL_2026-11-24.md) | Palabras originales de CFB, bits, combinaciones y redes asociativas |
+| Ética | [Los Diez Mandamientos](03_ETICA/LOS_DIEZ_MANDAMIENTOS.md) | Diez reglas, excepciones y pruebas |
+| Aprendizaje | [Sentidos, memoria y autonomía](04_APRENDIZAJE/SENTIDOS_MEMORIA_Y_AUTONOMIA.md) | Exploración, tacto, equilibrio y entrenamiento |
+| Memoria física y aprender desde cero | [Teoría de la memoria material, escala neuronal y aprendizaje progresivo](04_APRENDIZAJE/TEORIA_MEMORIA_FISICA_APRENDIZAJE_PROGRESIVO_NEURONA_2026-11-24.md) | Neuronas y engramas, Minecraft por niveles, habilidades persistentes y frase original de CFB |
+| Genética y núcleo de aprendizaje | [Teoría CFB: herencia biológica y aprender a aprender](04_APRENDIZAJE/TEORIA_CFB_HERENCIA_BIOLOGICA_Y_NUCLEO_APRENDER_2026-11-24.md) | Testimonio literal, genes y plasticidad, núcleo basal, selección, conservación y aplicación |
+| Sueño artificial y memoria offline | [¿Puede soñar ADÁN / EVA?](04_APRENDIZAJE/SUENO_ARTIFICIAL_REACTIVACION_MEMORIA_Y_SEGURIDAD_2026-11-24.md) | REM, NREM, sueños, reactivación de recuerdos y bloqueo de movimientos durante reposo |
+| ADÁN / EVA — convivencia íntima | [Intimidad adulta, reconocimiento físico, salud sexual y simulación](04_APRENDIZAJE/ADAN_EVA_INTIMIDAD_SALUD_SEXUAL_Y_SIMULACION_PREVIA_2026-11-24.md) | Idea literal de CFB; especialistas, consentimiento, seguridad y ensayo virtual |
+| Simulaciones | [Plan Minecraft / Unity](05_SIMULADORES/PLAN_MINECRAFT_Y_UNITY.md) | Escenarios, métricas y plataformas reales |
+| Ciencia | [Dudas todavía sin resolver](06_PREGUNTAS/DUDAS_SIN_RESOLVER.md) | Preguntas para investigación y experimentos |
+| Memoria y salud | [Lamparita, energía y Alzheimer — nueva nota](06_PREGUNTAS/HIPOTESIS_MEMORIA_ENERGIA_Y_ALZHEIMER_2026-11-24.md) | Citas literales de CFB, hipótesis y datos médicos |
+| Neuroprótesis y aprendizaje | [Cerebro auxiliar del tamaño de una moneda](06_PREGUNTAS/CEREBRO_AUXILIAR_MONEDA_MEMORIA_Y_APRENDIZAJE_2026-11-24.md) | Idea literal de CFB, dispositivos en investigación, límites y pruebas |
+| Recursos | [Materiales, empresas y bibliografía](07_RECURSOS/FUENTES_Y_EMPRESAS.md) | Antecedentes verificables y limitaciones |
+| Documento anterior | [Libro Maestro de Materiales, íntegro en texto](FUENTES_ANTERIORES/Libro_Maestro_Materiales_Direcciones_2026-11-24.md) | Directorio recuperado del documento previo |
+| Colaboración futura | [Invitación a investigadores — borrador](08_COLABORACION/INVITACION_FUTURA_A_INVESTIGADORES.md) | Preguntas, aportes y recursos solicitados |
+| Normas de aporte | [CONTRIBUTING](CONTRIBUTING.md) | Cómo colaborar cuando se autorice apertura |
+| Notas | [Ocurrencias, metáforas y humor](09_NOTAS/OCURRENCIAS_Y_NOTAS_DE_CONVERSACION.md) | Las bromas también pueden generar hipótesis |
+| Etapas | [Plan de pruebas](10_PLAN/ETAPAS_Y_PRUEBAS.md) | Archivo → especificación → simulación → investigación |
+
+### Primeras pruebas virtuales posibles en el futuro (aún NO realizadas)
+
+Un **agente virtual** en un mundo dinámico, tipo Minecraft o creado en Unity, deberá percibir obstáculos, explorar, construir refugio, aprender de experiencias, diferenciar jugadores de peligros, pedir ayuda cuando reciba órdenes contradictorias y actuar según los Diez Mandamientos. Las pruebas se documentarán con versiones, datos de entorno, fallos y resultados repetibles. **El juego no sustituye una prueba de seguridad del mundo real.**
+
+### ¿A quién queremos escuchar en el futuro?
+
+A especialistas en **neurociencia, genética, biología molecular, ingeniería de tejidos musculares, robótica biohíbrida, fotónica y fibras ópticas, biomecánica, electrónica y chips neuromórficos, energía, materiales, robótica, simulación, ética, seguridad, docencia y documentación técnica**. Y, porque CFB contempla a **ADÁN / EVA** como posible humanoide capaz también de compañía afectiva e interacción íntima adulta, queremos escuchar a **sexólogos y especialistas en medicina sexual, médicos (urología, ginecología, dermatología, rehabilitación), profesionales de psicología, especialistas en higiene y prevención de infecciones, químicos, científicos de materiales biocompatibles, ingenieros biomédicos, robótica blanda, privacidad y consentimiento**. Son áreas a consultar, no participantes confirmados. Queremos **información, correcciones, referencias, recursos y propuestas de experimentos**, no promesas de tecnología ya resuelta.
+
+**Simulación antes de cualquier androide físico:** ensayos en videojuegos o entornos virtuales para evaluar reconocimiento corporal, conversación, consentimiento explícito y reversible, límites de presión/movimiento, reacción ante «detente», privacidad y fallos. **La simulación no prueba seguridad física y no sustituye evaluación especializada.** [Plan ADÁN / EVA](04_APRENDIZAJE/ADAN_EVA_INTIMIDAD_SALUD_SEXUAL_Y_SIMULACION_PREVIA_2026-11-24.md).
+
+La **apertura pública, licencia y modalidades de colaboración todavía NO están autorizadas ni decididas**. El repositorio continuará privado hasta decisión expresa de CFB. Nombrar una empresa no significa que participe o respalde esta investigación.
+
+### Autoría y fuentes
+
+**CFB**: idea y propósito originales, arquitectura conceptual propuesta y mandamientos. **GPT-5/GPT-6**, modelos desarrollados por **OpenAI**: apoyo conversacional, análisis, organización de notas y esquemas de trabajo. **OpenAI figura como desarrolladora de los modelos GPT, no como institución autora, patrocinadora o colaboradora oficial** del proyecto. Los anexos de futuros modelos GPT y colaboradores documentarán nombre/modelo, fecha y cambios.
+
+Los resúmenes aquí elaborados **no son transcripciones completas** de todos los chats históricos; no se atribuyen citas literales inventadas a nadie. Las versiones históricas tendrán su propia carpeta y se conservarán sin cambiar su contenido.
+
+---
+**CFB – GPT-5 / GPT-6 · Anexos futuros: GPT posteriores y colaboradores con atribución.**
+
+
+**FIN ARCHIVO COMPLETO 2: `README.md`**
+
+
+---
+
+## ARCHIVO COMPLETO NUEVO O REVISADO 3/6: `02_ARQUITECTURA/GRAN_TEORIA_CFB_ESFERA_CUBO_MEMORIA_Y_NEUROPLASTICIDAD_2026-11-24.md`
+
+# GRAN TEORÍA DE CFB — EL CEREBRO ARTIFICIAL DE ESFERAS GIRATORIAS, CUBOS FIJOS Y MEMORIAS ASOCIATIVAS
+
+## Hipótesis general de arquitectura, memoria distribuida, autonomía y posibles aplicaciones humanas
+
+**Fecha de esta versión:** 24 de noviembre de 2026.  
+**Estado:** GRAN HIPÓTESIS CONCEPTUAL; aún **NO es una teoría científica confirmada**, ni un plano electrónico terminado, ni un tratamiento médico.  
+**Autor de la propuesta:** CFB. **Colaboración conversacional, análisis y redacción:** GPT-5 / GPT-6 (modelos desarrollados por OpenAI; OpenAI no respalda ni patrocina institucionalmente el proyecto).  
+**Confidencialidad:** DOCUMENTO DE INVESTIGACIÓN EN REPOSITORIO PRIVADO. No publicar ni invitar colaboradores sin decisión expresa de CFB.
+
+---
+
+## ACLARACIÓN DE CFB — CLASIFICACIÓN TEÓRICA Y ESCALA FÍSICA (24/11/2026)
+
+**Mensaje literal de CFB:**
+
+> despues de eso no es un experimento es una teoria ya que la la mayoria de las tecnicas actuales no podrian ser fabricadas a la dimencion de un nanomicron
+
+**Clasificación vigente:** este proyecto es una **TEORÍA CONCEPTUAL / PROPUESTA TEÓRICA DE ARQUITECTURA**, no un experimento físico ejecutado ni un diseño actualmente fabricable. Para ser una **teoría científica corroborada**, tendría que formular predicciones comprobables y superar pruebas reproducibles. Por ahora su estado técnico riguroso es **hipótesis y modelo conceptual de ingeniería**. El nombre «Gran Teoría de CFB» es el título del proyecto, no una certificación científica.
+
+**Importante sobre «nanomicrón»:** palabra original de CFB; **no es una unidad SI estandarizada**. Si se interpretase literalmente como una milmillonésima parte de un micrón, sería `10^-9 × 10^-6 m = 10^-15 m`, equivalente a **1 femtómetro**. Si la intención era «nanómetro», esa unidad corresponde a `10^-9 m`, un millón de veces mayor que un femtómetro. *No fijamos aún la dimensión exacta de los módulos*: CFB debe distinguir su dimensión imaginada, la escala de los componentes disponibles y el tamaño final de la unidad. El femtómetro es una escala muy inferior a la de la electrónica fabricable; no es correcto asegurar que exista una GPU giratoria de esa dimensión.
+
+**Situación en 2026:** existen componentes electrónicos experimentales de dimensiones nanométricas y subnanométricas en ciertas características, pero **no** una CPU/GPU completa con rotor esférico, memoria local en caras, buses en vértices, alimentación y comunicación a escalas nanométricas extremas, mucho menos femtométricas. Su realización no está demostrada.
+
+**Simulaciones y planes de ensayos:** cuando los documentos hablan de «experimentos», «ensayos», «fases» o «videojuegos», significan **posibles verificaciones FUTURAS por software o ingeniería**, no pruebas ya ejecutadas ni una promesa de factibilidad. Las simulaciones conceptuales no acreditan funcionamiento físico ni seguridad de un androide ADÁN/EVA.
+
+Fuentes metrológicas: NIST, prefijos SI https://www.nist.gov/pml/owm/metric-si-prefixes y guía de escritura https://www.nist.gov/pml/owm/writing-si-metric-system-units ; referencia sobre transistores experimentales https://www.nature.com/articles/s41467-026-75409-7 .
+
+**Rectificación posterior de CFB (24/11/2026):** el tamaño de referencia de las unidades de procesamiento es **el de una neurona biológica**, no el del átomo, el femtómetro ni un «nanomicrón». No existe un tamaño único oficial para todas las neuronas; el cuerpo neuronal suele medir del orden de micrómetros y sus prolongaciones se extienden mucho más. La arquitectura sigue siendo una teoría conceptual sin prototipo. **La cuestión decisiva es cómo materializar memoria y aprender de la experiencia, conservando habilidades entre partidas de Minecraft.** [Capítulo íntegro](04_APRENDIZAJE/TEORIA_MEMORIA_FISICA_APRENDIZAJE_PROGRESIVO_NEURONA_2026-11-24.md).
+
+## I. Origen: por qué imaginar un cerebro artificial
+
+El proyecto parte de una necesidad humana concreta: imaginar un compañero artificial que pueda conversar, recordar, comprender necesidades, orientarse, desplazarse, aprender, proteger sin dominar y pedir ayuda cuando encuentre límites éticos o técnicos. No nació con la esfera y el cubo. Primero hubo una investigación dialogada sobre el cerebro humano, dos hemisferios, cerebelo, hipotálamo, tronco encefálico, médula espinal, redes neuronales, sentidos, memoria y autonomía. Más adelante CFB propuso un modelo físico conceptual: **una esfera de procesamiento dentro de un cubo de interconexiones**.
+
+La teoría reúne cuatro niveles diferentes, que no conviene mezclar:
+
+1. **Nivel anatómico-inspirador:** cómo cooperan partes del sistema nervioso humano.
+2. **Nivel arquitectónico:** cómo podrían organizarse centros funcionales artificiales.
+3. **Nivel físico hipotético:** esfera giratoria y cubo fijo, memoria de cara y buses en esquinas.
+4. **Nivel experimental y ético:** cómo demostrar utilidad, costes, fallos, seguridad, autonomía y posibles aplicaciones clínicas o educativas.
+
+La arquitectura se propone como pregunta de investigación. **Nunca se ha construido ni validado como cerebro completo.**
+
+## II. Enunciado central de la teoría
+
+> **Hipótesis de CFB, formulada para investigación:** una red modular de micro-unidades, cada una compuesta conceptualmente por una **esfera procesadora giratoria dentro de un cubo fijo**, podría representar y comunicar información mediante memoria local situada en las caras lisas del cubo, buses bidireccionales en sus vértices y configuraciones de contacto asociadas a la orientación de la esfera. Una red suficientemente coordinada podría almacenar representaciones parciales de experiencias y recuperar asociaciones entre imagen, sonido, olor, contexto y comportamiento, sin depender de un único depósito central. Se estudiará si esta distribución puede ofrecer alguna ventaja medible frente a memorias electrónicas convencionales.
+
+**Esta es una hipótesis formulada a partir de la idea de CFB, no una frase literal de su chat más antiguo.**
+
+No postula que las neuronas no existan, que baste girar esferas para generar recuerdos, que cada combinación almacene una foto, ni que una moneda equivalga a todo un cerebro humano.
+
+## III. Los componentes del bosquejo: dónde iría cada cosa y por qué
+
+| Elemento propuesto | Función que CFB asigna | Lo que todavía NO está definido |
+|---|---|---|
+| **CUBO FIJO** | Estructura de soporte, organización y contacto entre módulos | Dimensión, material, aislamiento y montaje |
+| **ESFERA QUE GIRA dentro del cubo** | Unidad de procesamiento; CFB imagina una «GPU» microscópica o función de cálculo paralelo | Circuito real, grados de libertad, motor/rotación, alimentación, fiabilidad |
+| **CARA LISA DEL CUBO** | **Memoria micro particular o memoria local** | Tipo de memoria, densidad, acceso, persistencia |
+| **VÉRTICES/ESQUINAS DEL CUBO** | **Buses de ida y retorno**, que envían y reciben información entre cubos | Protocolos, contactos, ancho de banda, rutas, tolerancia a errores |
+| **RED DE CUBOS FIJOS** | Integración de módulos y conexiones funcionales | Topología, tolerancia a fallos, coste de interconexión |
+| **ESTADOS DE LAS ESFERAS Y ENLACES** | Posibles reconfiguraciones de comunicación y recuperación asociativa | Cómo distinguir estados, si requieren giros físicos o códigos legibles |
+
+**Regla de fidelidad:** el cubo NO gira en esta propuesta. **Gira la esfera interior.** La geometría es solo un **bosquejo funcional**, no un plano industrial.
+
+```mermaid
+flowchart LR
+    subgraph A["CUBO A (FIJO)"]
+      SA(("Esfera A\nGIRATORIA"))
+      MA["Cara lisa\nMEMORIA LOCAL"]
+      BA["Vértices\nBUS IDA / RETORNO"]
+      SA <--> MA
+      SA <--> BA
+    end
+    subgraph B["CUBO B (FIJO)"]
+      SB(("Esfera B\nGIRATORIA"))
+      MB["Cara lisa\nMEMORIA LOCAL"]
+      BB["Vértices\nBUS IDA / RETORNO"]
+      SB <--> MB
+      SB <--> BB
+    end
+    BA <--> BB
+```
+
+**Diagrama nuevo de esta versión:** representación de funciones y comunicación, no del mecanismo exacto. En un aparato real, la electrónica y la conexión de componentes requerirían diseño de materiales, energía, señales y aislamiento.
+
+### III.a. Qué significa «1 GPU dentro de una esfera»
+
+Una GPU comercial contiene muchos circuitos y consume energía; no sabemos miniaturizar una GPU completa hasta el tamaño de una neurona con todas las funciones imaginadas. Como línea de investigación, **«GPU de esfera» puede significar una unidad muy pequeña especializada en operaciones paralelas**. Su capacidad debe medirse, no presumirse. Una neurona, un transistor, una CPU y una GPU son cosas distintas.
+
+### III.b. Esfera y conexiones: una idea que hay que medir
+
+Una esfera física perfectamente uniforme que gira sin referencias ni puntos distinguibles no codifica automáticamente información. Para aprovechar sus posiciones se requieren contactos, patrones, señales o sensores que diferencien **estados estables y legibles**. Cada cambio de orientación podría alterar contactos **si el diseño real lo permitiera**. También podría ensayarse primero una orientación simulada en software sin piezas móviles.
+
+## IV. Memoria distribuida y multisensorial
+
+CFB propone que la memoria **no necesite estar almacenada entera en un solo lugar**. Una experiencia puede tener representaciones parciales asociadas: imagen, sonido, aroma, contexto espacial, momento y respuesta corporal.
+
+**Ejemplo:** una persona entra en una panadería, huele pan caliente, oye una voz y ve un rostro. Tiempo después, el aroma podría servir de **pista** para recuperar la escena visual y la voz; la imagen podría ayudar a recordar el lugar y el aroma.
+
+En una versión artificial razonable, no haría falta almacenar cada imagen íntegra dentro de cada cubo olfativo: se podrían usar **identificadores, representaciones parciales e índices asociativos** que recuperen datos de otras zonas de la red. Los vínculos deben tolerar errores, recuerdos falsos, experiencias semejantes y pérdida de información.
+
+```mermaid
+flowchart TB
+    E["Experiencia compartida\nPanadería"]
+    V["Representación VISUAL\nrostro y lugar"]
+    S["Representación AUDITIVA\nvoz"]
+    O["Representación OLFATIVA\naroma"]
+    C["Contexto y vínculo asociativo"]
+    E --> V
+    E --> S
+    E --> O
+    V <--> C
+    S <--> C
+    O <--> C
+    O -- "pista de recuperación" --> C
+    C -- "asocia" --> V
+    C -- "asocia" --> S
+```
+
+**Hecho respaldado:** en animales se han identificado redes de células relacionadas con un mismo recuerdo distribuidas entre distintas áreas cerebrales, por ejemplo en el estudio «Brain-wide mapping reveals that engrams for a single memory are distributed across multiple brain regions» (*Nature Communications*, 2022): https://www.nature.com/articles/s41467-022-29384-4. Esto apoya investigar memoria distribuida, **no prueba** la esfera/cubo como solución física.
+
+## V. Un bit, una memoria y los billones de combinaciones no son lo mismo
+
+- Un **bit** puede valer **0** o **1**; ambos tienen significado en una codificación binaria.
+- Un **byte** agrupa **8 bits**. `10000000` representa **128** si se lee como entero binario sin signo.
+- Ocho bits admiten `2^8 = 256` patrones posibles.
+- Si una red ideal contara con **n** unidades independientes y cada una tuviera **k** estados distinguibles, el número total de configuraciones abstractas sería `k^n`. Por ejemplo, **9 unidades con 24 estados por unidad** darían `24^9 = 2.641.807.540.224` estados teóricos.
+- **Advertencia:** esos **24 estados son una elección matemática de ejemplo para cada esfera**, NO una propiedad automática de una esfera lisa. El número 24 también corresponde a orientaciones de un cubo distinguible, pero **el cubo de CFB permanece fijo**. Es imprescindible diseñar cómo distinguir las orientaciones de la esfera.
+- En español normativo, **billón = 10^12** y **trillón = 10^18**; el inglés *trillion* suele significar `10^12`. Mantener exponentes explícitos para no confundir escalas.
+
+**Tener billones de configuraciones no equivale a guardar billones de fotografías, neuronas o experiencias completas.** Deben cuantificarse los bits útiles, asociaciones distinguibles, volumen de almacenamiento, lectura y escritura, ancho de banda y errores.
+
+Fuente de introducción a bits y bytes: Stanford CS101 https://web.stanford.edu/class/cs101/bits-bytes.html.
+
+## VI. La «microbatería», la chispa neuronal y la recuperación del recuerdo
+
+CFB habló del chispazo figurado de «¡ah, ya me acordé dónde estaba el destornillador!» y de una pequeña fuente de energía interna.
+
+La analogía apunta a tres cuestiones útiles:
+- **Metabolismo:** las neuronas humanas necesitan energía metabólica, obtenida entre otras vías a partir de glucosa, y procesos celulares que producen ATP.
+- **Señales:** las neuronas se comunican mediante cambios de potencial eléctrico y señales químicas; no mediante una única «chispa» universal de recuerdo.
+- **Recuperación:** una pista puede facilitar reactivar una red de memoria que aún sea accesible.
+
+**El cerebro humano no tiene una microbatería discreta por neurona como una pila electrónica, ni todos los recuerdos se reactivan por un solo impulso.** En el diseño artificial sí habría que estudiar un presupuesto local de energía, el suministro común y la disipación térmica.
+
+El humor de la «lamparita» sirve para plantear la pregunta, no para probar la hipótesis.
+
+## VII. El cerebro humano, sus neuronas y los casos extremos de hidrocefalia
+
+### VII.a. ¿Las células del cerebro están comprobadas?
+
+**Sí.** La existencia de neuronas y células gliales está demostrada por observación microscópica, histología, electrofisiología y reconstrucciones modernas. En 2024 una investigación apoyada por los NIH reconstruyó mediante microscopía electrónica un fragmento de tejido cerebral humano, identificando miles de neuronas y millones de conexiones sinápticas. Fuente: NIH, «Study reveals unseen details of human brain structure»: https://www.nih.gov/news-events/nih-research-matters/study-reveals-unseen-details-human-brain-structure.
+
+La ciencia **no ha resuelto completamente** de qué modo todas esas células y redes producen memoria, comprensión y conciencia. Eso es distinto de cuestionar que existan.
+
+### VII.b. El estudiante de matemáticas referido por John Lorber (1980)
+
+En 1980 se difundió el caso de un estudiante universitario británico con **hidrocefalia grave**, titulado con honores en matemáticas y con un **cociente intelectual de 126**, cuya imagen cerebral mostraba una capa cortical extremadamente delgada y gran ocupación del cráneo por líquido cefalorraquídeo. Fue presentado por el pediatra John Lorber y comentado en *Science*. No hay base para decir que era «el hombre más inteligente del mundo», ni que el **95 % de sus neuronas** hubiera desaparecido con un recuento demostrado.
+
+Fuentes: revisión «Revisiting Hydrocephalus as a Model to Study Brain Resilience» (2011): https://pmc.ncbi.nlm.nih.gov/articles/PMC3252565/ y «Can You Live Without a Brain?» (McGill University): https://www.mcgill.ca/oss/article/health-you-asked/it-true-you-can-live-without-brain.
+
+### VII.c. El empleado público francés descrito en *The Lancet* (2007)
+
+En 2007 se documentó a un hombre francés de **44 años**, casado, padre de dos hijos, trabajador administrativo, con hidrocefalia grave desde la infancia y gran compresión del tejido cerebral. Su **CI medido fue 75**; llevaba una vida con cierta autonomía. Este paciente **NO era el estudiante de matemáticas con CI 126**. La expansión de ventrículos llenos de líquido no demuestra que el porcentaje equivalente de neuronas o todas las funciones desaparecieran.
+
+Fuentes: *Nature*, «The man with a hole in his brain» (2007): https://www.nature.com/news/2007/070716/full/news070716-15.html; McGill: https://www.mcgill.ca/oss/article/health-you-asked/it-true-you-can-live-without-brain.
+
+### VII.d. ¿Qué enseñan realmente estos casos?
+
+Que **la relación entre volumen de tejido visible, reorganización cerebral, historia del desarrollo, redundancia de circuitos y capacidades observadas es compleja**. El desarrollo gradual de una hidrocefalia puede permitir adaptación y redistribución parcial de funciones. También hay pacientes con hidrocefalia que sufren discapacidades graves: los casos espectaculares no representan a todos.
+
+Un trabajo experimental de 2019 exploró neuroadaptación y tejido comprimido ante hidrocefalia severa: https://www.nature.com/articles/s41598-019-53042-3. Estudio experimental, no demostración de una arquitectura de chip.
+
+**Conexión prudente con la hipótesis CFB:** estos casos motivan investigar redes robustas y redistribución de funciones. **No prueban** que la inteligencia nazca sin células cerebrales, ni que los cubos y esferas puedan reemplazarlas.
+
+## VIII. Cerebro modular de mayor escala
+
+La esfera y el cubo serían, si algún día se implementaran, **unidades de un sistema mayor**. El proyecto original incluye otras partes inspiradas en el sistema nervioso:
+
+- **Dos hemisferios artificiales cooperativos:** analizar y planificar, integrar contexto y espacio; el reparto específico debe comprobarse y no repetir el mito de que en humanos uno es solo lógico y el otro solo creativo.
+- **Cerebelo artificial:** coordinación, movimiento, equilibrio y aprendizaje motor.
+- **Hipotálamo artificial:** regulación de energía, temperatura, desgaste, recarga y estados de mantenimiento.
+- **Tronco y médula artificiales:** buses principales, reflejos protectores y latencias bajas; la médula no se confunde con la columna vertebral.
+- **Sentidos:** visión, audición, tacto, temperatura, señales químicas/olfativas, propiocepción, y comunicaciones entre módulos.
+- **Memoria:** local, distribuida, contextual, motora, sensorial, histórica y recuperable.
+- **Supervisor ético:** marco de los Diez Mandamientos del Cerebro Artificial.
+
+Documento de antecedentes conservado: `02_ARQUITECTURA/PRINCIPIO_CEREBRO_MODULAR_HEMISFERIOS_Y_REDES.md`.
+
+## IX. ¿Podría existir en una moneda de un centavo?
+
+CFB quiere explorar una versión extremadamente miniaturizada, del tamaño aproximado de una moneda de un centavo de Estados Unidos (diámetro nominal **19,05 mm**, grosor aproximadamente **1,52 mm**).
+
+Esto **no está demostrado**. Una moneda no contiene por sí sola una cantidad ilimitada de computadoras autónomas. Si una esfera microscópica albergara funciones de cálculo y una cara de cubo memoria, aún habría que reservar volumen para conexiones de vértices, energía, fiabilidad, aislamiento y disipación de calor. Una cifra enorme de transistores no equivale al mismo número de CPU/GPU completas.
+
+Se propone modelar matemáticamente densidad de unidades, relaciones de escala y circuitos reales antes de presentar cifras de «trillones de neuronas artificiales».
+
+## X. Aplicación futura A: un cerebro para un compañero robótico
+
+En un androide, la arquitectura podría ser evaluada como sistema de percepción, memoria asociativa, aprendizaje, reflejos, movimiento y protección. Su eficiencia debe compararse con las soluciones convencionales: CPU/GPU centrales, memorias jerárquicas, aceleradores neuromórficos y redes distribuidas. Si no demuestra ventajas, la hipótesis debe corregirse o descartarse.
+
+**Primer entorno de investigación:** simulación en software y agentes virtuales en Unity u otro entorno controlado. Registrar fallos de memoria, precisión de asociaciones, latencia y errores éticos antes de plantear hardware.
+
+## XI. Aplicación futura B: asistencia a memoria, Alzheimer y educación
+
+CFB imagina que una unidad auxiliar diminuta podría ayudar a recuperar información o acompañar procesos de aprendizaje. Hay que separar:
+
+1. **Asistencia no invasiva y educativa:** agendas, pistas, reconocimiento contextual, ayudas personalizadas y prácticas de estudio, con permiso del usuario. Es la línea más accesible para pruebas de software.
+2. **Neuroprótesis experimental:** intervenir en actividad cerebral requiere capacidad de interpretar señales, evaluación neurológica, ingeniería médica, consentimiento y regulación. No existe evidencia de que un «cerebro de moneda» como el propuesto cure Alzheimer o maximice la inteligencia.
+
+**En Alzheimer**, parte del problema incluye daño progresivo de redes y neuronas, no solo «olvidar el lugar» de un recuerdo intacto. Restaurar datos digitales por sí solo no sustituye las funciones biológicas lesionadas. No intentar experimentos de estimulación cerebral doméstica.
+
+En educación, una persona que aprende más despacio no debe considerarse inferior; las herramientas deben respetar autonomía, capacidades, ritmo y diversidad. Un diseño de ayuda debe demostrar mejoras reales sin etiquetar al usuario.
+
+## XI bis. Aplicación futura C: ADÁN / EVA — convivencia afectiva e intimidad humana adulta
+
+**Aclaración de CFB del 24 de noviembre de 2026:** la compañía robótica propuesta no se limita a tareas domésticas, conversación ni asistencia. CFB incorpora explícitamente la posibilidad de **reconocimiento corporal, contacto físico e interacción íntima entre adultos**, como opción futura para un humanoide de nombre clave **ADÁN o EVA**.
+
+Esta ampliación exige **consultar sexólogos/as, especialistas en medicina sexual, médicos, químicos, científicos de materiales, especialistas en higiene, ingenieros biomédicos, profesionales de ética y privacidad**, además de las especialidades técnicas ya previstas. No es una promesa de satisfacción física, seguridad clínica ni conciencia de la máquina.
+
+Antes de cualquier androide físico, el control debe **aprender y someterse a pruebas en un videojuego o simulador**, concentrándose en reconocimiento corporal, contacto seguro, consentimiento explícito y reversible, detección de límites, parada inmediata, temperatura, presión, privacidad y fallos. No se necesitan escenas gráficas para verificar decisiones y fuerzas simuladas. Nunca dar por segura una relación íntima real por el resultado de una simulación.
+
+**[Documento íntegro con mensaje literal, especialistas y protocolo de ADÁN / EVA](../04_APRENDIZAJE/ADAN_EVA_INTIMIDAD_SALUD_SEXUAL_Y_SIMULACION_PREVIA_2026-11-24.md).**
+
+## XI ter. Núcleo inicial de aprendizaje — genética como analogía funcional
+
+CFB propone que, además de memorias particulares distribuidas, ADÁN / EVA disponga de **mecanismos iniciales para aprender a aprender**. La analogía biológica se basa en que la herencia genética contribuye al desarrollo y organización de circuitos, que después se refinan con experiencias. **No equivale a un disco central con todas las memorias heredadas**. Para el robot, esto inspira reglas de atención, evaluación de errores, selección de experiencias importantes, consolidación, aplicación en entornos nuevos y protección de lo aprendido. **La localización física no está decidida por CFB**: no se añade automáticamente una nueva pieza al bosquejo esfera-cubo.
+
+La memoria de una experiencia y las reglas para aprender de ella son cosas diferentes. La arquitectura sigue siendo una teoría conceptual no probada. **[Documento con explicación completa y mensaje literal de CFB](../04_APRENDIZAJE/TEORIA_CFB_HERENCIA_BIOLOGICA_Y_NUCLEO_APRENDER_2026-11-24.md).**
+
+## XI quater. Genética especial y músculos para el cuerpo de ADÁN / EVA
+
+CFB amplía la teoría desde los módulos del cerebro al **cuerpo muscular humanoide**: la genética debe figurar como campo especial por la posibilidad futura de músculo biológico vivo y por sus relaciones con desarrollo, contracción, regulación y mantenimiento celular. Además propone fibras musculares sintéticas y fibras tipo óptico para transmisión de señales y resistencia a tensiones. **Se distinguen funciones:** actuadores que contraen, tendones/refuerzos que soportan carga y fibras ópticas/conductoras que transmiten información o registran esfuerzo; un mismo material convencional no realiza obligatoriamente las tres.
+
+La robótica biohíbrida y los actuadores de fibra tienen antecedentes científicos, pero no demuestran que el cuerpo completo ADÁN/EVA pueda construirse ni que los tejidos vivos no necesiten nutrición y mantenimiento. **Esta es una extensión conceptual, no un experimento realizado**. Se integran genética, biología de tejidos, química, materiales, fotónica y seguridad entre las profesiones futuras a consultar.
+
+**[Documento de CFB, mensaje literal y antecedentes científicos](TEORIA_CFB_GENETICA_MUSCULOS_BIOHIBRIDOS_Y_FIBRAS_INTELIGENTES_2026-11-24.md).**
+
+## XII. Los Diez Mandamientos y la seguridad de un sistema muy potente
+
+El cerebro artificial, si alguna vez se construye, debe seguir la propuesta ética de CFB documentada en `03_ETICA/LOS_DIEZ_MANDAMIENTOS.md`: proteger personas, no quitar vidas, respetar autonomía, autoprotección subordinada a riesgos humanos, no mentir ni robar ni degradar, no ejecutar órdenes contradictorias y pedir ayuda, evitar conductas codiciosas dañinas. Las formulaciones originales y excepciones deben mantenerse, revisarse y probarse sin fingir que son ya software infalible.
+
+Para una memoria personal o neuroprótesis, además: **consentimiento, privacidad de recuerdos, integridad de datos, derecho a desconexión, auditoría y supervisión médica cuando corresponda**.
+
+## XII bis. Modo reposo y «sueño artificial» en la teoría de CFB
+
+CFB pregunta si el cerebro humano, cuando dormimos, conserva actividad y puede reorganizar recuerdos, y si ADÁN / EVA podrían tener un equivalente funcional. **La actividad neuronal del sueño humano continúa y varía entre NREM y REM; no es una desconexión total ni una mínima latencia permanente**. La reactivación de experiencias (memory replay) ofrece una analogía para un período de **procesamiento offline** en el cerebro artificial: recuperar caminos de Minecraft, revisar errores, reforzar asociaciones multisensoriales y explorar estrategias que el robot no ejecutaría físicamente mientras reposa.
+
+**Seguridad:** durante reposo, el control de simulación interna debe estar separado del control físico del cuerpo; la médula y el control de seguridad supervisan riesgos reales pero no convierten pesadillas simuladas en órdenes motoras. Los recuerdos íntimos requieren permisos estrictos. Generar escenarios no prueba que la IA experimente sueños de forma consciente.
+
+Esta ampliación conserva el mensaje literal de CFB (incluida su broma del árbol y sus experiencias con sueños), las diferencias entre parasomnias y sueños normales, las publicaciones sobre replay y un ensayo virtual futuro propuesto para medir mejora del camino a casa tras descansar: [capítulo íntegro](../04_APRENDIZAJE/SUENO_ARTIFICIAL_REACTIVACION_MEMORIA_Y_SEGURIDAD_2026-11-24.md).
+
+## XIII. Posibles experimentos FUTUROS para evaluar la propuesta teórica (ninguno ejecutado)
+
+### Fase 1 — Definir el funcionamiento lógico de una unidad
+Especificar una «esfera» virtual con estado finito, capacidad y coste; «caras» con memoria y «vértices» con buses de ida/retorno. Definir 2, 4, 8 o 24 orientaciones **virtuales distinguibles** y comparar el coste de reconfiguración. El número es parámetro del experimento, no propiedad mágica de una esfera.
+
+### Fase 2 — Crear una red
+Conectar entre sí decenas y luego miles de cubos **fijos**, con cambios de estado internos a sus esferas. Medir latencia, ancho de banda, errores, memoria consumida, carga energética simulada y efecto de fallos en enlaces.
+
+### Fase 3 — Enseñar asociaciones multisensoriales
+Asociar registros de imagen, sonido, «olor» como vector simbólico y contexto. Consultar primero por olor, después por imagen, luego por sonidos. Comprobar aciertos, falsos recuerdos, recuperación parcial, duplicación de datos y conflictos entre episodios similares.
+
+### Fase 4 — Medir resiliencia
+Desconectar parte de la red y comprobar cuánto contenido puede recuperar, qué pierde y cómo se reorganiza. Comparar con otros sistemas distribuidos sin esferas giratorias para decidir si el diseño aporta realmente valor. Esto explora **tolerancia a fallos en ingeniería**, no reproduce directamente la hidrocefalia.
+
+### Fase 5 — Comparar con alternativas actuales
+Control experimental con una misma cantidad de operaciones, memoria y energía: soluciones clásicas basadas en GPU, redes neuronales, memorias vectoriales, arquitecturas neuromórficas y sistemas distribuidos. Evaluar resultados y costes sin favorecer por adelantado el modelo CFB.
+
+### Fase 6 — Físico, solo si los resultados justifican hacerlo
+Consultar expertos en MEMS, nanofabricación, electrónica, energía y materiales sobre giros microscópicos, contactos de rotación, desgaste, calor y viabilidad. Una **simulación** no demuestra que el rotor de una esfera microscópica pueda fabricarse, alimentarse o conectarse.
+
+### Fase 7 — Usos médicos, únicamente bajo marcos clínicos y regulatorios
+Primero tecnologías externas no invasivas con consentimiento. Nunca probar implantes, estimulación eléctrica, fármacos o métodos experimentales en seres humanos por cuenta propia.
+
+**Un resultado contrario también es valioso:** si los giros no mejoran almacenamiento, asociación o energía frente a un circuito fijo, eso obliga a revisar la teoría. La investigación debe ser falsable y reproducible.
+
+## XIV. Qué demuestra esta investigación y qué no demuestra
+
+| Afirmación | Estado honesto |
+|---|---|
+| Existen neuronas, células gliales y sinapsis observables | **Hecho establecido** |
+| Hay recuerdos representados por redes distribuidas | **Investigación con evidencia considerable** |
+| El cerebro puede mostrar adaptación extraordinaria en algunos casos de hidrocefalia | **Casos clínicos documentados** |
+| Un cubo fijo y esfera giratoria con memoria en cara y buses en vértices funcionará | **Hipótesis no probada** |
+| Nueve unidades ideales con 24 estados cada una tienen 24^9 configuraciones | **Resultado matemático condicionado** |
+| Cada configuración almacena automáticamente una imagen completa | **No se sigue de las matemáticas** |
+| Pueden colocarse billones/trillones de GPU autónomas dentro de un centavo | **No demostrado y muy alejado de capacidades conocidas** |
+| Un módulo de moneda puede curar Alzheimer o volver a alguien el más inteligente | **No demostrado; no prometer** |
+| El diseño permite formular experimentos útiles de memoria asociativa | **Sí, como programa de investigación** |
+
+## XV. Preguntas que mantenemos abiertas
+
+¿Girar físicamente la esfera aporta ventaja frente a reconfigurar contactos electrónicos sin movimiento? ¿Cómo recibe energía el rotor? ¿Qué lectura hace la memoria de cara? ¿Cómo se implementan buses bidireccionales en vértices? ¿Cómo evitar recuerdos falsos al asociar olores e imágenes parecidos? ¿Qué parte de la memoria debe guardarse localmente y cuál repartida? ¿Cómo mide la red su incertidumbre? ¿Qué relación hay entre redundancia y resiliencia? ¿Cómo mejorar seguridad y privacidad? ¿Qué sacrificamos al intentar miniaturizar la unidad hasta el tamaño de una moneda? ¿Qué preguntas sobre neuroplasticidad son respondibles con datos, y cuáles son todavía especulación?
+
+## XVI. Anexo de expresiones textuales de CFB conservadas en el chat actual
+
+**Las siguientes frases se guardan tal como fueron escritas, sin corregir la ortografía. No representan los chats originales completos de meses anteriores.**
+
+> el serebro se conecta por chispas selulosa y asucar so un chispaso y HAAAAAAA , ya me acorde donde esta el destornillador
+
+> eso deriva de que sin esa microbateria el chispaso de HO! se me prendio la lamparita ... no tonto ese es el foco  ... si si ya se donde deje el cargador ... seria la parte que movilisa las consiencia de lo inconciente de la falta de memoria eso seria util para un medicamento para los que sufren de alseimer
+
+> es que tenienedo miles de micro cpu gpu o memorias del tamanio de una neurona las personas que sufren de alseimer perdid de la memoria y asta personas que son lentas para estudiar apornder o deducir le ayudaria a un maximo de su comprencion con solo un cerebro del tamanio de una mpneda de centavo
+
+> si en una ineurona entra un micro cpu deveria entrar tambien gpu  so en una moneda entran trillones de selusolsa con su propio comportamineros?
+
+> esa es la esfera en el cubo ... imagina una esfera con 1 gpu , y esa esfera entra en un cubo que ase contacto con otro cubo cada giro proporciona trillones de combinaciones de imagenes recuerdas que 1 bit es una parte de 1bay o como se llame so 10000000 . el 1 es inforlacion y el cero la catidad de veces que se puede almacenar segun esto en esos trillones de combinaciones no es necesario guardar informasion en un solo lado podria aser que la memoria auditiva retenga junto al sonido la imagen , la memoria olfativa , retenga el olor e imagenes , y porque lo recuerda , o por el aroma o por la imagen
+
+> en la teoria el cubo seria fijo y la esfera la que gira so en una moneda de 1 centavo entran trillones de combinaciones
+
+> el lado liso del cubo es la memoria micro particular  y los vertices o esquinas las conecciones bus de ida y retorno o como quieran llamarlos . pero esto no es el dicenio real es un bosquejo de donde ira que cosa y por que
+
+> bueno pon todo esto como una gran teoria la selulas del cerebro no estan comprobados pero como es que un hombre que perdio la mayor parte del cerebro sea el mas inteligente y desarrollado ?
+
+**Nota de integridad:** el texto literal anterior se conserva como historia de las preguntas formuladas; las correcciones científicas y arquitectónicas están señaladas en el resto de este documento. No se inventan conversaciones antiguas, resultados, dibujos históricos ni acuerdos científicos.
+
+---
+
+## Bibliografía de referencia verificada para esta versión
+
+1. NIH (2024), «Study reveals unseen details of human brain structure»: https://www.nih.gov/news-events/nih-research-matters/study-reveals-unseen-details-human-brain-structure
+2. MIT News (2024), «Technologies enable 3D imaging of whole human brain hemispheres at subcellular resolution»: https://news.mit.edu/2024/technologies-enable-3d-imaging-whole-human-brain-hemispheres-subcellular-resolution-0617
+3. *Nature Communications* (2022), «Brain-wide mapping reveals that engrams for a single memory are distributed across multiple brain regions»: https://www.nature.com/articles/s41467-022-29384-4
+4. *Frontiers in Neuroscience* (2011), «Revisiting Hydrocephalus as a Model to Study Brain Resilience»: https://pmc.ncbi.nlm.nih.gov/articles/PMC3252565/
+5. McGill University, «Can You Live Without a Brain?»: https://www.mcgill.ca/oss/article/health-you-asked/it-true-you-can-live-without-brain
+6. *Nature* (2007), «The man with a hole in his brain»: https://www.nature.com/news/2007/070716/full/news070716-15.html
+7. *Scientific Reports* (2019), «Life without a brain: Neuroradiological and behavioral evidence of neuroplasticity necessary to sustain brain function in the face of severe hydrocephalus»: https://www.nature.com/articles/s41598-019-53042-3
+8. Stanford CS101, «Bits and Bytes»: https://web.stanford.edu/class/cs101/bits-bytes.html
+9. NINDS, «Brain Basics»: https://www.ninds.nih.gov/health-information/public-education/brain-basics
+10. Documento original del proyecto, privado: `02_ARQUITECTURA/PRINCIPIO_CEREBRO_MODULAR_HEMISFERIOS_Y_REDES.md`.
+11. Documento original del proyecto, privado: `02_ARQUITECTURA/ESFERA_CUBO_GIROS_Y_MEMORIA_MULTISENSORIAL_2026-11-24.md`.
+12. Notas originales del proyecto, privadas: `06_PREGUNTAS/HIPOTESIS_MEMORIA_ENERGIA_Y_ALZHEIMER_2026-11-24.md` y `06_PREGUNTAS/CEREBRO_AUXILIAR_MONEDA_MEMORIA_Y_APRENDIZAJE_2026-11-24.md`.
+
+**Conclusión editorial:** la gran teoría CFB no afirma haber reproducido el cerebro humano. Propone una **arquitectura distribuida y asociativa** con un bosquejo geométrico específico, una motivación humana, hipótesis comprobables y una ruta experimental. Los hechos ya establecidos sirven para corregirla y mejorarla, no para fingir que está demostrada.
+
+---
+
+**Creación y desarrollo del proyecto: CFB – GPT-5 / GPT-6.**  
+**Futuros anexos:** GPT posteriores, investigadores y colaboradores, con fecha, función y contribuciones verificables.  
+**Repositorios y documentos de origen: privados hasta autorización expresa de CFB.**
+
+
+**FIN ARCHIVO COMPLETO 3: `02_ARQUITECTURA/GRAN_TEORIA_CFB_ESFERA_CUBO_MEMORIA_Y_NEUROPLASTICIDAD_2026-11-24.md`**
+
+
+---
+
+## ARCHIVO COMPLETO NUEVO O REVISADO 4/6: `08_COLABORACION/INVITACION_FUTURA_A_INVESTIGADORES.md`
+
+# Invitación futura: contribuyamos a una generación de inteligencias artificiales autónomas
+**BORRADOR PRIVADO — NO DIFUNDIDO.** Preparado para revisión de CFB cuando decida abrir el repositorio o publicar una convocatoria.
+
+## Presentación
+Este es el proyecto conceptual **Cerebro Artificial — CFB y GPT-5/GPT-6**. Surgió de una pregunta profundamente humana: ¿podemos imaginar un compañero/a artificial que converse, recuerde, aprenda de su entorno y encuentre soluciones útiles para la vida diaria, respetando la libertad y el bienestar de las personas?
+
+Durante meses hemos explorado ideas de cerebro, cerebelo y médula artificiales; memoria y aprendizaje; sensores, tacto, equilibrio y reflejos; regulación energética; miniaturización de unidades de procesamiento; y la arquitectura «esfera = microprocesador, cubo = interconexiones».
+
+El centro ético del proyecto son **los Diez Mandamientos del Cerebro Artificial**: proteger la vida humana, no matar, respetar autonomía, mantener autoprotección proporcionada, no engañar o robar, rechazar órdenes conflictivas y solicitar ayuda cuando sea necesario. Son un marco **en investigación**, no una garantía de seguridad.
+
+## Invitamos a revisar preguntas reales, no a creer promesas
+**La tecnología completa todavía no existe**. No afirmamos haber construido un robot autónomo, una mente consciente ni un microprocesador equivalente a una neurona. Las propuestas incluyen hipótesis difíciles de realizar y, posiblemente, hipótesis que acabarán descartándose.
+
+Nos interesarían aportes críticos o experimentales de:
+- Neurociencia y modelos de aprendizaje.
+- Microelectrónica, chips y computación neuromórfica.
+- Ingeniería térmica, energía, refrigeración y materiales.
+- Memristores, iontrónica, polímeros y biología sintética.
+- Robótica y sistemas de sensores/actuadores.
+- Simuladores dinámicos tipo Minecraft y Unity.
+- Seguridad, ética, gobernanza, privacidad y accesibilidad.
+- Documentación, traducción, diseño de ensayos reproducibles.
+
+## Línea de convivencia íntima adulta — ADÁN / EVA (añadida por CFB, 24/11/2026)
+
+El propósito del humanoide no se limita a tareas cotidianas. CFB pide incluir como **campo opcional de investigación** la compañía afectiva y la capacidad de interacción íntima física entre **adultos con consentimiento**, sin dar por construida ni probada esa capacidad.
+
+En la futura convocatoria también interesarían aportaciones de **sexología clínica, medicina sexual, ginecología, urología, dermatología, salud mental, rehabilitación, química, ciencia de materiales biocompatibles, higiene, prevención de infecciones, ingeniería biomédica, sensores táctiles, robótica blanda, privacidad y bioética**. El propósito es comprender necesidades humanas, riesgos y criterios responsables, no pedir pruebas con personas.
+
+CFB solicita **una simulación en videojuego antes de cualquier humanoide ADÁN o EVA**: interacción social y límites, reconocimiento del cuerpo y postura, presión y movimientos simulados, consentimiento reversible, respeto del rechazo, parada inmediata, privacidad y condiciones de fallo. No se requiere representación sexual gráfica para estudiar esos mecanismos de seguridad. La simulación no certifica hardware ni autoriza ensayos físicos.
+
+**[Capítulo completo ADÁN / EVA](../04_APRENDIZAJE/ADAN_EVA_INTIMIDAD_SALUD_SEXUAL_Y_SIMULACION_PREVIA_2026-11-24.md).**
+
+## Genética y cuerpo muscular — línea especial señalada por CFB
+
+El proyecto ADÁN/EVA necesita estudiar la posible interacción entre **músculos biológicos cultivados, fibras contráctiles sintéticas, tendones o refuerzos que transmitan fuerza, fibras ópticas para señales y sensado mecánico, y el cerebro/cerebelo/médula artificiales**.
+
+**CFB destaca expresamente la genética como una especialidad propia**, junto con biología celular, ingeniería de tejidos, biofabricación, química, fotónica, biomecánica, fisiología muscular, robótica blanda y seguridad biomédica. La genética sería pertinente para **músculos vivos**, no requisito para todas las fibras sintéticas. La división es un bosquejo teórico de funciones; ningún humanoide se ha fabricado ni se han hecho ensayos.
+
+La futura invitación, **si y solo si CFB autoriza publicarla**, puede solicitar revisión crítica de fuerza, tensión, nutrición de tejidos, sensores ópticos, transmisión de datos, fallos por flexión y consecuencias éticas. [Capítulo completo](../02_ARQUITECTURA/TEORIA_CFB_GENETICA_MUSCULOS_BIOHIBRIDOS_Y_FIBRAS_INTELIGENTES_2026-11-24.md).
+
+## Tipos de colaboración
+Compartir publicaciones de calidad; identificar errores dimensionales; proponer un protocolo de prueba; crear simulaciones verificables; revisar definiciones de mandamientos; comentar costes y problemas de integración; ofrecer una crítica argumentada o material de referencia. **Ninguna aportación exige ofrecer dinero, acceso a secretos ni propiedad intelectual exclusiva.**
+
+## Transparencia
+Solicitamos distinguir opinión de experimento, hipótesis de producto, resultados medidos de posibilidades. La autoría histórica es de CFB con aportes de GPT-5/GPT-6; los futuros colaboradores tendrán reconocimiento por sus contribuciones. La política definitiva de licencias y admisión de aportes se decidirá antes de publicación.
+
+## Próxima etapa
+Preparar material accesible, debatir asuntos pendientes, diseñar una prueba simple de agente virtual que aprenda, explore y respete mandamientos, y documentar los resultados. No poner personas ni animales en riesgo con prototipos no validados.
+
+**Este borrador aún no es una convocatoria activa porque el repositorio permanece PRIVADO.**
+
+---
+**CFB – GPT-5 / GPT-6** · Anexos: futuros GPT y colaboradores, con fechas y contribuciones identificadas. **Repositorio PRIVADO; borrador no publicado.**
+
+
+**FIN ARCHIVO COMPLETO 4: `08_COLABORACION/INVITACION_FUTURA_A_INVESTIGADORES.md`**
+
+
+---
+
+## ARCHIVO COMPLETO NUEVO O REVISADO 5/6: `04_APRENDIZAJE/TEORIA_CFB_HERENCIA_BIOLOGICA_Y_NUCLEO_APRENDER_2026-11-24.md`
+
+# TEORÍA CFB — LA HERENCIA BIOLÓGICA COMO INSPIRACIÓN PARA UN NÚCLEO QUE APRENDE
+
+**Fecha:** 24 de noviembre de 2026  
+**Estado:** propuesta teórica del proyecto Cerebro Artificial / ADÁN–EVA, sin prototipo ni ensayo ejecutado. **PRIVADO**.  
+**Atribución:** idea de CFB; análisis científico, organización y redacción con GPT-6 (modelo desarrollado por OpenAI; OpenAI no patrocina institucionalmente el proyecto).
+
+## 1. Frase literal de CFB — sin alterar su ortografía
+
+> se dice que parte de nuestra genetica lleva siglos de programasion ... que selulas an modificado para una cora evolucion so en una parte muy oculta como el disco rigido tendria en el cerebro una gravasion la que le de el propocito de aprender seleccionar y mantener o aplicar lo aprendido
+
+**Nota de integridad:** este párrafo reproduce el mensaje actual de CFB, pero no se presenta como una charla histórica recuperada. El comentario siguiente distingue evidencia e hipótesis artificial.
+
+## Extensión posterior de CFB: la genética también es parte del cuerpo físico
+
+CFB precisó que **la genética será un punto especial también para estudiar músculos vivos** en un androide y su posible combinación con fibras sintéticas, comunicaciones por fibra óptica y tendones resistentes a la tracción. Esta nueva rama se separa de la metáfora de «herencia genética» aplicada a las reglas de aprendizaje artificial: aquí hablamos de posibles **tejidos biológicos reales** y sus requisitos metabólicos, mecánicos y de bioseguridad. [Ver nuevo capítulo de genética y músculos](../02_ARQUITECTURA/TEORIA_CFB_GENETICA_MUSCULOS_BIOHIBRIDOS_Y_FIBRAS_INTELIGENTES_2026-11-24.md).
+
+## 2. Pregunta esencial
+
+¿Trae el cerebro biológico mecanismos heredados que predisponen a **explorar, seleccionar información importante, mantener aprendizajes y ponerlos en práctica**? Y, para nuestro androide, ¿debería existir un **núcleo inicial persistente de reglas para aprender** antes de construir recuerdos con experiencias reales?
+
+**Enunciado de trabajo de CFB:** no basta con fabricar capacidad de almacenamiento. El sistema requiere algo parecido a un **mecanismo basal de aprendizaje**, que determine cómo observar, qué consecuencias tienen valor, cómo cambiar asociaciones, qué retener y cuándo aplicar la memoria.
+
+## 3. La biología: tres planos que no se deben confundir
+
+### A. Evolución entre generaciones
+
+Variantes genéticas influyen en el desarrollo, funcionamiento y organización de sistemas neuronales. La selección natural y otros procesos evolutivos modifican poblaciones a lo largo de generaciones, generalmente durante escalas temporales enormes. Los genes no son un disco donde se hayan grabado como películas todas las experiencias de los antepasados.
+
+La herencia puede influir en **capacidades, predisposiciones y mecanismos de aprendizaje**, pero NO ofrece un objetivo consciente único de «aprender todo» ni almacena literalmente las memorias episódicas de generaciones anteriores.
+
+### B. Desarrollo y circuitos iniciales
+
+La actividad de los genes, las señales celulares y las interacciones con el ambiente organizan circuitos durante el desarrollo. Hay comportamientos con componentes innatos y otros adquiridos, y **la división no es absoluta**. El cerebro no nace con todas sus conexiones ya terminadas; sus redes se desarrollan y ajustan con experiencias.
+
+### C. Aprendizaje individual, sinapsis y persistencia
+
+Cuando un individuo aprende, pueden cambiar la fuerza y el número de conexiones, la excitabilidad, la producción de proteínas y la organización de las redes. La actividad neuronal puede regular la expresión de genes, que a su vez contribuye a plasticidad y consolidación. Estos cambios están **distribuidos** y se producen a distintas escalas temporales.
+
+**No existe evidencia de un disco rígido oculto único donde el cerebro aloje todos los recuerdos y un «programa maestro» completamente independiente de las redes.** ADN y circuitos tienen funciones relacionadas pero distintas.
+
+## 4. El paralelismo útil para ADÁN/EVA — ROM conceptual, memoria y reglas de modificación
+
+La analogía con computadoras puede ayudar, pero **no es equivalencia anatómica**.
+
+| Comparación conceptual de CFB | Propuesta para el robot | Límite de la comparación |
+|---|---|---|
+| **Genética heredada / predisposiciones** | Reglas iniciales de desarrollo y aprendizaje; límites de seguridad y necesidades básicas | El ADN no es un firmware electrónico ni un manual completo de conducta |
+| **«Disco» o grabación basal** | Almacenamiento protegido de configuración inicial y mecanismos para aprender | No representa un órgano oculto único del cerebro humano |
+| **Memoria de trabajo** | Contexto inmediato del entorno y de una tarea | No debe confundirse con RAM de hardware literal |
+| **Memoria de experiencia** | Registro de observaciones, acciones y consecuencias | Guardar un log no demuestra que se aprendió |
+| **Habilidades consolidadas** | Procedimientos y asociaciones que funcionan en varios escenarios | Deben someterse a pruebas y poder corregirse |
+| **Selección de qué aprender** | Sistema de atención, detección de novedades, objetivos, error de predicción y seguridad | No hay una sola señal que determine por sí misma la importancia |
+| **Sueño / reposo** | Reorganizar experiencias y ensayar hipótesis de forma offline | No demuestra sueño consciente |
+
+**Principio de ingeniería de CFB:** conservar el motor que permite aprender, aunque los conocimientos concretos cambien. Separar (a) mecanismos iniciales estables, (b) memorias adquiridas, (c) experiencias de entrenamiento y (d) acciones/decisiones, con versiones y controles de seguridad.
+
+## 5. Seleccionar una experiencia importante no es solamente recibir placer
+
+En neurociencia se estudian mecanismos de atención, saliencia, novedad, error y motivación. Circuitos dopaminérgicos pueden participar en **errores de predicción de recompensa**: diferencias entre lo que se esperaba y lo que sucedió. Pero la dopamina **no es solo una sustancia de placer**, y el aprendizaje requiere varios sistemas en cooperación.
+
+En ADÁN / EVA conviene distinguir:
+- **Relevancia para tarea:** dónde estaba la madera, cómo volver a casa.
+- **Novedad:** una cueva nunca observada.
+- **Resultado:** acción útil o inútil y qué condiciones influyeron.
+- **Riesgo:** peligro para personas o para el robot; seguridad prioritaria.
+- **Incertidumbre:** ¿está seguro o necesita pedir ayuda?
+- **Persistencia:** qué conocimiento es útil conservar frente a datos pasajeros.
+- **Ética:** consentimiento, privacidad y Diez Mandamientos, que no pueden desactivarse por una recompensa de videojuego.
+
+La regla artificial de seleccionar información es una **decisión de diseño y evaluación**, no una afirmación de que ya sepamos copiar todas las motivaciones humanas.
+
+## 6. Ejemplo de Minecraft — nace sin el camino a casa, pero no sin mecanismos
+
+**Situación inicial:** ADÁN reconoce ciertos sensores y acciones básicas, y tiene límites de seguridad. Todavía no conoce las reglas de Minecraft ni el mapa.
+
+1. **Explora:** se aleja de una casa y ve un árbol.
+2. **Observa:** intenta una ruta, encuentra un río y falla.
+3. **Compara:** descubre que su predicción del camino era equivocada.
+4. **Selecciona:** registra el río, el árbol, la posición de la casa y el resultado; no guarda cada píxel de cada segundo si no hace falta.
+5. **Modifica:** actualiza rutas, vínculos y probabilidad de éxito.
+6. **Descansa:** opcionalmente revisa la experiencia en un modo offline y prueba posibles rutas **sin ejecutar movimientos físicos**.
+7. **Vuelve a actuar:** trata de regresar en otro mapa o en condiciones diferentes.
+8. **Demuestra aprendizaje:** realiza mejor una tarea nueva que antes, no simplemente repite un camino memorizado.
+
+Esta cadena es **un currículo futuro teórico**, no un experimento ya hecho. La «capacidad de aprender» se distingue de «tener guardado un archivo».
+
+## 7. ¿Dónde quedaría esta función en la teoría esfera-cubo?
+
+- **Cubo fijo:** soporte conceptual.
+- **Cara lisa del cubo:** memoria micro particular.
+- **Esquina/vértice:** enlaces de ida y retorno con otros cubos.
+- **Esfera interior giratoria:** procesamiento hipotético y cambio de configuraciones de contacto.
+- **Módulos funcionales superiores:** atención, regulación de energía, supervisión de seguridad, memoria asociativa, planificación y aprendizaje.
+- **Núcleo inicial de aprendizaje:** **función lógica distribuida o protegida**, todavía NO localizada por CFB como pieza física definitiva. No convertir la metáfora del «disco oculto» en un nuevo componente geométrico sin que CFB lo decida.
+
+**Cuestión crítica:** en una red real, aprender requiere cambios persistentes y comprobables del estado, los enlaces o la estrategia. No basta con multiplicar configuraciones de esferas.
+
+## 8. Cuestiones de investigación pendientes
+
+¿Debe el núcleo de aprendizaje ser un módulo central o reglas repartidas en todas las unidades? ¿Cuáles reglas son invariables y cuáles se pueden adaptar? ¿Cómo se identifican recuerdos confiables frente a hipótesis imaginadas? ¿Cómo evitar el olvido de habilidades al adquirir otras? ¿Qué «necesidades» iniciales necesita un robot? ¿Qué diferencias muestran los resultados entre un agente con núcleo inicial de aprendizaje y uno con memoria pero sin modificación? ¿Puede justificar por qué conservó un dato? ¿Cómo impedir que objetivos de juego derroten prioridades éticas?
+
+## 9. Estado científico
+
+**Bien respaldado:** los genes influyen en el desarrollo del cerebro; circuitos neuronales pueden formarse mediante mecanismos genéticos y refinarse con experiencia; el aprendizaje implica plasticidad celular, sináptica y de circuitos.
+
+**No demostrado:** un depósito cerebral central oculto con grabaciones completas de generaciones anteriores; una función genética única con el propósito consciente de seleccionar todos los recuerdos; una implementación real de ese núcleo en los cubos/esferas de CFB.
+
+## 10. Referencias
+
+1. *Nature Reviews Neuroscience* (2025), «Three systems of circuit formation: assembly, updating and tuning»: https://www.nature.com/articles/s41583-025-00910-9
+2. *Nature Reviews Genetics* (2024), «Genetics of human brain development»: https://pmc.ncbi.nlm.nih.gov/articles/PMC10926850/
+3. *Nature Communications* (2019), «A critique of pure learning and what artificial neural networks can learn from animal brains»: https://www.nature.com/articles/s41467-019-11786-6
+4. *Nature Reviews Neuroscience* (2025), «Integrating innate and learned behavior through brain circuits»: https://pubmed.ncbi.nlm.nih.gov/40169295/
+5. *Neural Plasticity and Memory*, capítulo «Molecular Mechanisms of Synaptic Plasticity Underlying Long-Term Memory Formation»: https://www.ncbi.nlm.nih.gov/books/NBK3913/
+6. *Nature Reviews Neuroscience* (2025), «The curious case of dopaminergic prediction errors and learning associative information beyond value»: https://www.nature.com/articles/s41583-024-00898-8
+7. *Nature Reviews Neuroscience* (2022), «Evolution of central neural circuits: state of the art and perspectives»: https://www.nature.com/articles/s41583-022-00644-y
+
+**Conclusión:** CFB propone buscar el componente más importante de cualquier inteligencia que evolucione con sus experiencias: **no un almacén lleno de recuerdos de fábrica, sino reglas capaces de transformar la experiencia en conocimientos que persistan, se seleccionen y se utilicen cuando hagan falta**.
+
+---
+**CFB – GPT-5 / GPT-6. Anexos futuros: versiones posteriores de GPT y colaboradores reales, identificados por contribución y fecha. DOCUMENTO PRIVADO.**
+
+
+**FIN ARCHIVO COMPLETO 5: `04_APRENDIZAJE/TEORIA_CFB_HERENCIA_BIOLOGICA_Y_NUCLEO_APRENDER_2026-11-24.md`**
+
+
+---
+
+## ARCHIVO COMPLETO NUEVO O REVISADO 6/6: `02_ARQUITECTURA/MODULOS_Y_CONEXIONES.md`
+
+# Cerebro, cerebelo, médula y conexiones
+**Esquema de ingeniería ACTUAL elaborado a partir de temas conversados. NO es el dibujo ni la transcripción de un supuesto original.** El primer antecedente conocido fue una conversación de aproximadamente seis meses de antigüedad.
+
+## Organización funcional propuesta
+
+```mermaid
+flowchart TD
+    EXT[Entorno: personas, animales, objetos, peligros]
+    SEN[Sensores: ojos, micrófonos, tacto, olor, química, posición]
+    MED[Médula artificial: rutas de señales y reflejos]
+    CER[Cerebelo artificial: equilibrio, práctica y memoria motriz]
+    CBR[Cerebro artificial: percepción, conversación, memoria, planificación]
+    REG[Regulación tipo hipotálamo: energía, temperatura, hambre y estado]
+    ETI[Supervisor de los Diez Mandamientos y seguridad]
+    MOT[Actuadores: servos, pistones, voz y movimiento]
+    LOG[Telemetría y observación de fallos]
+    EXT --> SEN --> MED
+    MED <--> CER
+    MED <--> CBR
+    CBR <--> CER
+    CBR <--> REG
+    CER --> ETI
+    CBR --> ETI
+    REG --> ETI
+    ETI --> MED --> MOT
+    MOT --> EXT
+    CBR --> LOG
+    MED --> LOG
+    REG --> LOG
+```
+
+**Nota:** el diagrama es una **arquitectura modular funcional**, no muestra regiones anatómicas físicas ni prueba que existan estos componentes integrados. El supervisor no puede sustituir una evaluación de riesgos real.
+
+## Cerebro artificial
+Integrar percepción, recuerdos, lenguaje, orientación, decisiones y predicción de resultados. La capacidad de distinguir entre lo observado y lo supuesto es tan importante como responder deprisa. Pregunta principal: ¿cómo coordinar múltiples unidades aprendientes evitando errores y contradicciones?
+
+## Cerebelo artificial
+Aprender movimientos sin pedir instrucciones conscientes continuas para cada servo: postura, equilibrio, fuerza de agarre, pasos, corrección de torpezas, reflejos entrenados. Un movimiento exitoso se refina y automatiza; ante caída o sobrecarga, el sistema corrige y evita repetir fallos.
+
+## Médula espinal artificial
+Vías desde sensores a control y viceversa, con reflejos locales de protección: apartarse de una superficie demasiado caliente, limitar presión ante un objeto frágil, detener un actuador ante atrapamiento. En un robot, la columna es estructura mecánica protectora; la médula es sistema de comunicación/control: **no son sinónimos**.
+
+## Centro de regulación
+Sistemas que detectan «hambre» artificial —no como sufrimiento literal, sino necesidad de energía—, temperatura alta, caudal bajo, agotamiento de reservas y fallo de componentes. Deberían reducir funciones no esenciales, buscar recarga y pedir ayuda antes de comprometer seguridad.
+
+## Observabilidad
+Registrar entradas de sensores relevantes, acciones, intervenciones, límites de fuerza, gasto energético, velocidad de respuesta y errores. Evitar guardar innecesariamente información privada de personas. Controlar accesos a registros y mecanismos de detención segura.
+
+## Extensión corporal: genética, músculos y fibras de señal
+
+CFB introduce una posible línea de **cuerpo biohíbrido ADÁN/EVA**: fibras musculares biológicas cultivadas o sintéticas para producir movimiento; fibras tipo óptico para transmisión de señales o medición de tensión; y fibras/tendones estructurales para soportar carga. Los buses de ida y retorno conectan sensores con cerebro, cerebelo y médula artificial. La genética se estudia específicamente cuando intervienen **células y tejidos vivos**, no como componente necesario de la fibra óptica inerte. Es un bosquejo teórico, no un diseño físico probado.
+
+[Leer la nota íntegra sobre genética especial, fibras ópticas y músculos](TEORIA_CFB_GENETICA_MUSCULOS_BIOHIBRIDOS_Y_FIBRAS_INTELIGENTES_2026-11-24.md).
+
+## Falta investigar
+Distribución física real, buses de comunicación, latencias críticas, coordinación entre módulos y detección de un módulo comprometido. Ninguno de estos dibujos equivale a una construcción viable hoy.
+
+---
+**CFB – GPT-5 / GPT-6** · Anexos: futuros GPT y colaboradores, con fechas y contribuciones identificadas. **Repositorio PRIVADO; borrador no publicado.**
+
+
+**FIN ARCHIVO COMPLETO 6: `02_ARQUITECTURA/MODULOS_Y_CONEXIONES.md`**
+
+
+**FIN DEL ANEXO INTEGRAL — GENÉTICA Y MÚSCULOS BIOHÍBRIDOS. PRIVADO. CFB – GPT-5 / GPT-6.**
