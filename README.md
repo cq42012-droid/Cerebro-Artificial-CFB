@@ -19,6 +19,8 @@
 
 Fuentes metrológicas: NIST, prefijos SI https://www.nist.gov/pml/owm/metric-si-prefixes y guía de escritura https://www.nist.gov/pml/owm/writing-si-metric-system-units ; referencia sobre transistores experimentales https://www.nature.com/articles/s41467-026-75409-7 .
 
+**Rectificación posterior de CFB (24/11/2026):** el tamaño de referencia de las unidades de procesamiento es **el de una neurona biológica**, no el del átomo, el femtómetro ni un «nanomicrón». No existe un tamaño único oficial para todas las neuronas; el cuerpo neuronal suele medir del orden de micrómetros y sus prolongaciones se extienden mucho más. La arquitectura sigue siendo una teoría conceptual sin prototipo. **La cuestión decisiva es cómo materializar memoria y aprender de la experiencia, conservando habilidades entre partidas de Minecraft.** [Capítulo íntegro](04_APRENDIZAJE/TEORIA_MEMORIA_FISICA_APRENDIZAJE_PROGRESIVO_NEURONA_2026-11-24.md).
+
 ### ¿Por qué existe este proyecto?
 
 Hace meses nació una conversación sobre cómo imaginar un **compañero o compañera artificial** que pueda escuchar, conversar, recordar lo importante, ayudar en las dificultades cotidianas y aprender a desenvolverse con cierta autonomía. No una máquina que repita siempre las mismas órdenes: un sistema capaz de **explorar, aprender de sus errores, respetar a los demás y pedir ayuda cuando no sepa qué hacer**.
@@ -65,6 +67,7 @@ Son un **marco ético de trabajo**, en proceso de redacción y validación técn
 | Memoria multisensorial | [Esfera, cubo, giros y recuerdos por olor o imagen](02_ARQUITECTURA/ESFERA_CUBO_GIROS_Y_MEMORIA_MULTISENSORIAL_2026-11-24.md) | Palabras originales de CFB, bits, combinaciones y redes asociativas |
 | Ética | [Los Diez Mandamientos](03_ETICA/LOS_DIEZ_MANDAMIENTOS.md) | Diez reglas, excepciones y pruebas |
 | Aprendizaje | [Sentidos, memoria y autonomía](04_APRENDIZAJE/SENTIDOS_MEMORIA_Y_AUTONOMIA.md) | Exploración, tacto, equilibrio y entrenamiento |
+| Memoria física y aprender desde cero | [Teoría de la memoria material, escala neuronal y aprendizaje progresivo](04_APRENDIZAJE/TEORIA_MEMORIA_FISICA_APRENDIZAJE_PROGRESIVO_NEURONA_2026-11-24.md) | Neuronas y engramas, Minecraft por niveles, habilidades persistentes y frase original de CFB |
 | ADÁN / EVA — convivencia íntima | [Intimidad adulta, reconocimiento físico, salud sexual y simulación](04_APRENDIZAJE/ADAN_EVA_INTIMIDAD_SALUD_SEXUAL_Y_SIMULACION_PREVIA_2026-11-24.md) | Idea literal de CFB; especialistas, consentimiento, seguridad y ensayo virtual |
 | Simulaciones | [Plan Minecraft / Unity](05_SIMULADORES/PLAN_MINECRAFT_Y_UNITY.md) | Escenarios, métricas y plataformas reales |
 | Ciencia | [Dudas todavía sin resolver](06_PREGUNTAS/DUDAS_SIN_RESOLVER.md) | Preguntas para investigación y experimentos |
