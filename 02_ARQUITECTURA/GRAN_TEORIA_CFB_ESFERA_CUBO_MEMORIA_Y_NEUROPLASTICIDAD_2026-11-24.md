@@ -227,6 +227,14 @@ El cerebro artificial, si alguna vez se construye, debe seguir la propuesta éti
 
 Para una memoria personal o neuroprótesis, además: **consentimiento, privacidad de recuerdos, integridad de datos, derecho a desconexión, auditoría y supervisión médica cuando corresponda**.
 
+## XII bis. Modo reposo y «sueño artificial» en la teoría de CFB
+
+CFB pregunta si el cerebro humano, cuando dormimos, conserva actividad y puede reorganizar recuerdos, y si ADÁN / EVA podrían tener un equivalente funcional. **La actividad neuronal del sueño humano continúa y varía entre NREM y REM; no es una desconexión total ni una mínima latencia permanente**. La reactivación de experiencias (memory replay) ofrece una analogía para un período de **procesamiento offline** en el cerebro artificial: recuperar caminos de Minecraft, revisar errores, reforzar asociaciones multisensoriales y explorar estrategias que el robot no ejecutaría físicamente mientras reposa.
+
+**Seguridad:** durante reposo, el control de simulación interna debe estar separado del control físico del cuerpo; la médula y el control de seguridad supervisan riesgos reales pero no convierten pesadillas simuladas en órdenes motoras. Los recuerdos íntimos requieren permisos estrictos. Generar escenarios no prueba que la IA experimente sueños de forma consciente.
+
+Esta ampliación conserva el mensaje literal de CFB (incluida su broma del árbol y sus experiencias con sueños), las diferencias entre parasomnias y sueños normales, las publicaciones sobre replay y un ensayo virtual futuro propuesto para medir mejora del camino a casa tras descansar: [capítulo íntegro](../04_APRENDIZAJE/SUENO_ARTIFICIAL_REACTIVACION_MEMORIA_Y_SEGURIDAD_2026-11-24.md).
+
 ## XIII. Posibles experimentos FUTUROS para evaluar la propuesta teórica (ninguno ejecutado)
 
 ### Fase 1 — Definir el funcionamiento lógico de una unidad
