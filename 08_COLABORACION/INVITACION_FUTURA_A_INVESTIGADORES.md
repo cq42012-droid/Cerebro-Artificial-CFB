@@ -31,6 +31,14 @@ CFB solicita **una simulación en videojuego antes de cualquier humanoide ADÁN 
 
 **[Capítulo completo ADÁN / EVA](../04_APRENDIZAJE/ADAN_EVA_INTIMIDAD_SALUD_SEXUAL_Y_SIMULACION_PREVIA_2026-11-24.md).**
 
+## Genética y cuerpo muscular — línea especial señalada por CFB
+
+El proyecto ADÁN/EVA necesita estudiar la posible interacción entre **músculos biológicos cultivados, fibras contráctiles sintéticas, tendones o refuerzos que transmitan fuerza, fibras ópticas para señales y sensado mecánico, y el cerebro/cerebelo/médula artificiales**.
+
+**CFB destaca expresamente la genética como una especialidad propia**, junto con biología celular, ingeniería de tejidos, biofabricación, química, fotónica, biomecánica, fisiología muscular, robótica blanda y seguridad biomédica. La genética sería pertinente para **músculos vivos**, no requisito para todas las fibras sintéticas. La división es un bosquejo teórico de funciones; ningún humanoide se ha fabricado ni se han hecho ensayos.
+
+La futura invitación, **si y solo si CFB autoriza publicarla**, puede solicitar revisión crítica de fuerza, tensión, nutrición de tejidos, sensores ópticos, transmisión de datos, fallos por flexión y consecuencias éticas. [Capítulo completo](../02_ARQUITECTURA/TEORIA_CFB_GENETICA_MUSCULOS_BIOHIBRIDOS_Y_FIBRAS_INTELIGENTES_2026-11-24.md).
+
 ## Tipos de colaboración
 Compartir publicaciones de calidad; identificar errores dimensionales; proponer un protocolo de prueba; crear simulaciones verificables; revisar definiciones de mandamientos; comentar costes y problemas de integración; ofrecer una crítica argumentada o material de referencia. **Ninguna aportación exige ofrecer dinero, acceso a secretos ni propiedad intelectual exclusiva.**
 
