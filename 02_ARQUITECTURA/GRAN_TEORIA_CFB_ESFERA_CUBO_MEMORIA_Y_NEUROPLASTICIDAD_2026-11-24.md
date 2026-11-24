@@ -221,6 +221,12 @@ Antes de cualquier androide físico, el control debe **aprender y someterse a pr
 
 **[Documento íntegro con mensaje literal, especialistas y protocolo de ADÁN / EVA](../04_APRENDIZAJE/ADAN_EVA_INTIMIDAD_SALUD_SEXUAL_Y_SIMULACION_PREVIA_2026-11-24.md).**
 
+## XI ter. Núcleo inicial de aprendizaje — genética como analogía funcional
+
+CFB propone que, además de memorias particulares distribuidas, ADÁN / EVA disponga de **mecanismos iniciales para aprender a aprender**. La analogía biológica se basa en que la herencia genética contribuye al desarrollo y organización de circuitos, que después se refinan con experiencias. **No equivale a un disco central con todas las memorias heredadas**. Para el robot, esto inspira reglas de atención, evaluación de errores, selección de experiencias importantes, consolidación, aplicación en entornos nuevos y protección de lo aprendido. **La localización física no está decidida por CFB**: no se añade automáticamente una nueva pieza al bosquejo esfera-cubo.
+
+La memoria de una experiencia y las reglas para aprender de ella son cosas diferentes. La arquitectura sigue siendo una teoría conceptual no probada. **[Documento con explicación completa y mensaje literal de CFB](../04_APRENDIZAJE/TEORIA_CFB_HERENCIA_BIOLOGICA_Y_NUCLEO_APRENDER_2026-11-24.md).**
+
 ## XII. Los Diez Mandamientos y la seguridad de un sistema muy potente
 
 El cerebro artificial, si alguna vez se construye, debe seguir la propuesta ética de CFB documentada en `03_ETICA/LOS_DIEZ_MANDAMIENTOS.md`: proteger personas, no quitar vidas, respetar autonomía, autoprotección subordinada a riesgos humanos, no mentir ni robar ni degradar, no ejecutar órdenes contradictorias y pedir ayuda, evitar conductas codiciosas dañinas. Las formulaciones originales y excepciones deben mantenerse, revisarse y probarse sin fingir que son ya software infalible.
