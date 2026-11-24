@@ -8,6 +8,10 @@
 
 **Aclaración de autoría:** estas palabras son de CFB; las explicaciones técnicas siguientes son una elaboración de GPT-6. No se confunden con conversaciones históricas no recuperadas.
 
+## Extensión posterior: la capacidad inicial para aprender
+
+CFB pregunta si la herencia genética conserva, no los recuerdos personales antiguos, sino **instrucciones para la organización del cerebro y mecanismos que le permiten aprender, elegir información, mantener lo útil y aplicarlo después**. Esta formulación es compatible como **analogía** con genes, desarrollo y plasticidad, pero no implica que exista un disco duro cerebral central oculto. Para ADÁN/EVA, distinguir un mecanismo de aprendizaje basal y la memoria personal adquirida es una hipótesis de diseño adicional, aún sin implementación. [Documento íntegro](TEORIA_CFB_HERENCIA_BIOLOGICA_Y_NUCLEO_APRENDER_2026-11-24.md).
+
 ## 2. Corrección clave: la escala de referencia ES UNA NEURONA, no un átomo
 
 CFB precisa que la **escala orientativa de una unidad artificial debe compararse con una neurona biológica**. Su alusión a «10 a la 25» o al átomo NO es una especificación de que la esfera mida una fracción femtométrica ni de que vaya a fabricarse a escala atómica. **Queda corregida la interpretación anterior que tomaba «nanomicrón» como medida fijada por CFB.**
