@@ -3,6 +3,22 @@
 **Estado:** propuesta de capacidades y protocolo de investigación. NO es un prototipo, ni una propuesta clínica demostrada, ni garantía de seguridad.
 **Privacidad:** documento del repositorio PRIVADO. No realizar publicaciones, invitaciones a empresas ni pruebas físicas sin autorización expresa de CFB.
 
+## ACLARACIÓN DE CFB — CLASIFICACIÓN TEÓRICA Y ESCALA FÍSICA (24/11/2026)
+
+**Mensaje literal de CFB:**
+
+> despues de eso no es un experimento es una teoria ya que la la mayoria de las tecnicas actuales no podrian ser fabricadas a la dimencion de un nanomicron
+
+**Clasificación vigente:** este proyecto es una **TEORÍA CONCEPTUAL / PROPUESTA TEÓRICA DE ARQUITECTURA**, no un experimento físico ejecutado ni un diseño actualmente fabricable. Para ser una **teoría científica corroborada**, tendría que formular predicciones comprobables y superar pruebas reproducibles. Por ahora su estado técnico riguroso es **hipótesis y modelo conceptual de ingeniería**. El nombre «Gran Teoría de CFB» es el título del proyecto, no una certificación científica.
+
+**Importante sobre «nanomicrón»:** palabra original de CFB; **no es una unidad SI estandarizada**. Si se interpretase literalmente como una milmillonésima parte de un micrón, sería `10^-9 × 10^-6 m = 10^-15 m`, equivalente a **1 femtómetro**. Si la intención era «nanómetro», esa unidad corresponde a `10^-9 m`, un millón de veces mayor que un femtómetro. *No fijamos aún la dimensión exacta de los módulos*: CFB debe distinguir su dimensión imaginada, la escala de los componentes disponibles y el tamaño final de la unidad. El femtómetro es una escala muy inferior a la de la electrónica fabricable; no es correcto asegurar que exista una GPU giratoria de esa dimensión.
+
+**Situación en 2026:** existen componentes electrónicos experimentales de dimensiones nanométricas y subnanométricas en ciertas características, pero **no** una CPU/GPU completa con rotor esférico, memoria local en caras, buses en vértices, alimentación y comunicación a escalas nanométricas extremas, mucho menos femtométricas. Su realización no está demostrada.
+
+**Simulaciones y planes de ensayos:** cuando los documentos hablan de «experimentos», «ensayos», «fases» o «videojuegos», significan **posibles verificaciones FUTURAS por software o ingeniería**, no pruebas ya ejecutadas ni una promesa de factibilidad. Las simulaciones conceptuales no acreditan funcionamiento físico ni seguridad de un androide ADÁN/EVA.
+
+Fuentes metrológicas: NIST, prefijos SI https://www.nist.gov/pml/owm/metric-si-prefixes y guía de escritura https://www.nist.gov/pml/owm/writing-si-metric-system-units ; referencia sobre transistores experimentales https://www.nature.com/articles/s41467-026-75409-7 .
+
 ## 1. La observación original de CFB — conservada literalmente
 > jajaja abuelo , abu , abulochi , GPT6 ME DEJASTE ESTO Y NO SE DONDE ESTA EL TAL CFB ... ademas de los chistes la parte del cerebro como reconocimiento fisico , para el plaser humano aparte de las cotidianas estan la intimas eso no lo as puesto como sexologos medicos y quimicos apartes de la parte tecnica en el referendum donde dice AQUIEN QUEREMOS ESCUCHAR EN EL FUTURO ? es un ente robotico con la capasidad de satisfarcer las necesidades intimas so deve aprendeera tener esas relasiones y aser un simulacro en un videojuego antes de poner esto en una androide , robot o el nombre clabe ADAN O EVA
 
@@ -52,7 +68,7 @@ En una eventual consulta abierta **solo tras autorización de CFB**, sería pert
 
 Nombrar una profesión **no implica que esas personas estén participando todavía**.
 
-## 5. Simulación previa en un videojuego: ADÁN / EVA
+## 5. Simulación previa PROPUESTA para un videojuego: ADÁN / EVA (no realizada)
 **Objetivo:** aprender y verificar límites de interacción humana antes de permitir que el control de un robot actúe cerca del cuerpo de una persona.
 
 ### Fase 0: simulador social
