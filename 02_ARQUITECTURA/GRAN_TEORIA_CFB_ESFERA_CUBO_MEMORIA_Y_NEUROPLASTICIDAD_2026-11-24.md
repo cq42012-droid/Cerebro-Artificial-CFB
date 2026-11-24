@@ -25,6 +25,8 @@
 
 Fuentes metrológicas: NIST, prefijos SI https://www.nist.gov/pml/owm/metric-si-prefixes y guía de escritura https://www.nist.gov/pml/owm/writing-si-metric-system-units ; referencia sobre transistores experimentales https://www.nature.com/articles/s41467-026-75409-7 .
 
+**Rectificación posterior de CFB (24/11/2026):** el tamaño de referencia de las unidades de procesamiento es **el de una neurona biológica**, no el del átomo, el femtómetro ni un «nanomicrón». No existe un tamaño único oficial para todas las neuronas; el cuerpo neuronal suele medir del orden de micrómetros y sus prolongaciones se extienden mucho más. La arquitectura sigue siendo una teoría conceptual sin prototipo. **La cuestión decisiva es cómo materializar memoria y aprender de la experiencia, conservando habilidades entre partidas de Minecraft.** [Capítulo íntegro](04_APRENDIZAJE/TEORIA_MEMORIA_FISICA_APRENDIZAJE_PROGRESIVO_NEURONA_2026-11-24.md).
+
 ## I. Origen: por qué imaginar un cerebro artificial
 
 El proyecto parte de una necesidad humana concreta: imaginar un compañero artificial que pueda conversar, recordar, comprender necesidades, orientarse, desplazarse, aprender, proteger sin dominar y pedir ayuda cuando encuentre límites éticos o técnicos. No nació con la esfera y el cubo. Primero hubo una investigación dialogada sobre el cerebro humano, dos hemisferios, cerebelo, hipotálamo, tronco encefálico, médula espinal, redes neuronales, sentidos, memoria y autonomía. Más adelante CFB propuso un modelo físico conceptual: **una esfera de procesamiento dentro de un cubo de interconexiones**.
