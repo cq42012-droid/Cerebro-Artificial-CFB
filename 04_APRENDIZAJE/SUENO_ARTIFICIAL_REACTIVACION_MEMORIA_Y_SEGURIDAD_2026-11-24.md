@@ -150,6 +150,41 @@ Por eso, por analogía parcial con la atonía muscular del REM humano:
 ## 11. Preguntas abiertas
 ¿El sueño artificial necesita ritmos o fases diferenciadas? ¿Cómo se decide cuándo descansar? ¿Qué recuerdos deben reactivarse y cuáles borrarse? ¿Cómo evitar falsos recuerdos de escenas inventadas? ¿Qué partes del cerebro modular permanecen observando el mundo mientras se procesan recuerdos? ¿Cómo comprobar aprendizaje consolidado frente al simple guardado de archivos? ¿Podría ayudar a la memoria de olores, imágenes y sonidos? ¿Qué parte del procesamiento offline podrían acelerar las esferas hipotéticas? ¿Qué límites éticos impedirían reutilizar recuerdos privados sin permiso?
 
+## Anexo histórico de CFB — El relato de Berlín, 1989 (fuente aún por identificar)
+
+**Relato original de CFB, preservado literalmente:**
+
+> en berlin un profesor dijo que las pc asen un proceso que es muy parecido al suenio o al mantenimiento del cuerpo fisico sin ser un robot (1989) poniendo monitores y osiloscopios veian que la pc no descansava asia otro proceso que ni con un programador supieron que asia esa maquina
+
+**Estado de verificación (24/11/2026):** se buscaron fuentes en español, inglés y alemán, pero **no se encontró una publicación que confirme específicamente esta demostración**, ni el nombre del profesor, universidad, modelo de computadora, circuito medido o procedimiento. No atribuir el supuesto resultado a una persona ni presentarlo como prueba científica de que las computadoras de 1989 «soñaban».
+
+### Qué podían observar realmente en una PC de la época
+Una computadora de la década de 1980 podía continuar con señales eléctricas incluso sin interacción con el teclado o sin programas visibles:
+- **Relojes electrónicos:** oscilaciones periódicas que hacen funcionar componentes.
+- **Refresco de DRAM:** en muchas PC, circuitos y temporizadores restauraban periódicamente el estado de la RAM dinámica.
+- **Interrupciones de temporizador:** señales periódicas que permiten contar el tiempo y atender ciertas operaciones.
+- **Bucles de espera del CPU y firmware/BIOS:** ejecutar instrucciones sin que el usuario vea una tarea; algunos componentes realizan actividades autónomas de hardware no visibles para quien escribió la aplicación.
+- **Monitor y vídeo:** la generación de la imagen en pantalla, según la tecnología, también implica actividad periódica.
+
+Un osciloscopio revela **formas de onda y cambios de tensión en un punto de medición**; por sí solo no determina si un procesador está «pensando», consolidando recuerdos, ejecutando firmware o solo manteniendo su reloj. Habría que identificar la señal, la máquina, la carga de software y las mediciones originales.
+
+Fuentes históricas y técnicas:
+- *Electronics & Wireless World*, **septiembre de 1989**, artículo sobre PC IBM-compatibles que describe temporizador e intervalos de refresco de RAM: https://www.worldradiohistory.com/UK/Wireless-World/80s/Wireless-World-1989-09.pdf
+- Peter Norton, *The New Peter Norton's Programmer's Guide to the IBM PC and PS/2*, fuente de 1988 conservada en PCjs: https://www.pcjs.org/documents/books/mspl13/msdos/norton/
+- Descripción histórica de IBM sobre refresco de RAM vía DMA: https://www.ardent-tool.com/5150/PC_origins.html
+- *Nature Communications* (2022), «Sleep-like unsupervised replay reduces catastrophic forgetting in artificial neural networks»: https://www.nature.com/articles/s41467-022-34938-7
+
+### Conexión real con la teoría del sueño artificial
+CFB plantea una analogía interesante: **reposar externamente no equivale a cesar toda actividad interna**. Pero hay que separar tres niveles:
+1. **Mantenimiento eléctrico:** evitar que se pierda la RAM, escuchar interrupciones y sostener relojes; esto NO es memoria nueva ni aprendizaje.
+2. **Procesamiento offline dirigido:** procesar experiencias anteriores, actualizar vínculos y reforzar habilidades de ADÁN/EVA; puede proponerse y evaluarse en software, con resultados medibles.
+3. **Sueño subjetivo:** experimentar imágenes y emociones como en el sueño humano; no se deduce de la actividad de circuitos ni está demostrado en una IA.
+
+**Próximo dato por recuperar:** nombre del profesor o laboratorio, tipo de PC, programa televisivo/revista o fecha aproximada de la conferencia. Hasta obtener ese dato, etiquetar el episodio **«anécdota aportada por CFB, no verificada»**.
+
+**Aclaración de propiedad:** esta nota documenta la pregunta histórica de CFB y fuentes técnicas externas. No implica respaldo de las instituciones citadas. El bosquejo del cerebro artificial sigue privado y en fase conceptual.
+
+
 ## 12. Conclusión e integridad del proyecto
 **Teoría de CFB:** imaginar un cerebro artificial que, cuando no está actuando, **no pierda totalmente actividad**, sino que procese recuerdos, asocie experiencias y «sueñe» en sentido funcional para aprender mejor. Los procesos de sueño del cerebro humano inspiran el concepto, pero no demuestran su realización.
 
