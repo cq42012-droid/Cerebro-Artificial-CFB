@@ -3,6 +3,14 @@
 ## Aprendizaje encarnado — idea discutida
 Un cerebro artificial no debería depender solo de instrucciones rígidas. El aprendizaje propuesto comienza con acciones simples, observación del resultado, error, corrección y recuerdo: **explorar → intentar → sentir → corregir → recordar**. El cerebelo artificial conservaría habilidades motrices para repetirlas con menor necesidad de control deliberado.
 
+## Sueño artificial como consolidación de la memoria — pregunta añadida por CFB
+
+CFB propone un **reposo con actividad interna**, no un apagado total, en el que ADÁN / EVA puedan reactivar experiencias, encontrar relaciones, reorganizar rutas aprendidas y ensayar soluciones imaginarias. Este **sueño funcional** se plantea por analogía con memoria y actividad durante sueño humano, no como una afirmación de sueños conscientes en IA. Habría que comparar la utilidad de esta fase con alternativas sin reposo y separar rigurosamente experiencias reales de escenas simuladas.
+
+**Prevención de movimientos:** el contenido soñado no debe controlar motores ni interacciones físicas; un supervisor de seguridad independiente permanece atento a riesgos reales. La observación de CFB sobre sueños violentos y risa de su nieto está preservada literalmente en el documento específico, sin interpretar esas vivencias como diagnóstico.
+
+[Teoría completa del sueño artificial](04_APRENDIZAJE/SUENO_ARTIFICIAL_REACTIVACION_MEMORIA_Y_SEGURIDAD_2026-11-24.md).
+
 ## Sentidos propuestos y funciones
 | Sentido/señal | Ejemplo de percepción | Decisión requerida |
 |---|---|---|
