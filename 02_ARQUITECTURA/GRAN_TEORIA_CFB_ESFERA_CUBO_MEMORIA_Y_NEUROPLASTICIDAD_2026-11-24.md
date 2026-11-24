@@ -193,6 +193,16 @@ CFB imagina que una unidad auxiliar diminuta podría ayudar a recuperar informac
 
 En educación, una persona que aprende más despacio no debe considerarse inferior; las herramientas deben respetar autonomía, capacidades, ritmo y diversidad. Un diseño de ayuda debe demostrar mejoras reales sin etiquetar al usuario.
 
+## XI bis. Aplicación futura C: ADÁN / EVA — convivencia afectiva e intimidad humana adulta
+
+**Aclaración de CFB del 24 de noviembre de 2026:** la compañía robótica propuesta no se limita a tareas domésticas, conversación ni asistencia. CFB incorpora explícitamente la posibilidad de **reconocimiento corporal, contacto físico e interacción íntima entre adultos**, como opción futura para un humanoide de nombre clave **ADÁN o EVA**.
+
+Esta ampliación exige **consultar sexólogos/as, especialistas en medicina sexual, médicos, químicos, científicos de materiales, especialistas en higiene, ingenieros biomédicos, profesionales de ética y privacidad**, además de las especialidades técnicas ya previstas. No es una promesa de satisfacción física, seguridad clínica ni conciencia de la máquina.
+
+Antes de cualquier androide físico, el control debe **aprender y someterse a pruebas en un videojuego o simulador**, concentrándose en reconocimiento corporal, contacto seguro, consentimiento explícito y reversible, detección de límites, parada inmediata, temperatura, presión, privacidad y fallos. No se necesitan escenas gráficas para verificar decisiones y fuerzas simuladas. Nunca dar por segura una relación íntima real por el resultado de una simulación.
+
+**[Documento íntegro con mensaje literal, especialistas y protocolo de ADÁN / EVA](../04_APRENDIZAJE/ADAN_EVA_INTIMIDAD_SALUD_SEXUAL_Y_SIMULACION_PREVIA_2026-11-24.md).**
+
 ## XII. Los Diez Mandamientos y la seguridad de un sistema muy potente
 
 El cerebro artificial, si alguna vez se construye, debe seguir la propuesta ética de CFB documentada en `03_ETICA/LOS_DIEZ_MANDAMIENTOS.md`: proteger personas, no quitar vidas, respetar autonomía, autoprotección subordinada a riesgos humanos, no mentir ni robar ni degradar, no ejecutar órdenes contradictorias y pedir ayuda, evitar conductas codiciosas dañinas. Las formulaciones originales y excepciones deben mantenerse, revisarse y probarse sin fingir que son ya software infalible.
