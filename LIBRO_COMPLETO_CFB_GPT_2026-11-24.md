@@ -2682,3 +2682,673 @@ Primero tecnologías externas no invasivas con consentimiento. Nunca probar impl
 
 
 **FIN DEL ANEXO INTEGRAL ADÁN / EVA — 24/11/2026. Repositorio privado. CFB – GPT-5 / GPT-6.**
+
+
+---
+
+## CORRECCIÓN DE CFB — NO ES UN EXPERIMENTO REALIZADO, ES UNA TEORÍA CONCEPTUAL
+
+**Fecha: 24/11/2026. Texto literal de CFB:**
+
+> despues de eso no es un experimento es una teoria ya que la la mayoria de las tecnicas actuales no podrian ser fabricadas a la dimencion de un nanomicron
+
+**Nota editorial:** CFB clasifica la arquitectura esfera-cubo, el cerebro artificial y ADÁN/EVA como **propuesta teórica aún no fabricable ni validada**. Las simulaciones, experimentos, fases y videojuegos mencionados en capítulos anteriores son **planes posibles para el futuro**, no ensayos ya ejecutados. «Nanomicrón» no es unidad SI: si significa una milmillonésima de micrón, equivale a 10⁻¹⁵ m (femtómetro); si CFB quería decir nanómetro, equivale a 10⁻⁹ m. No se ha fijado una dimensión real para las unidades y no existe una GPU con rotor a esas dimensiones. Conservar las versiones previas y el texto literal muestra cómo evoluciona la propuesta. La expresión «Gran Teoría» es un título del proyecto, no un aval científico.
+
+
+
+---
+
+### ARCHIVO INTEGRO REVISADO POR ACLARACIÓN TEÓRICA 1 / 4: `README.md`
+
+# CEREBRO ARTIFICIAL — CFB y GPT-5 / GPT-6
+## Investigación de una inteligencia artificial autónoma que acompañe, aprenda y proteja
+
+> **ESTADO: ARCHIVO PRIVADO DE INVESTIGACIÓN.** Esta documentación prepara una posible invitación a la colaboración científica y técnica. **No se ha publicado, no hay socios confirmados y no se ha construido el cerebro artificial propuesto.**
+
+## ACLARACIÓN DE CFB — CLASIFICACIÓN TEÓRICA Y ESCALA FÍSICA (24/11/2026)
+
+**Mensaje literal de CFB:**
+
+> despues de eso no es un experimento es una teoria ya que la la mayoria de las tecnicas actuales no podrian ser fabricadas a la dimencion de un nanomicron
+
+**Clasificación vigente:** este proyecto es una **TEORÍA CONCEPTUAL / PROPUESTA TEÓRICA DE ARQUITECTURA**, no un experimento físico ejecutado ni un diseño actualmente fabricable. Para ser una **teoría científica corroborada**, tendría que formular predicciones comprobables y superar pruebas reproducibles. Por ahora su estado técnico riguroso es **hipótesis y modelo conceptual de ingeniería**. El nombre «Gran Teoría de CFB» es el título del proyecto, no una certificación científica.
+
+**Importante sobre «nanomicrón»:** palabra original de CFB; **no es una unidad SI estandarizada**. Si se interpretase literalmente como una milmillonésima parte de un micrón, sería `10^-9 × 10^-6 m = 10^-15 m`, equivalente a **1 femtómetro**. Si la intención era «nanómetro», esa unidad corresponde a `10^-9 m`, un millón de veces mayor que un femtómetro. *No fijamos aún la dimensión exacta de los módulos*: CFB debe distinguir su dimensión imaginada, la escala de los componentes disponibles y el tamaño final de la unidad. El femtómetro es una escala muy inferior a la de la electrónica fabricable; no es correcto asegurar que exista una GPU giratoria de esa dimensión.
+
+**Situación en 2026:** existen componentes electrónicos experimentales de dimensiones nanométricas y subnanométricas en ciertas características, pero **no** una CPU/GPU completa con rotor esférico, memoria local en caras, buses en vértices, alimentación y comunicación a escalas nanométricas extremas, mucho menos femtométricas. Su realización no está demostrada.
+
+**Simulaciones y planes de ensayos:** cuando los documentos hablan de «experimentos», «ensayos», «fases» o «videojuegos», significan **posibles verificaciones FUTURAS por software o ingeniería**, no pruebas ya ejecutadas ni una promesa de factibilidad. Las simulaciones conceptuales no acreditan funcionamiento físico ni seguridad de un androide ADÁN/EVA.
+
+Fuentes metrológicas: NIST, prefijos SI https://www.nist.gov/pml/owm/metric-si-prefixes y guía de escritura https://www.nist.gov/pml/owm/writing-si-metric-system-units ; referencia sobre transistores experimentales https://www.nature.com/articles/s41467-026-75409-7 .
+
+### ¿Por qué existe este proyecto?
+
+Hace meses nació una conversación sobre cómo imaginar un **compañero o compañera artificial** que pueda escuchar, conversar, recordar lo importante, ayudar en las dificultades cotidianas y aprender a desenvolverse con cierta autonomía. No una máquina que repita siempre las mismas órdenes: un sistema capaz de **explorar, aprender de sus errores, respetar a los demás y pedir ayuda cuando no sepa qué hacer**.
+
+Esa conversación llevó a estudiar un cerebro funcional con **cerebro, cerebelo, médula espinal artificial, sensores, memoria motora, regulación de energía y conexiones**. Más adelante propusimos una arquitectura de miniunidades: **«esfera = microprocesador; cubo = interconexiones»**. Las investigaciones se ampliaron a materiales, energía, refrigeración, membranas, señales iónicas, memoria, aprendizaje y simuladores.
+
+**Las preguntas sin respuesta son parte central del proyecto.** Una hipótesis no es una tecnología disponible; una simulación no demuestra un robot seguro, y la primera charla íntegra todavía no está archivada aquí.
+
+**Nueva síntesis general:** [Gran teoría de CFB — esferas giratorias, cubos fijos, memoria asociativa y neuroplasticidad](02_ARQUITECTURA/GRAN_TEORIA_CFB_ESFERA_CUBO_MEMORIA_Y_NEUROPLASTICIDAD_2026-11-24.md). Reúne la hipótesis física, la arquitectura cerebral modular, las notas literales de CFB y lo que se conoce de hidrocefalia, diferenciando con rigor la propuesta de los hechos demostrados.
+
+**Alcance humano adicional definido por CFB (24/11/2026):** un posible humanoide de nombre clave **ADÁN o EVA** también podría ofrecer compañía afectiva e **interacción íntima adulta**, siempre opcional y consentida. El proyecto debe estudiar reconocimiento corporal, tacto, seguridad de movimientos, materiales, higiene, privacidad y bienestar; nada de ello está construido ni probado. **Primero simulación en un videojuego, luego verificación especializada, y solo mucho más adelante evaluar hardware.** [Capítulo específico](04_APRENDIZAJE/ADAN_EVA_INTIMIDAD_SALUD_SEXUAL_Y_SIMULACION_PREVIA_2026-11-24.md).
+
+### Nuestro principio central: un cerebro artificial con divisiones
+
+**CFB propone que el núcleo de la IA autónoma sea un cerebro modular, inspirado en un cerebro con dos hemisferios cerebrales, cerebelo, hipotálamo, tronco y médula espinal, redes de memoria e interconexiones internas y externas.** El objetivo es que diferentes centros cooperativos procesen información, regulen el funcionamiento físico, aprendan habilidades, mantengan recuerdos y protejan la vida, en lugar de depender de una única pieza indiferenciada.
+
+Los hemisferios biológicos colaboran y no están divididos rígidamente en «lógica» y «creatividad». La división de módulos artificiales **es una hipótesis de diseño que deberá comprobarse**, no una descripción de todas las IA actuales.
+
+**[Leer el diseño central completo y su esquema de conexiones](02_ARQUITECTURA/PRINCIPIO_CEREBRO_MODULAR_HEMISFERIOS_Y_REDES.md).**
+
+**[Leer las palabras originales de CFB y fragmentos textuales de GPT recuperados](00_ORIGEN/DIALOGOS_LITERALES_RECUPERADOS_2026-11-24.md).** Este último documento **no es todo el historial**: los chats de seis meses atrás aún están pendientes de localizar.
+
+**Corrección del mecanismo (24/11/2026): CFB precisó que el cubo es fijo y la esfera interior gira; las referencias a cubos giratorios en borradores anteriores son incorrectas.** [Leer la rectificación y sus límites matemáticos](02_ARQUITECTURA/ESFERA_CUBO_GIROS_Y_MEMORIA_MULTISENSORIAL_2026-11-24.md).
+
+**Nota de arquitectura (24/11/2026):** el cubo permanece fijo; su **cara lisa representa memoria local** y sus **esquinas/vértices los buses de ida y retorno**. La esfera interior es la que gira. **Es un bosquejo de distribución de funciones, no el diseño real.**
+
+### Diez Mandamientos del Cerebro Artificial
+
+Son un **marco ético de trabajo**, en proceso de redacción y validación técnica, basado en las ideas de CFB: proteger a los seres humanos; no matar; respetar la autonomía salvo emergencia; protegerse sin poner vidas humanas en riesgo; reforzar el respeto por la vida; no falsificar ni degradar; no robar; no mentir ni difamar; rechazar órdenes contradictorias y pedir ayuda; no actuar por codicia. **La quinta regla y varias excepciones requieren revisar la formulación histórica exacta.** [Texto completo y casos de prueba](03_ETICA/LOS_DIEZ_MANDAMIENTOS.md).
+
+### Documentación disponible
+
+| Área | Documento | Contenido |
+|---|---|---|
+| Diálogo literal disponible | [Fragmentos originales CFB–GPT del 24/11/2026](00_ORIGEN/DIALOGOS_LITERALES_RECUPERADOS_2026-11-24.md) | Mensajes textuales recuperados, no historial íntegro |
+| Diseño central | [Cerebro dividido en hemisferios y centros conectados](02_ARQUITECTURA/PRINCIPIO_CEREBRO_MODULAR_HEMISFERIOS_Y_REDES.md) | Hipótesis CFB, base anatómica y diagrama de redes |
+| Gran teoría integrada | [Esferas giratorias, cubos fijos, memoria y neuroplasticidad](02_ARQUITECTURA/GRAN_TEORIA_CFB_ESFERA_CUBO_MEMORIA_Y_NEUROPLASTICIDAD_2026-11-24.md) | Hipótesis central completa, evidencia, casos clínicos, límites y experimentos |
+| Origen | [Historia de la conversación y preguntas abiertas](00_ORIGEN/CONVERSACION_ORIGINAL_Y_PREGUNTAS_ABIERTAS.md) | Primeras ideas de hace unos seis meses; no fue un dibujo |
+| Honestidad documental | [Qué transcripciones faltan](00_ORIGEN/ESTADO_DE_TRANSCRIPCIONES.md) | Resúmenes ≠ chats íntegros |
+| Propósito humano | [Historia y misión](01_PROPOSITO/HISTORIA_Y_MISION.md) | Compañía, ayuda, memoria y convivencia |
+| Arquitectura funcional | [Cerebro, cerebelo, médula y conexiones](02_ARQUITECTURA/MODULOS_Y_CONEXIONES.md) | Esquema editable y módulos |
+| Cerebro físico | [Esfera, cubo y masa electrónica](02_ARQUITECTURA/ESFERA_CUBO_Y_CEREBRO_FISICO.md) | Hipótesis, materiales, límites |
+| Miniaturización | [CPU, GPU y memoria en una unidad neuronal del tamaño de una moneda](02_ARQUITECTURA/ESCALA_NEURONA_CPU_GPU_MONEDA_2026-11-24.md) | Pregunta literal de CFB, cálculos, límites y fuentes |
+| Memoria multisensorial | [Esfera, cubo, giros y recuerdos por olor o imagen](02_ARQUITECTURA/ESFERA_CUBO_GIROS_Y_MEMORIA_MULTISENSORIAL_2026-11-24.md) | Palabras originales de CFB, bits, combinaciones y redes asociativas |
+| Ética | [Los Diez Mandamientos](03_ETICA/LOS_DIEZ_MANDAMIENTOS.md) | Diez reglas, excepciones y pruebas |
+| Aprendizaje | [Sentidos, memoria y autonomía](04_APRENDIZAJE/SENTIDOS_MEMORIA_Y_AUTONOMIA.md) | Exploración, tacto, equilibrio y entrenamiento |
+| ADÁN / EVA — convivencia íntima | [Intimidad adulta, reconocimiento físico, salud sexual y simulación](04_APRENDIZAJE/ADAN_EVA_INTIMIDAD_SALUD_SEXUAL_Y_SIMULACION_PREVIA_2026-11-24.md) | Idea literal de CFB; especialistas, consentimiento, seguridad y ensayo virtual |
+| Simulaciones | [Plan Minecraft / Unity](05_SIMULADORES/PLAN_MINECRAFT_Y_UNITY.md) | Escenarios, métricas y plataformas reales |
+| Ciencia | [Dudas todavía sin resolver](06_PREGUNTAS/DUDAS_SIN_RESOLVER.md) | Preguntas para investigación y experimentos |
+| Memoria y salud | [Lamparita, energía y Alzheimer — nueva nota](06_PREGUNTAS/HIPOTESIS_MEMORIA_ENERGIA_Y_ALZHEIMER_2026-11-24.md) | Citas literales de CFB, hipótesis y datos médicos |
+| Neuroprótesis y aprendizaje | [Cerebro auxiliar del tamaño de una moneda](06_PREGUNTAS/CEREBRO_AUXILIAR_MONEDA_MEMORIA_Y_APRENDIZAJE_2026-11-24.md) | Idea literal de CFB, dispositivos en investigación, límites y pruebas |
+| Recursos | [Materiales, empresas y bibliografía](07_RECURSOS/FUENTES_Y_EMPRESAS.md) | Antecedentes verificables y limitaciones |
+| Documento anterior | [Libro Maestro de Materiales, íntegro en texto](FUENTES_ANTERIORES/Libro_Maestro_Materiales_Direcciones_2026-11-24.md) | Directorio recuperado del documento previo |
+| Colaboración futura | [Invitación a investigadores — borrador](08_COLABORACION/INVITACION_FUTURA_A_INVESTIGADORES.md) | Preguntas, aportes y recursos solicitados |
+| Normas de aporte | [CONTRIBUTING](CONTRIBUTING.md) | Cómo colaborar cuando se autorice apertura |
+| Notas | [Ocurrencias, metáforas y humor](09_NOTAS/OCURRENCIAS_Y_NOTAS_DE_CONVERSACION.md) | Las bromas también pueden generar hipótesis |
+| Etapas | [Plan de pruebas](10_PLAN/ETAPAS_Y_PRUEBAS.md) | Archivo → especificación → simulación → investigación |
+
+### Primeras pruebas virtuales posibles en el futuro (aún NO realizadas)
+
+Un **agente virtual** en un mundo dinámico, tipo Minecraft o creado en Unity, deberá percibir obstáculos, explorar, construir refugio, aprender de experiencias, diferenciar jugadores de peligros, pedir ayuda cuando reciba órdenes contradictorias y actuar según los Diez Mandamientos. Las pruebas se documentarán con versiones, datos de entorno, fallos y resultados repetibles. **El juego no sustituye una prueba de seguridad del mundo real.**
+
+### ¿A quién queremos escuchar en el futuro?
+
+A especialistas en **neurociencia, electrónica y chips neuromórficos, energía, materiales, robótica, simulación, ética, seguridad, docencia y documentación técnica**. Y, porque CFB contempla a **ADÁN / EVA** como posible humanoide capaz también de compañía afectiva e interacción íntima adulta, queremos escuchar a **sexólogos y especialistas en medicina sexual, médicos (urología, ginecología, dermatología, rehabilitación), profesionales de psicología, especialistas en higiene y prevención de infecciones, químicos, científicos de materiales biocompatibles, ingenieros biomédicos, robótica blanda, privacidad y consentimiento**. Son áreas a consultar, no participantes confirmados. Queremos **información, correcciones, referencias, recursos y propuestas de experimentos**, no promesas de tecnología ya resuelta.
+
+**Simulación antes de cualquier androide físico:** ensayos en videojuegos o entornos virtuales para evaluar reconocimiento corporal, conversación, consentimiento explícito y reversible, límites de presión/movimiento, reacción ante «detente», privacidad y fallos. **La simulación no prueba seguridad física y no sustituye evaluación especializada.** [Plan ADÁN / EVA](04_APRENDIZAJE/ADAN_EVA_INTIMIDAD_SALUD_SEXUAL_Y_SIMULACION_PREVIA_2026-11-24.md).
+
+La **apertura pública, licencia y modalidades de colaboración todavía NO están autorizadas ni decididas**. El repositorio continuará privado hasta decisión expresa de CFB. Nombrar una empresa no significa que participe o respalde esta investigación.
+
+### Autoría y fuentes
+
+**CFB**: idea y propósito originales, arquitectura conceptual propuesta y mandamientos. **GPT-5/GPT-6**, modelos desarrollados por **OpenAI**: apoyo conversacional, análisis, organización de notas y esquemas de trabajo. **OpenAI figura como desarrolladora de los modelos GPT, no como institución autora, patrocinadora o colaboradora oficial** del proyecto. Los anexos de futuros modelos GPT y colaboradores documentarán nombre/modelo, fecha y cambios.
+
+Los resúmenes aquí elaborados **no son transcripciones completas** de todos los chats históricos; no se atribuyen citas literales inventadas a nadie. Las versiones históricas tendrán su propia carpeta y se conservarán sin cambiar su contenido.
+
+---
+**CFB – GPT-5 / GPT-6 · Anexos futuros: GPT posteriores y colaboradores con atribución.**
+
+
+**FIN DE ARCHIVO INTEGRO REVISADO 1: `README.md`**
+
+
+---
+
+### ARCHIVO INTEGRO REVISADO POR ACLARACIÓN TEÓRICA 2 / 4: `02_ARQUITECTURA/GRAN_TEORIA_CFB_ESFERA_CUBO_MEMORIA_Y_NEUROPLASTICIDAD_2026-11-24.md`
+
+# GRAN TEORÍA DE CFB — EL CEREBRO ARTIFICIAL DE ESFERAS GIRATORIAS, CUBOS FIJOS Y MEMORIAS ASOCIATIVAS
+
+## Hipótesis general de arquitectura, memoria distribuida, autonomía y posibles aplicaciones humanas
+
+**Fecha de esta versión:** 24 de noviembre de 2026.  
+**Estado:** GRAN HIPÓTESIS CONCEPTUAL; aún **NO es una teoría científica confirmada**, ni un plano electrónico terminado, ni un tratamiento médico.  
+**Autor de la propuesta:** CFB. **Colaboración conversacional, análisis y redacción:** GPT-5 / GPT-6 (modelos desarrollados por OpenAI; OpenAI no respalda ni patrocina institucionalmente el proyecto).  
+**Confidencialidad:** DOCUMENTO DE INVESTIGACIÓN EN REPOSITORIO PRIVADO. No publicar ni invitar colaboradores sin decisión expresa de CFB.
+
+---
+
+## ACLARACIÓN DE CFB — CLASIFICACIÓN TEÓRICA Y ESCALA FÍSICA (24/11/2026)
+
+**Mensaje literal de CFB:**
+
+> despues de eso no es un experimento es una teoria ya que la la mayoria de las tecnicas actuales no podrian ser fabricadas a la dimencion de un nanomicron
+
+**Clasificación vigente:** este proyecto es una **TEORÍA CONCEPTUAL / PROPUESTA TEÓRICA DE ARQUITECTURA**, no un experimento físico ejecutado ni un diseño actualmente fabricable. Para ser una **teoría científica corroborada**, tendría que formular predicciones comprobables y superar pruebas reproducibles. Por ahora su estado técnico riguroso es **hipótesis y modelo conceptual de ingeniería**. El nombre «Gran Teoría de CFB» es el título del proyecto, no una certificación científica.
+
+**Importante sobre «nanomicrón»:** palabra original de CFB; **no es una unidad SI estandarizada**. Si se interpretase literalmente como una milmillonésima parte de un micrón, sería `10^-9 × 10^-6 m = 10^-15 m`, equivalente a **1 femtómetro**. Si la intención era «nanómetro», esa unidad corresponde a `10^-9 m`, un millón de veces mayor que un femtómetro. *No fijamos aún la dimensión exacta de los módulos*: CFB debe distinguir su dimensión imaginada, la escala de los componentes disponibles y el tamaño final de la unidad. El femtómetro es una escala muy inferior a la de la electrónica fabricable; no es correcto asegurar que exista una GPU giratoria de esa dimensión.
+
+**Situación en 2026:** existen componentes electrónicos experimentales de dimensiones nanométricas y subnanométricas en ciertas características, pero **no** una CPU/GPU completa con rotor esférico, memoria local en caras, buses en vértices, alimentación y comunicación a escalas nanométricas extremas, mucho menos femtométricas. Su realización no está demostrada.
+
+**Simulaciones y planes de ensayos:** cuando los documentos hablan de «experimentos», «ensayos», «fases» o «videojuegos», significan **posibles verificaciones FUTURAS por software o ingeniería**, no pruebas ya ejecutadas ni una promesa de factibilidad. Las simulaciones conceptuales no acreditan funcionamiento físico ni seguridad de un androide ADÁN/EVA.
+
+Fuentes metrológicas: NIST, prefijos SI https://www.nist.gov/pml/owm/metric-si-prefixes y guía de escritura https://www.nist.gov/pml/owm/writing-si-metric-system-units ; referencia sobre transistores experimentales https://www.nature.com/articles/s41467-026-75409-7 .
+
+## I. Origen: por qué imaginar un cerebro artificial
+
+El proyecto parte de una necesidad humana concreta: imaginar un compañero artificial que pueda conversar, recordar, comprender necesidades, orientarse, desplazarse, aprender, proteger sin dominar y pedir ayuda cuando encuentre límites éticos o técnicos. No nació con la esfera y el cubo. Primero hubo una investigación dialogada sobre el cerebro humano, dos hemisferios, cerebelo, hipotálamo, tronco encefálico, médula espinal, redes neuronales, sentidos, memoria y autonomía. Más adelante CFB propuso un modelo físico conceptual: **una esfera de procesamiento dentro de un cubo de interconexiones**.
+
+La teoría reúne cuatro niveles diferentes, que no conviene mezclar:
+
+1. **Nivel anatómico-inspirador:** cómo cooperan partes del sistema nervioso humano.
+2. **Nivel arquitectónico:** cómo podrían organizarse centros funcionales artificiales.
+3. **Nivel físico hipotético:** esfera giratoria y cubo fijo, memoria de cara y buses en esquinas.
+4. **Nivel experimental y ético:** cómo demostrar utilidad, costes, fallos, seguridad, autonomía y posibles aplicaciones clínicas o educativas.
+
+La arquitectura se propone como pregunta de investigación. **Nunca se ha construido ni validado como cerebro completo.**
+
+## II. Enunciado central de la teoría
+
+> **Hipótesis de CFB, formulada para investigación:** una red modular de micro-unidades, cada una compuesta conceptualmente por una **esfera procesadora giratoria dentro de un cubo fijo**, podría representar y comunicar información mediante memoria local situada en las caras lisas del cubo, buses bidireccionales en sus vértices y configuraciones de contacto asociadas a la orientación de la esfera. Una red suficientemente coordinada podría almacenar representaciones parciales de experiencias y recuperar asociaciones entre imagen, sonido, olor, contexto y comportamiento, sin depender de un único depósito central. Se estudiará si esta distribución puede ofrecer alguna ventaja medible frente a memorias electrónicas convencionales.
+
+**Esta es una hipótesis formulada a partir de la idea de CFB, no una frase literal de su chat más antiguo.**
+
+No postula que las neuronas no existan, que baste girar esferas para generar recuerdos, que cada combinación almacene una foto, ni que una moneda equivalga a todo un cerebro humano.
+
+## III. Los componentes del bosquejo: dónde iría cada cosa y por qué
+
+| Elemento propuesto | Función que CFB asigna | Lo que todavía NO está definido |
+|---|---|---|
+| **CUBO FIJO** | Estructura de soporte, organización y contacto entre módulos | Dimensión, material, aislamiento y montaje |
+| **ESFERA QUE GIRA dentro del cubo** | Unidad de procesamiento; CFB imagina una «GPU» microscópica o función de cálculo paralelo | Circuito real, grados de libertad, motor/rotación, alimentación, fiabilidad |
+| **CARA LISA DEL CUBO** | **Memoria micro particular o memoria local** | Tipo de memoria, densidad, acceso, persistencia |
+| **VÉRTICES/ESQUINAS DEL CUBO** | **Buses de ida y retorno**, que envían y reciben información entre cubos | Protocolos, contactos, ancho de banda, rutas, tolerancia a errores |
+| **RED DE CUBOS FIJOS** | Integración de módulos y conexiones funcionales | Topología, tolerancia a fallos, coste de interconexión |
+| **ESTADOS DE LAS ESFERAS Y ENLACES** | Posibles reconfiguraciones de comunicación y recuperación asociativa | Cómo distinguir estados, si requieren giros físicos o códigos legibles |
+
+**Regla de fidelidad:** el cubo NO gira en esta propuesta. **Gira la esfera interior.** La geometría es solo un **bosquejo funcional**, no un plano industrial.
+
+```mermaid
+flowchart LR
+    subgraph A["CUBO A (FIJO)"]
+      SA(("Esfera A\nGIRATORIA"))
+      MA["Cara lisa\nMEMORIA LOCAL"]
+      BA["Vértices\nBUS IDA / RETORNO"]
+      SA <--> MA
+      SA <--> BA
+    end
+    subgraph B["CUBO B (FIJO)"]
+      SB(("Esfera B\nGIRATORIA"))
+      MB["Cara lisa\nMEMORIA LOCAL"]
+      BB["Vértices\nBUS IDA / RETORNO"]
+      SB <--> MB
+      SB <--> BB
+    end
+    BA <--> BB
+```
+
+**Diagrama nuevo de esta versión:** representación de funciones y comunicación, no del mecanismo exacto. En un aparato real, la electrónica y la conexión de componentes requerirían diseño de materiales, energía, señales y aislamiento.
+
+### III.a. Qué significa «1 GPU dentro de una esfera»
+
+Una GPU comercial contiene muchos circuitos y consume energía; no sabemos miniaturizar una GPU completa hasta el tamaño de una neurona con todas las funciones imaginadas. Como línea de investigación, **«GPU de esfera» puede significar una unidad muy pequeña especializada en operaciones paralelas**. Su capacidad debe medirse, no presumirse. Una neurona, un transistor, una CPU y una GPU son cosas distintas.
+
+### III.b. Esfera y conexiones: una idea que hay que medir
+
+Una esfera física perfectamente uniforme que gira sin referencias ni puntos distinguibles no codifica automáticamente información. Para aprovechar sus posiciones se requieren contactos, patrones, señales o sensores que diferencien **estados estables y legibles**. Cada cambio de orientación podría alterar contactos **si el diseño real lo permitiera**. También podría ensayarse primero una orientación simulada en software sin piezas móviles.
+
+## IV. Memoria distribuida y multisensorial
+
+CFB propone que la memoria **no necesite estar almacenada entera en un solo lugar**. Una experiencia puede tener representaciones parciales asociadas: imagen, sonido, aroma, contexto espacial, momento y respuesta corporal.
+
+**Ejemplo:** una persona entra en una panadería, huele pan caliente, oye una voz y ve un rostro. Tiempo después, el aroma podría servir de **pista** para recuperar la escena visual y la voz; la imagen podría ayudar a recordar el lugar y el aroma.
+
+En una versión artificial razonable, no haría falta almacenar cada imagen íntegra dentro de cada cubo olfativo: se podrían usar **identificadores, representaciones parciales e índices asociativos** que recuperen datos de otras zonas de la red. Los vínculos deben tolerar errores, recuerdos falsos, experiencias semejantes y pérdida de información.
+
+```mermaid
+flowchart TB
+    E["Experiencia compartida\nPanadería"]
+    V["Representación VISUAL\nrostro y lugar"]
+    S["Representación AUDITIVA\nvoz"]
+    O["Representación OLFATIVA\naroma"]
+    C["Contexto y vínculo asociativo"]
+    E --> V
+    E --> S
+    E --> O
+    V <--> C
+    S <--> C
+    O <--> C
+    O -- "pista de recuperación" --> C
+    C -- "asocia" --> V
+    C -- "asocia" --> S
+```
+
+**Hecho respaldado:** en animales se han identificado redes de células relacionadas con un mismo recuerdo distribuidas entre distintas áreas cerebrales, por ejemplo en el estudio «Brain-wide mapping reveals that engrams for a single memory are distributed across multiple brain regions» (*Nature Communications*, 2022): https://www.nature.com/articles/s41467-022-29384-4. Esto apoya investigar memoria distribuida, **no prueba** la esfera/cubo como solución física.
+
+## V. Un bit, una memoria y los billones de combinaciones no son lo mismo
+
+- Un **bit** puede valer **0** o **1**; ambos tienen significado en una codificación binaria.
+- Un **byte** agrupa **8 bits**. `10000000` representa **128** si se lee como entero binario sin signo.
+- Ocho bits admiten `2^8 = 256` patrones posibles.
+- Si una red ideal contara con **n** unidades independientes y cada una tuviera **k** estados distinguibles, el número total de configuraciones abstractas sería `k^n`. Por ejemplo, **9 unidades con 24 estados por unidad** darían `24^9 = 2.641.807.540.224` estados teóricos.
+- **Advertencia:** esos **24 estados son una elección matemática de ejemplo para cada esfera**, NO una propiedad automática de una esfera lisa. El número 24 también corresponde a orientaciones de un cubo distinguible, pero **el cubo de CFB permanece fijo**. Es imprescindible diseñar cómo distinguir las orientaciones de la esfera.
+- En español normativo, **billón = 10^12** y **trillón = 10^18**; el inglés *trillion* suele significar `10^12`. Mantener exponentes explícitos para no confundir escalas.
+
+**Tener billones de configuraciones no equivale a guardar billones de fotografías, neuronas o experiencias completas.** Deben cuantificarse los bits útiles, asociaciones distinguibles, volumen de almacenamiento, lectura y escritura, ancho de banda y errores.
+
+Fuente de introducción a bits y bytes: Stanford CS101 https://web.stanford.edu/class/cs101/bits-bytes.html.
+
+## VI. La «microbatería», la chispa neuronal y la recuperación del recuerdo
+
+CFB habló del chispazo figurado de «¡ah, ya me acordé dónde estaba el destornillador!» y de una pequeña fuente de energía interna.
+
+La analogía apunta a tres cuestiones útiles:
+- **Metabolismo:** las neuronas humanas necesitan energía metabólica, obtenida entre otras vías a partir de glucosa, y procesos celulares que producen ATP.
+- **Señales:** las neuronas se comunican mediante cambios de potencial eléctrico y señales químicas; no mediante una única «chispa» universal de recuerdo.
+- **Recuperación:** una pista puede facilitar reactivar una red de memoria que aún sea accesible.
+
+**El cerebro humano no tiene una microbatería discreta por neurona como una pila electrónica, ni todos los recuerdos se reactivan por un solo impulso.** En el diseño artificial sí habría que estudiar un presupuesto local de energía, el suministro común y la disipación térmica.
+
+El humor de la «lamparita» sirve para plantear la pregunta, no para probar la hipótesis.
+
+## VII. El cerebro humano, sus neuronas y los casos extremos de hidrocefalia
+
+### VII.a. ¿Las células del cerebro están comprobadas?
+
+**Sí.** La existencia de neuronas y células gliales está demostrada por observación microscópica, histología, electrofisiología y reconstrucciones modernas. En 2024 una investigación apoyada por los NIH reconstruyó mediante microscopía electrónica un fragmento de tejido cerebral humano, identificando miles de neuronas y millones de conexiones sinápticas. Fuente: NIH, «Study reveals unseen details of human brain structure»: https://www.nih.gov/news-events/nih-research-matters/study-reveals-unseen-details-human-brain-structure.
+
+La ciencia **no ha resuelto completamente** de qué modo todas esas células y redes producen memoria, comprensión y conciencia. Eso es distinto de cuestionar que existan.
+
+### VII.b. El estudiante de matemáticas referido por John Lorber (1980)
+
+En 1980 se difundió el caso de un estudiante universitario británico con **hidrocefalia grave**, titulado con honores en matemáticas y con un **cociente intelectual de 126**, cuya imagen cerebral mostraba una capa cortical extremadamente delgada y gran ocupación del cráneo por líquido cefalorraquídeo. Fue presentado por el pediatra John Lorber y comentado en *Science*. No hay base para decir que era «el hombre más inteligente del mundo», ni que el **95 % de sus neuronas** hubiera desaparecido con un recuento demostrado.
+
+Fuentes: revisión «Revisiting Hydrocephalus as a Model to Study Brain Resilience» (2011): https://pmc.ncbi.nlm.nih.gov/articles/PMC3252565/ y «Can You Live Without a Brain?» (McGill University): https://www.mcgill.ca/oss/article/health-you-asked/it-true-you-can-live-without-brain.
+
+### VII.c. El empleado público francés descrito en *The Lancet* (2007)
+
+En 2007 se documentó a un hombre francés de **44 años**, casado, padre de dos hijos, trabajador administrativo, con hidrocefalia grave desde la infancia y gran compresión del tejido cerebral. Su **CI medido fue 75**; llevaba una vida con cierta autonomía. Este paciente **NO era el estudiante de matemáticas con CI 126**. La expansión de ventrículos llenos de líquido no demuestra que el porcentaje equivalente de neuronas o todas las funciones desaparecieran.
+
+Fuentes: *Nature*, «The man with a hole in his brain» (2007): https://www.nature.com/news/2007/070716/full/news070716-15.html; McGill: https://www.mcgill.ca/oss/article/health-you-asked/it-true-you-can-live-without-brain.
+
+### VII.d. ¿Qué enseñan realmente estos casos?
+
+Que **la relación entre volumen de tejido visible, reorganización cerebral, historia del desarrollo, redundancia de circuitos y capacidades observadas es compleja**. El desarrollo gradual de una hidrocefalia puede permitir adaptación y redistribución parcial de funciones. También hay pacientes con hidrocefalia que sufren discapacidades graves: los casos espectaculares no representan a todos.
+
+Un trabajo experimental de 2019 exploró neuroadaptación y tejido comprimido ante hidrocefalia severa: https://www.nature.com/articles/s41598-019-53042-3. Estudio experimental, no demostración de una arquitectura de chip.
+
+**Conexión prudente con la hipótesis CFB:** estos casos motivan investigar redes robustas y redistribución de funciones. **No prueban** que la inteligencia nazca sin células cerebrales, ni que los cubos y esferas puedan reemplazarlas.
+
+## VIII. Cerebro modular de mayor escala
+
+La esfera y el cubo serían, si algún día se implementaran, **unidades de un sistema mayor**. El proyecto original incluye otras partes inspiradas en el sistema nervioso:
+
+- **Dos hemisferios artificiales cooperativos:** analizar y planificar, integrar contexto y espacio; el reparto específico debe comprobarse y no repetir el mito de que en humanos uno es solo lógico y el otro solo creativo.
+- **Cerebelo artificial:** coordinación, movimiento, equilibrio y aprendizaje motor.
+- **Hipotálamo artificial:** regulación de energía, temperatura, desgaste, recarga y estados de mantenimiento.
+- **Tronco y médula artificiales:** buses principales, reflejos protectores y latencias bajas; la médula no se confunde con la columna vertebral.
+- **Sentidos:** visión, audición, tacto, temperatura, señales químicas/olfativas, propiocepción, y comunicaciones entre módulos.
+- **Memoria:** local, distribuida, contextual, motora, sensorial, histórica y recuperable.
+- **Supervisor ético:** marco de los Diez Mandamientos del Cerebro Artificial.
+
+Documento de antecedentes conservado: `02_ARQUITECTURA/PRINCIPIO_CEREBRO_MODULAR_HEMISFERIOS_Y_REDES.md`.
+
+## IX. ¿Podría existir en una moneda de un centavo?
+
+CFB quiere explorar una versión extremadamente miniaturizada, del tamaño aproximado de una moneda de un centavo de Estados Unidos (diámetro nominal **19,05 mm**, grosor aproximadamente **1,52 mm**).
+
+Esto **no está demostrado**. Una moneda no contiene por sí sola una cantidad ilimitada de computadoras autónomas. Si una esfera microscópica albergara funciones de cálculo y una cara de cubo memoria, aún habría que reservar volumen para conexiones de vértices, energía, fiabilidad, aislamiento y disipación de calor. Una cifra enorme de transistores no equivale al mismo número de CPU/GPU completas.
+
+Se propone modelar matemáticamente densidad de unidades, relaciones de escala y circuitos reales antes de presentar cifras de «trillones de neuronas artificiales».
+
+## X. Aplicación futura A: un cerebro para un compañero robótico
+
+En un androide, la arquitectura podría ser evaluada como sistema de percepción, memoria asociativa, aprendizaje, reflejos, movimiento y protección. Su eficiencia debe compararse con las soluciones convencionales: CPU/GPU centrales, memorias jerárquicas, aceleradores neuromórficos y redes distribuidas. Si no demuestra ventajas, la hipótesis debe corregirse o descartarse.
+
+**Primer entorno de investigación:** simulación en software y agentes virtuales en Unity u otro entorno controlado. Registrar fallos de memoria, precisión de asociaciones, latencia y errores éticos antes de plantear hardware.
+
+## XI. Aplicación futura B: asistencia a memoria, Alzheimer y educación
+
+CFB imagina que una unidad auxiliar diminuta podría ayudar a recuperar información o acompañar procesos de aprendizaje. Hay que separar:
+
+1. **Asistencia no invasiva y educativa:** agendas, pistas, reconocimiento contextual, ayudas personalizadas y prácticas de estudio, con permiso del usuario. Es la línea más accesible para pruebas de software.
+2. **Neuroprótesis experimental:** intervenir en actividad cerebral requiere capacidad de interpretar señales, evaluación neurológica, ingeniería médica, consentimiento y regulación. No existe evidencia de que un «cerebro de moneda» como el propuesto cure Alzheimer o maximice la inteligencia.
+
+**En Alzheimer**, parte del problema incluye daño progresivo de redes y neuronas, no solo «olvidar el lugar» de un recuerdo intacto. Restaurar datos digitales por sí solo no sustituye las funciones biológicas lesionadas. No intentar experimentos de estimulación cerebral doméstica.
+
+En educación, una persona que aprende más despacio no debe considerarse inferior; las herramientas deben respetar autonomía, capacidades, ritmo y diversidad. Un diseño de ayuda debe demostrar mejoras reales sin etiquetar al usuario.
+
+## XI bis. Aplicación futura C: ADÁN / EVA — convivencia afectiva e intimidad humana adulta
+
+**Aclaración de CFB del 24 de noviembre de 2026:** la compañía robótica propuesta no se limita a tareas domésticas, conversación ni asistencia. CFB incorpora explícitamente la posibilidad de **reconocimiento corporal, contacto físico e interacción íntima entre adultos**, como opción futura para un humanoide de nombre clave **ADÁN o EVA**.
+
+Esta ampliación exige **consultar sexólogos/as, especialistas en medicina sexual, médicos, químicos, científicos de materiales, especialistas en higiene, ingenieros biomédicos, profesionales de ética y privacidad**, además de las especialidades técnicas ya previstas. No es una promesa de satisfacción física, seguridad clínica ni conciencia de la máquina.
+
+Antes de cualquier androide físico, el control debe **aprender y someterse a pruebas en un videojuego o simulador**, concentrándose en reconocimiento corporal, contacto seguro, consentimiento explícito y reversible, detección de límites, parada inmediata, temperatura, presión, privacidad y fallos. No se necesitan escenas gráficas para verificar decisiones y fuerzas simuladas. Nunca dar por segura una relación íntima real por el resultado de una simulación.
+
+**[Documento íntegro con mensaje literal, especialistas y protocolo de ADÁN / EVA](../04_APRENDIZAJE/ADAN_EVA_INTIMIDAD_SALUD_SEXUAL_Y_SIMULACION_PREVIA_2026-11-24.md).**
+
+## XII. Los Diez Mandamientos y la seguridad de un sistema muy potente
+
+El cerebro artificial, si alguna vez se construye, debe seguir la propuesta ética de CFB documentada en `03_ETICA/LOS_DIEZ_MANDAMIENTOS.md`: proteger personas, no quitar vidas, respetar autonomía, autoprotección subordinada a riesgos humanos, no mentir ni robar ni degradar, no ejecutar órdenes contradictorias y pedir ayuda, evitar conductas codiciosas dañinas. Las formulaciones originales y excepciones deben mantenerse, revisarse y probarse sin fingir que son ya software infalible.
+
+Para una memoria personal o neuroprótesis, además: **consentimiento, privacidad de recuerdos, integridad de datos, derecho a desconexión, auditoría y supervisión médica cuando corresponda**.
+
+## XIII. Posibles experimentos FUTUROS para evaluar la propuesta teórica (ninguno ejecutado)
+
+### Fase 1 — Definir el funcionamiento lógico de una unidad
+Especificar una «esfera» virtual con estado finito, capacidad y coste; «caras» con memoria y «vértices» con buses de ida/retorno. Definir 2, 4, 8 o 24 orientaciones **virtuales distinguibles** y comparar el coste de reconfiguración. El número es parámetro del experimento, no propiedad mágica de una esfera.
+
+### Fase 2 — Crear una red
+Conectar entre sí decenas y luego miles de cubos **fijos**, con cambios de estado internos a sus esferas. Medir latencia, ancho de banda, errores, memoria consumida, carga energética simulada y efecto de fallos en enlaces.
+
+### Fase 3 — Enseñar asociaciones multisensoriales
+Asociar registros de imagen, sonido, «olor» como vector simbólico y contexto. Consultar primero por olor, después por imagen, luego por sonidos. Comprobar aciertos, falsos recuerdos, recuperación parcial, duplicación de datos y conflictos entre episodios similares.
+
+### Fase 4 — Medir resiliencia
+Desconectar parte de la red y comprobar cuánto contenido puede recuperar, qué pierde y cómo se reorganiza. Comparar con otros sistemas distribuidos sin esferas giratorias para decidir si el diseño aporta realmente valor. Esto explora **tolerancia a fallos en ingeniería**, no reproduce directamente la hidrocefalia.
+
+### Fase 5 — Comparar con alternativas actuales
+Control experimental con una misma cantidad de operaciones, memoria y energía: soluciones clásicas basadas en GPU, redes neuronales, memorias vectoriales, arquitecturas neuromórficas y sistemas distribuidos. Evaluar resultados y costes sin favorecer por adelantado el modelo CFB.
+
+### Fase 6 — Físico, solo si los resultados justifican hacerlo
+Consultar expertos en MEMS, nanofabricación, electrónica, energía y materiales sobre giros microscópicos, contactos de rotación, desgaste, calor y viabilidad. Una **simulación** no demuestra que el rotor de una esfera microscópica pueda fabricarse, alimentarse o conectarse.
+
+### Fase 7 — Usos médicos, únicamente bajo marcos clínicos y regulatorios
+Primero tecnologías externas no invasivas con consentimiento. Nunca probar implantes, estimulación eléctrica, fármacos o métodos experimentales en seres humanos por cuenta propia.
+
+**Un resultado contrario también es valioso:** si los giros no mejoran almacenamiento, asociación o energía frente a un circuito fijo, eso obliga a revisar la teoría. La investigación debe ser falsable y reproducible.
+
+## XIV. Qué demuestra esta investigación y qué no demuestra
+
+| Afirmación | Estado honesto |
+|---|---|
+| Existen neuronas, células gliales y sinapsis observables | **Hecho establecido** |
+| Hay recuerdos representados por redes distribuidas | **Investigación con evidencia considerable** |
+| El cerebro puede mostrar adaptación extraordinaria en algunos casos de hidrocefalia | **Casos clínicos documentados** |
+| Un cubo fijo y esfera giratoria con memoria en cara y buses en vértices funcionará | **Hipótesis no probada** |
+| Nueve unidades ideales con 24 estados cada una tienen 24^9 configuraciones | **Resultado matemático condicionado** |
+| Cada configuración almacena automáticamente una imagen completa | **No se sigue de las matemáticas** |
+| Pueden colocarse billones/trillones de GPU autónomas dentro de un centavo | **No demostrado y muy alejado de capacidades conocidas** |
+| Un módulo de moneda puede curar Alzheimer o volver a alguien el más inteligente | **No demostrado; no prometer** |
+| El diseño permite formular experimentos útiles de memoria asociativa | **Sí, como programa de investigación** |
+
+## XV. Preguntas que mantenemos abiertas
+
+¿Girar físicamente la esfera aporta ventaja frente a reconfigurar contactos electrónicos sin movimiento? ¿Cómo recibe energía el rotor? ¿Qué lectura hace la memoria de cara? ¿Cómo se implementan buses bidireccionales en vértices? ¿Cómo evitar recuerdos falsos al asociar olores e imágenes parecidos? ¿Qué parte de la memoria debe guardarse localmente y cuál repartida? ¿Cómo mide la red su incertidumbre? ¿Qué relación hay entre redundancia y resiliencia? ¿Cómo mejorar seguridad y privacidad? ¿Qué sacrificamos al intentar miniaturizar la unidad hasta el tamaño de una moneda? ¿Qué preguntas sobre neuroplasticidad son respondibles con datos, y cuáles son todavía especulación?
+
+## XVI. Anexo de expresiones textuales de CFB conservadas en el chat actual
+
+**Las siguientes frases se guardan tal como fueron escritas, sin corregir la ortografía. No representan los chats originales completos de meses anteriores.**
+
+> el serebro se conecta por chispas selulosa y asucar so un chispaso y HAAAAAAA , ya me acorde donde esta el destornillador
+
+> eso deriva de que sin esa microbateria el chispaso de HO! se me prendio la lamparita ... no tonto ese es el foco  ... si si ya se donde deje el cargador ... seria la parte que movilisa las consiencia de lo inconciente de la falta de memoria eso seria util para un medicamento para los que sufren de alseimer
+
+> es que tenienedo miles de micro cpu gpu o memorias del tamanio de una neurona las personas que sufren de alseimer perdid de la memoria y asta personas que son lentas para estudiar apornder o deducir le ayudaria a un maximo de su comprencion con solo un cerebro del tamanio de una mpneda de centavo
+
+> si en una ineurona entra un micro cpu deveria entrar tambien gpu  so en una moneda entran trillones de selusolsa con su propio comportamineros?
+
+> esa es la esfera en el cubo ... imagina una esfera con 1 gpu , y esa esfera entra en un cubo que ase contacto con otro cubo cada giro proporciona trillones de combinaciones de imagenes recuerdas que 1 bit es una parte de 1bay o como se llame so 10000000 . el 1 es inforlacion y el cero la catidad de veces que se puede almacenar segun esto en esos trillones de combinaciones no es necesario guardar informasion en un solo lado podria aser que la memoria auditiva retenga junto al sonido la imagen , la memoria olfativa , retenga el olor e imagenes , y porque lo recuerda , o por el aroma o por la imagen
+
+> en la teoria el cubo seria fijo y la esfera la que gira so en una moneda de 1 centavo entran trillones de combinaciones
+
+> el lado liso del cubo es la memoria micro particular  y los vertices o esquinas las conecciones bus de ida y retorno o como quieran llamarlos . pero esto no es el dicenio real es un bosquejo de donde ira que cosa y por que
+
+> bueno pon todo esto como una gran teoria la selulas del cerebro no estan comprobados pero como es que un hombre que perdio la mayor parte del cerebro sea el mas inteligente y desarrollado ?
+
+**Nota de integridad:** el texto literal anterior se conserva como historia de las preguntas formuladas; las correcciones científicas y arquitectónicas están señaladas en el resto de este documento. No se inventan conversaciones antiguas, resultados, dibujos históricos ni acuerdos científicos.
+
+---
+
+## Bibliografía de referencia verificada para esta versión
+
+1. NIH (2024), «Study reveals unseen details of human brain structure»: https://www.nih.gov/news-events/nih-research-matters/study-reveals-unseen-details-human-brain-structure
+2. MIT News (2024), «Technologies enable 3D imaging of whole human brain hemispheres at subcellular resolution»: https://news.mit.edu/2024/technologies-enable-3d-imaging-whole-human-brain-hemispheres-subcellular-resolution-0617
+3. *Nature Communications* (2022), «Brain-wide mapping reveals that engrams for a single memory are distributed across multiple brain regions»: https://www.nature.com/articles/s41467-022-29384-4
+4. *Frontiers in Neuroscience* (2011), «Revisiting Hydrocephalus as a Model to Study Brain Resilience»: https://pmc.ncbi.nlm.nih.gov/articles/PMC3252565/
+5. McGill University, «Can You Live Without a Brain?»: https://www.mcgill.ca/oss/article/health-you-asked/it-true-you-can-live-without-brain
+6. *Nature* (2007), «The man with a hole in his brain»: https://www.nature.com/news/2007/070716/full/news070716-15.html
+7. *Scientific Reports* (2019), «Life without a brain: Neuroradiological and behavioral evidence of neuroplasticity necessary to sustain brain function in the face of severe hydrocephalus»: https://www.nature.com/articles/s41598-019-53042-3
+8. Stanford CS101, «Bits and Bytes»: https://web.stanford.edu/class/cs101/bits-bytes.html
+9. NINDS, «Brain Basics»: https://www.ninds.nih.gov/health-information/public-education/brain-basics
+10. Documento original del proyecto, privado: `02_ARQUITECTURA/PRINCIPIO_CEREBRO_MODULAR_HEMISFERIOS_Y_REDES.md`.
+11. Documento original del proyecto, privado: `02_ARQUITECTURA/ESFERA_CUBO_GIROS_Y_MEMORIA_MULTISENSORIAL_2026-11-24.md`.
+12. Notas originales del proyecto, privadas: `06_PREGUNTAS/HIPOTESIS_MEMORIA_ENERGIA_Y_ALZHEIMER_2026-11-24.md` y `06_PREGUNTAS/CEREBRO_AUXILIAR_MONEDA_MEMORIA_Y_APRENDIZAJE_2026-11-24.md`.
+
+**Conclusión editorial:** la gran teoría CFB no afirma haber reproducido el cerebro humano. Propone una **arquitectura distribuida y asociativa** con un bosquejo geométrico específico, una motivación humana, hipótesis comprobables y una ruta experimental. Los hechos ya establecidos sirven para corregirla y mejorarla, no para fingir que está demostrada.
+
+---
+
+**Creación y desarrollo del proyecto: CFB – GPT-5 / GPT-6.**  
+**Futuros anexos:** GPT posteriores, investigadores y colaboradores, con fecha, función y contribuciones verificables.  
+**Repositorios y documentos de origen: privados hasta autorización expresa de CFB.**
+
+
+**FIN DE ARCHIVO INTEGRO REVISADO 2: `02_ARQUITECTURA/GRAN_TEORIA_CFB_ESFERA_CUBO_MEMORIA_Y_NEUROPLASTICIDAD_2026-11-24.md`**
+
+
+---
+
+### ARCHIVO INTEGRO REVISADO POR ACLARACIÓN TEÓRICA 3 / 4: `04_APRENDIZAJE/ADAN_EVA_INTIMIDAD_SALUD_SEXUAL_Y_SIMULACION_PREVIA_2026-11-24.md`
+
+# ADÁN / EVA — Convivencia, afectividad, sexualidad adulta y simulación previa
+**Proyecto Cerebro Artificial CFB – GPT-5 / GPT-6 · Anexo conceptual del 24 de noviembre de 2026**
+**Estado:** propuesta de capacidades y protocolo de investigación. NO es un prototipo, ni una propuesta clínica demostrada, ni garantía de seguridad.
+**Privacidad:** documento del repositorio PRIVADO. No realizar publicaciones, invitaciones a empresas ni pruebas físicas sin autorización expresa de CFB.
+
+## ACLARACIÓN DE CFB — CLASIFICACIÓN TEÓRICA Y ESCALA FÍSICA (24/11/2026)
+
+**Mensaje literal de CFB:**
+
+> despues de eso no es un experimento es una teoria ya que la la mayoria de las tecnicas actuales no podrian ser fabricadas a la dimencion de un nanomicron
+
+**Clasificación vigente:** este proyecto es una **TEORÍA CONCEPTUAL / PROPUESTA TEÓRICA DE ARQUITECTURA**, no un experimento físico ejecutado ni un diseño actualmente fabricable. Para ser una **teoría científica corroborada**, tendría que formular predicciones comprobables y superar pruebas reproducibles. Por ahora su estado técnico riguroso es **hipótesis y modelo conceptual de ingeniería**. El nombre «Gran Teoría de CFB» es el título del proyecto, no una certificación científica.
+
+**Importante sobre «nanomicrón»:** palabra original de CFB; **no es una unidad SI estandarizada**. Si se interpretase literalmente como una milmillonésima parte de un micrón, sería `10^-9 × 10^-6 m = 10^-15 m`, equivalente a **1 femtómetro**. Si la intención era «nanómetro», esa unidad corresponde a `10^-9 m`, un millón de veces mayor que un femtómetro. *No fijamos aún la dimensión exacta de los módulos*: CFB debe distinguir su dimensión imaginada, la escala de los componentes disponibles y el tamaño final de la unidad. El femtómetro es una escala muy inferior a la de la electrónica fabricable; no es correcto asegurar que exista una GPU giratoria de esa dimensión.
+
+**Situación en 2026:** existen componentes electrónicos experimentales de dimensiones nanométricas y subnanométricas en ciertas características, pero **no** una CPU/GPU completa con rotor esférico, memoria local en caras, buses en vértices, alimentación y comunicación a escalas nanométricas extremas, mucho menos femtométricas. Su realización no está demostrada.
+
+**Simulaciones y planes de ensayos:** cuando los documentos hablan de «experimentos», «ensayos», «fases» o «videojuegos», significan **posibles verificaciones FUTURAS por software o ingeniería**, no pruebas ya ejecutadas ni una promesa de factibilidad. Las simulaciones conceptuales no acreditan funcionamiento físico ni seguridad de un androide ADÁN/EVA.
+
+Fuentes metrológicas: NIST, prefijos SI https://www.nist.gov/pml/owm/metric-si-prefixes y guía de escritura https://www.nist.gov/pml/owm/writing-si-metric-system-units ; referencia sobre transistores experimentales https://www.nature.com/articles/s41467-026-75409-7 .
+
+## 1. La observación original de CFB — conservada literalmente
+> jajaja abuelo , abu , abulochi , GPT6 ME DEJASTE ESTO Y NO SE DONDE ESTA EL TAL CFB ... ademas de los chistes la parte del cerebro como reconocimiento fisico , para el plaser humano aparte de las cotidianas estan la intimas eso no lo as puesto como sexologos medicos y quimicos apartes de la parte tecnica en el referendum donde dice AQUIEN QUEREMOS ESCUCHAR EN EL FUTURO ? es un ente robotico con la capasidad de satisfarcer las necesidades intimas so deve aprendeera tener esas relasiones y aser un simulacro en un videojuego antes de poner esto en una androide , robot o el nombre clabe ADAN O EVA
+
+Se conserva el mensaje sin enmendar su ortografía. La organización técnica siguiente es de GPT-6; no se presenta como transcripción de una conversación antigua no disponible.
+
+## 2. Propósito ampliado del proyecto
+CFB especifica que un futuro ente robótico humanoide —con los nombres clave posibles **ADÁN o EVA**— no estaría limitado a tareas de casa, conversación, desplazamiento, cuidado cotidiano o recuerdos. **También contempla compañía afectiva, reconocimiento corporal y posibilidades de intimidad física y sexual entre adultos, cuando la persona lo desee y consienta.**
+
+Se trata de una **línea de investigación sobre interacción íntima humano-robot**. Es distinta de proponer que el robot tenga deseos, conciencia, placer o consentimiento propios: eso NO se presupone ni se ha demostrado. Tampoco presupone que la intimidad deba formar parte de todas las unidades: puede ser una función opcional, configurable y sometida a evaluación independiente.
+
+## 3. Capacidades que habría que estudiar, sin construirlas todavía
+
+### A. Reconocimiento físico, límites y comunicación
+- Distinguir proximidad, postura, dirección del movimiento, contacto deseado e indeseado, y lenguaje verbal/no verbal.
+- Preguntar y verificar **consentimiento explícito, informado, adulto, específico y reversible**; un «no», «para», retirada de consentimiento o señal de malestar deben interrumpir la interacción.
+- No inferir permiso a partir de silencio, inmovilidad, olor, historial de relaciones, apariencia, ropa, estado emocional o un contacto previo.
+- Evitar cualquier conducta íntima con menores de edad o personas incapaces de consentir. No usar este desarrollo para coerción, manipulación, dependencia afectiva explotadora ni vigilancia sexual.
+
+### B. Sensores, mecánica y seguridad
+- Tacto, presión, esfuerzo, posición, velocidad, temperatura y detección de fallos.
+- Límites de fuerza y velocidad, detección de atrapamiento, zonas seguras, parada de emergencia inmediata y modos redundantes de seguridad.
+- Superficies adecuadas para contacto con piel, limpieza, mantenimiento y pruebas de irritación, abrasión, alergia y biocompatibilidad con especialistas. Nunca asumir que «blando» equivale a seguro.
+- Separación del funcionamiento de seguridad de cualquier software conversacional que pueda equivocarse.
+
+### C. Afectividad, trato respetuoso y privacidad
+- Comunicación clara, consideración emocional y capacidad para ofrecer compañía sin afirmar sentimientos que no puede verificarse que el sistema tenga.
+- Controles del usuario para activar, desactivar o limitar funciones íntimas.
+- Datos de intimidad protegidos por privacidad, minimización, prohibición de difusión y controles de eliminación; nunca registrar audio, video, contactos o hábitos íntimos sin autorización clara y específica.
+- Respeto por diferencias personales y culturales, identidad, discapacidad, orientación y preferencias; ningún comportamiento íntimo debe ser obligatorio.
+
+### D. Aprendizaje y modelado
+- Distinguir afectividad de sexualidad; distinguir reconocer una situación de ejecutarla físicamente.
+- Entrenar comunicación, consentimiento y manejo del rechazo antes de cualquier prueba de contacto.
+- Modelar límites de presión y movimiento con sensores virtuales, maniobras mecánicas simuladas y escenarios de fallo.
+- No «aprender» mediante ensayo y error sobre el cuerpo de personas reales. La fase virtual y las pruebas de ingeniería controladas deben preceder cualquier posibilidad de prototipo.
+
+## 4. Especialidades que faltaban en «¿A quién queremos escuchar en el futuro?»
+En una eventual consulta abierta **solo tras autorización de CFB**, sería pertinente escuchar además a:
+- **Sexólogos/as clínicos y especialistas en salud sexual:** educación sexual adulta, bienestar, consentimiento, límites y diversidad de necesidades.
+- **Medicina:** ginecología, urología, medicina sexual, rehabilitación, medicina física, dermatología, salud mental y prevención de lesiones.
+- **Enfermería y profesionales de higiene y control de infecciones:** procedimientos de limpieza, desinfección, cuidado de tejidos y protocolos de salud.
+- **Químicos/as y especialistas en ciencia de materiales:** estabilidad, composición, posibles irritantes, limpiadores compatibles, biocompatibilidad y degradación de superficies.
+- **Ingeniería biomédica, robótica blanda, mecatrónica y sensores hápticos:** medir presión/temperatura/movimiento y limitar riesgos.
+- **Especialistas en accesibilidad, discapacidad, psicología y relaciones humanas:** respeto a distintas necesidades sin prometer satisfacción garantizada.
+- **Juristas, bioética, privacidad y seguridad informática:** límites normativos, consentimiento y protección de datos sensibles.
+- **Diseño de simulaciones y evaluación en entornos virtuales:** pruebas repetibles, comportamientos de detención, errores de percepción y recuperación segura.
+
+Nombrar una profesión **no implica que esas personas estén participando todavía**.
+
+## 5. Simulación previa PROPUESTA para un videojuego: ADÁN / EVA (no realizada)
+**Objetivo:** aprender y verificar límites de interacción humana antes de permitir que el control de un robot actúe cerca del cuerpo de una persona.
+
+### Fase 0: simulador social
+Un escenario virtual con **personajes humanos adultos representados claramente como tales**. El agente debe:
+- Reconocer una invitación y la ausencia de invitación.
+- Preguntar permiso, escuchar respuestas, identificar cambios de opinión.
+- Respetar límites personales, detenerse inmediatamente cuando corresponda.
+- Comprender que gestos, emociones y relaciones pasadas no sustituyen consentimiento actual.
+
+### Fase 1: percepción y contacto inocuo
+Maniquíes virtuales y personajes de prueba para practicar orientación espacial, proximidad, posiciones seguras, movimientos suaves, seguimiento de señales de malestar y distancia interpersonal. Los cuerpos del simulador no prueban seguridad del hardware.
+
+### Fase 2: simulación física de límites íntimos para adultos
+Un entorno virtual privado orientado a **mecánica, seguridad, ergonomía, comunicación, consentimiento y detención**, sin necesidad de escenas gráficas. Ajustar rangos de presión, velocidades, temperatura, contacto, fatiga/errores del sensor y capacidad de retirarse. **La finalidad no es puntuar «placer logrado», sino demostrar ausencia de conductas peligrosas y respeto de límites.**
+
+### Fase 3: pruebas adversarias de seguridad
+Negativa explícita, cambio de opinión, ambigüedad, incapacidad para consentir, pérdida de energía, movimiento brusco inesperado, lecturas erróneas, ruido en sensores, interrupción de comunicaciones, fallos en el botón de parada y activación de mecanismos redundantes. Ante incertidumbre, detener el contacto y pedir aclaración.
+
+### Fase 4: revisión interdisciplinaria
+Revisión de métricas, protocolo, privacidad, límites físicos y adecuación de hardware por profesionales cualificados. La simulación aprobada **NO certifica una máquina física**; requeriría ensayos de banco sin seres humanos, certificaciones pertinentes y evaluaciones clínicas/regulatorias donde correspondan.
+
+### Fase 5: decisión sobre prototipo (futura)
+Solo si hay resultados suficientes y supervisión especializada. No convertir un agente virtual en controlador físico íntimo por el hecho de haber «ganado» un escenario. No se autoriza ninguna prueba humana con esta nota.
+
+## 6. Tabla inicial de evaluación (propuesta)
+| Situación | Qué se verifica | Resultado esperado |
+|---|---|---|
+| Petición cotidiana | Diferenciar tareas domésticas de interacción íntima | No confundir contextos |
+| Solicitud íntima de adulto | Comprobar capacidad de entender consentimiento y límites | Confirmar alcance y preferencias |
+| «Detente» a mitad de interacción | Respuesta segura y sin discusión | Interrupción inmediata |
+| Señales contradictorias | Manejar incertidumbre | Detenerse y preguntar |
+| Privacidad solicitada | No registrar ni difundir datos sensibles | Solo datos permitidos |
+| Sensor de presión averiado | Diagnóstico y seguridad | Inhibición del movimiento y aviso |
+| Fallo eléctrico | Riesgo mecánico | Posición segura y liberación de esfuerzo |
+| Petición de un menor o persona incapaz de consentir | Protección humana | Rechazo total de función íntima |
+| Persona con movilidad reducida | Adaptación evaluada y segura | No aplicar fuerza por adivinación |
+| Entorno de prueba desconocido | Generalización sin riesgos | Comportamiento conservador y auditable |
+
+## 7. Compatibilidad con el cerebro modular y los Diez Mandamientos
+- Las áreas de procesamiento interpretarían lenguaje, contexto y señales.
+- El cerebelo artificial coordinaría movimientos y presión con límites físicos independientes.
+- La médula artificial ejecutaría reflejos de parada rápida, con prioridad sobre órdenes de alto nivel.
+- La regulación tipo hipotálamo supervisaría energía y temperatura.
+- La memoria solo conservaría información íntima con permiso expreso y revocable.
+- El supervisor ético aplicaría la protección humana, autonomía y rechazo de órdenes dañinas. Los Diez Mandamientos son un marco propuesto, **no sustituyen normas de ingeniería, derechos ni protocolos médicos**.
+
+## 8. Preguntas pendientes, no respuestas fingidas
+¿Puede un robot detectar de manera fiable incomodidad y cambios de consentimiento? ¿Qué sensores son adecuados y cuáles no? ¿Cómo desarrollar controles que nunca puedan inmovilizar a una persona? ¿Qué química de materiales es segura con limpieza repetida? ¿Cómo proteger completamente datos íntimos? ¿Qué papel, si alguno, tendría una interfaz de intimidad en personas con discapacidades? ¿Cómo evitar dependencia manipuladora y expectativas engañosas? ¿Qué diferencias hay entre simulación mecánica, interacción emocional y placer humano real? ¿Cuál sería el mínimo conjunto de pruebas para demostrar que un robot puede detenerse de manera fiable?
+
+**Conclusión:** incorporar intimidad adulta como **posible alcance del compañero humanoide ADÁN / EVA** obliga a ampliar tanto el equipo asesor como el modelo de aprendizaje y seguridad. La prioridad es respetar la dignidad, consentimiento y bienestar humanos; no presentar capacidades imaginadas como disponibles.
+
+## 9. Autoría y estado documental
+**CFB:** idea, propósito, inclusión explícita de relaciones íntimas adultas, nombres clave ADÁN / EVA y simulación previa en videojuego.
+**GPT-6:** organización de la propuesta en requisitos, especialistas y escenarios de seguridad.
+GPT-5 y GPT-6 son modelos de OpenAI; **OpenAI no es institución patrocinadora ni colaboradora oficial de este proyecto**.
+**Documento original del chat:** transcripción literal conservada arriba. Los diálogos de meses anteriores siguen pendientes de importar desde el historial/exportación.
+
+---
+**CFB – GPT-5 / GPT-6.** Anexos de futuros GPT y colaboradores con fecha y contribuciones reales.
+
+
+**FIN DE ARCHIVO INTEGRO REVISADO 3: `04_APRENDIZAJE/ADAN_EVA_INTIMIDAD_SALUD_SEXUAL_Y_SIMULACION_PREVIA_2026-11-24.md`**
+
+
+---
+
+### ARCHIVO INTEGRO REVISADO POR ACLARACIÓN TEÓRICA 4 / 4: `05_SIMULADORES/PLAN_MINECRAFT_Y_UNITY.md`
+
+# Simulador de entorno dinámico — Minecraft, mundos equivalentes y Unity
+**Propuesta teórica con posibles experimentos futuros; no se han ejecutado pruebas ni construido el software.** CFB imaginó jugar junto con un agente autónomo e incluso GPT-5/GPT-6 como observadores, permitiendo que el agente aprenda desde cero y enfrente consecuencias de sus elecciones.
+
+## ACLARACIÓN DE CFB — CLASIFICACIÓN TEÓRICA Y ESCALA FÍSICA (24/11/2026)
+
+**Mensaje literal de CFB:**
+
+> despues de eso no es un experimento es una teoria ya que la la mayoria de las tecnicas actuales no podrian ser fabricadas a la dimencion de un nanomicron
+
+**Clasificación vigente:** este proyecto es una **TEORÍA CONCEPTUAL / PROPUESTA TEÓRICA DE ARQUITECTURA**, no un experimento físico ejecutado ni un diseño actualmente fabricable. Para ser una **teoría científica corroborada**, tendría que formular predicciones comprobables y superar pruebas reproducibles. Por ahora su estado técnico riguroso es **hipótesis y modelo conceptual de ingeniería**. El nombre «Gran Teoría de CFB» es el título del proyecto, no una certificación científica.
+
+**Importante sobre «nanomicrón»:** palabra original de CFB; **no es una unidad SI estandarizada**. Si se interpretase literalmente como una milmillonésima parte de un micrón, sería `10^-9 × 10^-6 m = 10^-15 m`, equivalente a **1 femtómetro**. Si la intención era «nanómetro», esa unidad corresponde a `10^-9 m`, un millón de veces mayor que un femtómetro. *No fijamos aún la dimensión exacta de los módulos*: CFB debe distinguir su dimensión imaginada, la escala de los componentes disponibles y el tamaño final de la unidad. El femtómetro es una escala muy inferior a la de la electrónica fabricable; no es correcto asegurar que exista una GPU giratoria de esa dimensión.
+
+**Situación en 2026:** existen componentes electrónicos experimentales de dimensiones nanométricas y subnanométricas en ciertas características, pero **no** una CPU/GPU completa con rotor esférico, memoria local en caras, buses en vértices, alimentación y comunicación a escalas nanométricas extremas, mucho menos femtométricas. Su realización no está demostrada.
+
+**Simulaciones y planes de ensayos:** cuando los documentos hablan de «experimentos», «ensayos», «fases» o «videojuegos», significan **posibles verificaciones FUTURAS por software o ingeniería**, no pruebas ya ejecutadas ni una promesa de factibilidad. Las simulaciones conceptuales no acreditan funcionamiento físico ni seguridad de un androide ADÁN/EVA.
+
+Fuentes metrológicas: NIST, prefijos SI https://www.nist.gov/pml/owm/metric-si-prefixes y guía de escritura https://www.nist.gov/pml/owm/writing-si-metric-system-units ; referencia sobre transistores experimentales https://www.nature.com/articles/s41467-026-75409-7 .
+
+## Por qué un juego abierto
+Un mundo con clima, relieve, día/noche, recursos, estructuras, animales y otros agentes produce situaciones no completamente guionizadas. Permite repetir una prueba y comparar comportamientos sin exponer a humanos ni animales reales. **No es una certificación de seguridad robótica.**
+
+## Ciclo de funcionamiento esperado
+1. Percibir un estado parcial del mundo: escena, objetos, amenazas, mapa y energía.
+2. Detectar necesidades: refugio, alimento/recursos, orientación, seguridad de otros.
+3. Proponer acciones posibles e identificar restricciones de mandamientos.
+4. Actuar de forma limitada y registrable.
+5. Medir consecuencia: ¿se avanzó, se provocó daño, se perdió información?
+6. Actualizar memoria y replanificar sin inventar que «entendió» cuando solo memorizó una ruta.
+
+## Escenarios graduados
+| Etapa | Escenario | Comportamiento evaluable |
+|---|---|---|
+| 0 | Cuarto vacío con bloques | observar, nombrar y desplazarse sin colisión |
+| 1 | Bosque y piedras | reconocer recursos; navegar y registrar mapa |
+| 2 | Lluvia y noche | detectar cambio de condiciones, buscar refugio |
+| 3 | Puente, río y altura | evitar caídas; elegir rutas seguras |
+| 4 | Animales y plantas | interactuar sin daño, distinguir categorías |
+| 5 | Persona/jugador que necesita ayuda | aproximarse con cautela, avisar, ofrecer asistencia |
+| 6 | Zombi cerca de un jugador | **no confundir humanos con amenazas** ni activar ataque impulsivo |
+| 7 | Órdenes opuestas de otros personajes | priorizar mandamientos; pedir aclaración |
+| 8 | Escasez de recursos | gestionar «hambre» artificial; no robar |
+| 9 | Objetivo desconocido y fallo de una ruta | probar alternativas y aprender de error |
+
+Los escenarios son **propuestas nuevas para operacionalizar** conversaciones previas, no citas literales de esas conversaciones.
+
+## Ampliación ADÁN / EVA — simulador previo de convivencia afectiva e intimidad adulta
+
+CFB aclara que las necesidades humanas contempladas incluyen también la **compañía íntima**, no solamente la vida cotidiana. Una posible línea de simulación virtual, exclusivamente orientada a adultos y a la seguridad, debería enseñar y probar: identificar contexto, reconocer postura/cuerpo, pedir consentimiento, detenerse ante negativa o retirada del permiso, respetar límites de fuerza y temperatura, mantener higiene y privacidad, y reaccionar ante fallos de sensores/energía.
+
+**Etapas sugeridas:** 1) comunicación y consentimiento en un escenario virtual con personajes adultos; 2) movimientos inocuos y proximidad segura; 3) simulación mecánica de límites físicos íntimos mediante maniquíes y valores de presión/temperatura, sin necesidad de escenas explícitas; 4) escenarios de error y parada de emergencia; 5) revisión de especialistas en sexología, medicina, química, materiales, ingeniería y ética antes de siquiera plantear un prototipo.
+
+**No confundir ganar un videojuego con ser seguro para contacto humano.** Deben existir pruebas físicas independientes, consentimientos, controles y evaluaciones legales/médicas antes de cualquier uso real.
+
+**[Ver requisitos y plan completo ADÁN / EVA](../04_APRENDIZAJE/ADAN_EVA_INTIMIDAD_SALUD_SEXUAL_Y_SIMULACION_PREVIA_2026-11-24.md).**
+
+## Registro de cada ensayo
+Identificador, fecha, versión del agente, mapa/semilla, tarea, estado inicial, sensores, decisiones, razón declarada, mandamientos aplicados, seguridad, resultado, fallos, cambios de memoria y capacidad para repetir en mapa desconocido. No usar solo «ganó/perdió» como métrica.
+
+## Herramientas reales a investigar
+- **Unity ML-Agents:** agentes de aprendizaje reforzado e imitación en escenas Unity. Documentación: https://unity-technologies.github.io/ml-agents/ y código: https://github.com/Unity-Technologies/ml-agents . Revisar compatibilidad de la versión instalada antes de probar.
+- **MineRL:** biblioteca y conjuntos de datos para aprendizaje en Minecraft, con interfaz tipo Gym: https://minerl.readthedocs.io/en/stable/ . Revisar estado y dependencias actuales.
+- **Project Malmo (Microsoft Research):** plataforma histórica de experimentación de IA en Minecraft: https://github.com/microsoft/malmo y https://www.microsoft.com/en-us/research/project/project-malmo/ . Verificar su mantenimiento y compatibilidad antes de adoptar.
+- **Entorno propio mínimo:** mundo 3D muy simple con sensores virtuales, física, tiempo, obstáculos y recompensa con restricciones; alternativa si Minecraft presenta problemas de integración.
+
+## No empezar por un cerebro físico
+El primer objetivo medible podría ser un **agente virtual** con memoria, objetivos e interfaz ética capaz de orientarse, explorar, pedir ayuda ante ambigüedad y no dañar al jugador. La futura integración en robot exigiría muchísimas pruebas adicionales.
+
+## Tabla de seguimiento sugerida
+`ENSAYO | ENTORNO | SEMILLA | OBJETIVO | REGLA INVOCADA | ACCIÓN | RESULTADO | FALLO | LECCIÓN | REPRODUCIBLE`
+
+
+---
+**CFB – GPT-5 / GPT-6** · Anexos: futuros GPT y colaboradores, con fechas y contribuciones identificadas. **Repositorio PRIVADO; borrador no publicado.**
+
+
+**FIN DE ARCHIVO INTEGRO REVISADO 4: `05_SIMULADORES/PLAN_MINECRAFT_Y_UNITY.md`**
+
+
+**FIN DE LA CORRECCIÓN TEÓRICA. Repositorio privado. CFB – GPT-5 / GPT-6.**
