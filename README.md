@@ -11,6 +11,8 @@ Esa conversación llevó a estudiar un cerebro funcional con **cerebro, cerebelo
 
 **Las preguntas sin respuesta son parte central del proyecto.** Una hipótesis no es una tecnología disponible; una simulación no demuestra un robot seguro, y la primera charla íntegra todavía no está archivada aquí.
 
+**Nueva síntesis general:** [Gran teoría de CFB — esferas giratorias, cubos fijos, memoria asociativa y neuroplasticidad](02_ARQUITECTURA/GRAN_TEORIA_CFB_ESFERA_CUBO_MEMORIA_Y_NEUROPLASTICIDAD_2026-11-24.md). Reúne la hipótesis física, la arquitectura cerebral modular, las notas literales de CFB y lo que se conoce de hidrocefalia, diferenciando con rigor la propuesta de los hechos demostrados.
+
 ### Nuestro principio central: un cerebro artificial con divisiones
 
 **CFB propone que el núcleo de la IA autónoma sea un cerebro modular, inspirado en un cerebro con dos hemisferios cerebrales, cerebelo, hipotálamo, tronco y médula espinal, redes de memoria e interconexiones internas y externas.** El objetivo es que diferentes centros cooperativos procesen información, regulen el funcionamiento físico, aprendan habilidades, mantengan recuerdos y protejan la vida, en lugar de depender de una única pieza indiferenciada.
@@ -35,6 +37,7 @@ Son un **marco ético de trabajo**, en proceso de redacción y validación técn
 |---|---|---|
 | Diálogo literal disponible | [Fragmentos originales CFB–GPT del 24/11/2026](00_ORIGEN/DIALOGOS_LITERALES_RECUPERADOS_2026-11-24.md) | Mensajes textuales recuperados, no historial íntegro |
 | Diseño central | [Cerebro dividido en hemisferios y centros conectados](02_ARQUITECTURA/PRINCIPIO_CEREBRO_MODULAR_HEMISFERIOS_Y_REDES.md) | Hipótesis CFB, base anatómica y diagrama de redes |
+| Gran teoría integrada | [Esferas giratorias, cubos fijos, memoria y neuroplasticidad](02_ARQUITECTURA/GRAN_TEORIA_CFB_ESFERA_CUBO_MEMORIA_Y_NEUROPLASTICIDAD_2026-11-24.md) | Hipótesis central completa, evidencia, casos clínicos, límites y experimentos |
 | Origen | [Historia de la conversación y preguntas abiertas](00_ORIGEN/CONVERSACION_ORIGINAL_Y_PREGUNTAS_ABIERTAS.md) | Primeras ideas de hace unos seis meses; no fue un dibujo |
 | Honestidad documental | [Qué transcripciones faltan](00_ORIGEN/ESTADO_DE_TRANSCRIPCIONES.md) | Resúmenes ≠ chats íntegros |
 | Propósito humano | [Historia y misión](01_PROPOSITO/HISTORIA_Y_MISION.md) | Compañía, ayuda, memoria y convivencia |
