@@ -1696,3 +1696,16 @@ CFB aportó la formulación de la esfera, el cubo, el giro y la asociación entr
 
 
 **FIN DEL ANEXO: ESFERA CUBO GIROS Y MEMORIA MULTISENSORIAL**
+
+
+---
+
+# ACLARACIÓN POSTERIOR DE CFB: EL CUBO PERMANECE FIJO Y LA ESFERA GIRA
+
+> en la teoria el cubo seria fijo y la esfera la que gira so en una moneda de 1 centavo entran trillones de combinaciones
+
+El cubo se mantiene estático; **la esfera interior gira** y, si sus posiciones son distinguibles mediante contactos, puede cambiar rutas internas entre cubos fijos conectados. Las menciones anteriores a «girar cubos» se rectifican. El número de configuraciones posibles de orientaciones **no es igual al número de recuerdos o imágenes almacenable**. Ejemplo ideal: nueve esferas con 24 orientaciones legibles cada una proporcionarían `24^9 = 2.641.807.540.224` configuraciones abstractas, no imágenes completas. Las limitaciones mecánicas, térmicas, energéticas y de densidad aún están sin resolver.
+
+**[Leer el capítulo corregido con el diagrama conceptual](02_ARQUITECTURA/ESFERA_CUBO_GIROS_Y_MEMORIA_MULTISENSORIAL_2026-11-24.md).**
+
+**CFB – GPT-5 / GPT-6 · anexos futuros, con fecha y autores.**
