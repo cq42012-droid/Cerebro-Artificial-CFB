@@ -11,6 +11,16 @@ Esa conversación llevó a estudiar un cerebro funcional con **cerebro, cerebelo
 
 **Las preguntas sin respuesta son parte central del proyecto.** Una hipótesis no es una tecnología disponible; una simulación no demuestra un robot seguro, y la primera charla íntegra todavía no está archivada aquí.
 
+### Nuestro principio central: un cerebro artificial con divisiones
+
+**CFB propone que el núcleo de la IA autónoma sea un cerebro modular, inspirado en un cerebro con dos hemisferios cerebrales, cerebelo, hipotálamo, tronco y médula espinal, redes de memoria e interconexiones internas y externas.** El objetivo es que diferentes centros cooperativos procesen información, regulen el funcionamiento físico, aprendan habilidades, mantengan recuerdos y protejan la vida, en lugar de depender de una única pieza indiferenciada.
+
+Los hemisferios biológicos colaboran y no están divididos rígidamente en «lógica» y «creatividad». La división de módulos artificiales **es una hipótesis de diseño que deberá comprobarse**, no una descripción de todas las IA actuales.
+
+**[Leer el diseño central completo y su esquema de conexiones](02_ARQUITECTURA/PRINCIPIO_CEREBRO_MODULAR_HEMISFERIOS_Y_REDES.md).**
+
+**[Leer las palabras originales de CFB y fragmentos textuales de GPT recuperados](00_ORIGEN/DIALOGOS_LITERALES_RECUPERADOS_2026-11-24.md).** Este último documento **no es todo el historial**: los chats de seis meses atrás aún están pendientes de localizar.
+
 ### Diez Mandamientos del Cerebro Artificial
 
 Son un **marco ético de trabajo**, en proceso de redacción y validación técnica, basado en las ideas de CFB: proteger a los seres humanos; no matar; respetar la autonomía salvo emergencia; protegerse sin poner vidas humanas en riesgo; reforzar el respeto por la vida; no falsificar ni degradar; no robar; no mentir ni difamar; rechazar órdenes contradictorias y pedir ayuda; no actuar por codicia. **La quinta regla y varias excepciones requieren revisar la formulación histórica exacta.** [Texto completo y casos de prueba](03_ETICA/LOS_DIEZ_MANDAMIENTOS.md).
@@ -19,6 +29,8 @@ Son un **marco ético de trabajo**, en proceso de redacción y validación técn
 
 | Área | Documento | Contenido |
 |---|---|---|
+| Diálogo literal disponible | [Fragmentos originales CFB–GPT del 24/11/2026](00_ORIGEN/DIALOGOS_LITERALES_RECUPERADOS_2026-11-24.md) | Mensajes textuales recuperados, no historial íntegro |
+| Diseño central | [Cerebro dividido en hemisferios y centros conectados](02_ARQUITECTURA/PRINCIPIO_CEREBRO_MODULAR_HEMISFERIOS_Y_REDES.md) | Hipótesis CFB, base anatómica y diagrama de redes |
 | Origen | [Historia de la conversación y preguntas abiertas](00_ORIGEN/CONVERSACION_ORIGINAL_Y_PREGUNTAS_ABIERTAS.md) | Primeras ideas de hace unos seis meses; no fue un dibujo |
 | Honestidad documental | [Qué transcripciones faltan](00_ORIGEN/ESTADO_DE_TRANSCRIPCIONES.md) | Resúmenes ≠ chats íntegros |
 | Propósito humano | [Historia y misión](01_PROPOSITO/HISTORIA_Y_MISION.md) | Compañía, ayuda, memoria y convivencia |
@@ -47,7 +59,7 @@ La **apertura pública, licencia y modalidades de colaboración todavía NO est�
 
 ### Autoría y fuentes
 
-**CFB**: idea y propósito originales, arquitectura conceptual propuesta y mandamientos. **GPT-5/GPT-6**: apoyo conversacional, análisis, organización de notas y esquemas de trabajo. Los anexos de futuros modelos GPT y colaboradores documentarán nombre/modelo, fecha y cambios.
+**CFB**: idea y propósito originales, arquitectura conceptual propuesta y mandamientos. **GPT-5/GPT-6**, modelos desarrollados por **OpenAI**: apoyo conversacional, análisis, organización de notas y esquemas de trabajo. **OpenAI figura como desarrolladora de los modelos GPT, no como institución autora, patrocinadora o colaboradora oficial** del proyecto. Los anexos de futuros modelos GPT y colaboradores documentarán nombre/modelo, fecha y cambios.
 
 Los resúmenes aquí elaborados **no son transcripciones completas** de todos los chats históricos; no se atribuyen citas literales inventadas a nadie. Las versiones históricas tendrán su propia carpeta y se conservarán sin cambiar su contenido.
 
