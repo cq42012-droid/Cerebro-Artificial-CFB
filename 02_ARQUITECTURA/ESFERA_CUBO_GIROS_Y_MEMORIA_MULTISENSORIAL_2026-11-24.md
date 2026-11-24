@@ -35,6 +35,26 @@ Una esfera perfectamente lisa y simétrica, sin contactos o señales que disting
 
 La escritura y el razonamiento de CFB se conservan sin corrección dentro de esta cita. Lo siguiente es **análisis de GPT-6**, no una transcripción del primer chat de hace meses.
 
+## Aclaración adicional de CFB: cara lisa y vértices — SOLO BOSQUEJO
+
+**CFB — mensaje literal:**
+
+> el lado liso del cubo es la memoria micro particular  y los vertices o esquinas las conecciones bus de ida y retorno o como quieran llamarlos . pero esto no es el dicenio real es un bosquejo de donde ira que cosa y por que
+
+**Distribución de funciones propuesta, sin darla por diseño construido:**
+
+| Elemento imaginado | Función prevista en el bosquejo |
+|---|---|
+| **Cubo (permanece fijo)** | Soporte y organización general de la unidad. |
+| **Cara o lado liso del cubo** | **Memoria micro particular/local** de la unidad: reservorio o área dedicada a su estado/datos. Aún no están elegidos el tipo de memoria, su capacidad, su disposición física ni la forma de acceso. |
+| **Vértices o esquinas del cubo** | **Conexiones/buses de ida y retorno** con otras unidades: posible transporte bidireccional de información. No se ha definido aún protocolo, número de conductores, geometría ni su implementación. |
+| **Esfera interior, que gira** | Unidad de procesamiento propuesta (micro-CPU, aceleración paralela u otra solución todavía por estudiar), capaz de cambiar sus relaciones con el soporte. El giro y sus contactos aún no están diseñados. |
+| **Conjunto de cubos fijos** | Red de unidades, memorias distribuidas y asociaciones entre imagen, sonido, olor y contexto. |
+
+**La intención de CFB es explicar «dónde irá cada cosa y por qué».** Este es **un bosquejo conceptual de arquitectura**, no un plano de ingeniería, circuito, producto fabricable ni prueba de miles de millones de configuraciones útiles. No asignar medidas, contactos, material o circuitos que CFB no haya especificado.
+
+**Preguntas pendientes antes del diseño real:** ¿cómo transferiría datos la esfera giratoria a la memoria de la cara fija? ¿Cómo separar la escritura/lectura local del tráfico de ida y retorno por los vértices? ¿Qué suministraría energía y cómo se evitarían desgaste, ruido y calor? ¿Conviene giro mecánico real o una simulación lógica del giro para estudiar combinaciones?
+
 ## 1. Idea de CFB
 - **Esfera = procesamiento interno**: podría incluir un motor de cálculo paralelo que CFB describe como «1 GPU», más estado o memoria local. Una micro-GPU funcional no equivale físicamente a una GPU comercial completa; la viabilidad necesita diseño.
 - **Cubo = interfaz de conexión**: estructura fija con puntos de contacto entre cubos vecinos; **la esfera interior es la que gira**, modificando qué contactos internos se alinean con el soporte fijo.
