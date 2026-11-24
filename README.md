@@ -13,6 +13,8 @@ Esa conversación llevó a estudiar un cerebro funcional con **cerebro, cerebelo
 
 **Nueva síntesis general:** [Gran teoría de CFB — esferas giratorias, cubos fijos, memoria asociativa y neuroplasticidad](02_ARQUITECTURA/GRAN_TEORIA_CFB_ESFERA_CUBO_MEMORIA_Y_NEUROPLASTICIDAD_2026-11-24.md). Reúne la hipótesis física, la arquitectura cerebral modular, las notas literales de CFB y lo que se conoce de hidrocefalia, diferenciando con rigor la propuesta de los hechos demostrados.
 
+**Alcance humano adicional definido por CFB (24/11/2026):** un posible humanoide de nombre clave **ADÁN o EVA** también podría ofrecer compañía afectiva e **interacción íntima adulta**, siempre opcional y consentida. El proyecto debe estudiar reconocimiento corporal, tacto, seguridad de movimientos, materiales, higiene, privacidad y bienestar; nada de ello está construido ni probado. **Primero simulación en un videojuego, luego verificación especializada, y solo mucho más adelante evaluar hardware.** [Capítulo específico](04_APRENDIZAJE/ADAN_EVA_INTIMIDAD_SALUD_SEXUAL_Y_SIMULACION_PREVIA_2026-11-24.md).
+
 ### Nuestro principio central: un cerebro artificial con divisiones
 
 **CFB propone que el núcleo de la IA autónoma sea un cerebro modular, inspirado en un cerebro con dos hemisferios cerebrales, cerebelo, hipotálamo, tronco y médula espinal, redes de memoria e interconexiones internas y externas.** El objetivo es que diferentes centros cooperativos procesen información, regulen el funcionamiento físico, aprendan habilidades, mantengan recuerdos y protejan la vida, en lugar de depender de una única pieza indiferenciada.
@@ -47,6 +49,7 @@ Son un **marco ético de trabajo**, en proceso de redacción y validación técn
 | Memoria multisensorial | [Esfera, cubo, giros y recuerdos por olor o imagen](02_ARQUITECTURA/ESFERA_CUBO_GIROS_Y_MEMORIA_MULTISENSORIAL_2026-11-24.md) | Palabras originales de CFB, bits, combinaciones y redes asociativas |
 | Ética | [Los Diez Mandamientos](03_ETICA/LOS_DIEZ_MANDAMIENTOS.md) | Diez reglas, excepciones y pruebas |
 | Aprendizaje | [Sentidos, memoria y autonomía](04_APRENDIZAJE/SENTIDOS_MEMORIA_Y_AUTONOMIA.md) | Exploración, tacto, equilibrio y entrenamiento |
+| ADÁN / EVA — convivencia íntima | [Intimidad adulta, reconocimiento físico, salud sexual y simulación](04_APRENDIZAJE/ADAN_EVA_INTIMIDAD_SALUD_SEXUAL_Y_SIMULACION_PREVIA_2026-11-24.md) | Idea literal de CFB; especialistas, consentimiento, seguridad y ensayo virtual |
 | Simulaciones | [Plan Minecraft / Unity](05_SIMULADORES/PLAN_MINECRAFT_Y_UNITY.md) | Escenarios, métricas y plataformas reales |
 | Ciencia | [Dudas todavía sin resolver](06_PREGUNTAS/DUDAS_SIN_RESOLVER.md) | Preguntas para investigación y experimentos |
 | Memoria y salud | [Lamparita, energía y Alzheimer — nueva nota](06_PREGUNTAS/HIPOTESIS_MEMORIA_ENERGIA_Y_ALZHEIMER_2026-11-24.md) | Citas literales de CFB, hipótesis y datos médicos |
@@ -64,7 +67,9 @@ Un **agente virtual** en un mundo dinámico, tipo Minecraft o creado en Unity, d
 
 ### ¿A quién queremos escuchar en el futuro?
 
-A especialistas en neurociencia, electrónica y chips neuromórficos, energía, materiales, robótica, simulación, ética, seguridad, docencia y documentación técnica; también a personas que simplemente detecten una pregunta que nadie haya formulado. Queremos **información, correcciones, referencias, recursos y propuestas de experimentos**, no una promesa falsa de tecnología ya resuelta.
+A especialistas en **neurociencia, electrónica y chips neuromórficos, energía, materiales, robótica, simulación, ética, seguridad, docencia y documentación técnica**. Y, porque CFB contempla a **ADÁN / EVA** como posible humanoide capaz también de compañía afectiva e interacción íntima adulta, queremos escuchar a **sexólogos y especialistas en medicina sexual, médicos (urología, ginecología, dermatología, rehabilitación), profesionales de psicología, especialistas en higiene y prevención de infecciones, químicos, científicos de materiales biocompatibles, ingenieros biomédicos, robótica blanda, privacidad y consentimiento**. Son áreas a consultar, no participantes confirmados. Queremos **información, correcciones, referencias, recursos y propuestas de experimentos**, no promesas de tecnología ya resuelta.
+
+**Simulación antes de cualquier androide físico:** ensayos en videojuegos o entornos virtuales para evaluar reconocimiento corporal, conversación, consentimiento explícito y reversible, límites de presión/movimiento, reacción ante «detente», privacidad y fallos. **La simulación no prueba seguridad física y no sustituye evaluación especializada.** [Plan ADÁN / EVA](04_APRENDIZAJE/ADAN_EVA_INTIMIDAD_SALUD_SEXUAL_Y_SIMULACION_PREVIA_2026-11-24.md).
 
 La **apertura pública, licencia y modalidades de colaboración todavía NO están autorizadas ni decididas**. El repositorio continuará privado hasta decisión expresa de CFB. Nombrar una empresa no significa que participe o respalde esta investigación.
 
