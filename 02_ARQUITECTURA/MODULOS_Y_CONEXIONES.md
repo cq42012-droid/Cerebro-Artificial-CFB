@@ -46,6 +46,12 @@ Sistemas que detectan «hambre» artificial —no como sufrimiento literal, sino
 ## Observabilidad
 Registrar entradas de sensores relevantes, acciones, intervenciones, límites de fuerza, gasto energético, velocidad de respuesta y errores. Evitar guardar innecesariamente información privada de personas. Controlar accesos a registros y mecanismos de detención segura.
 
+## Extensión corporal: genética, músculos y fibras de señal
+
+CFB introduce una posible línea de **cuerpo biohíbrido ADÁN/EVA**: fibras musculares biológicas cultivadas o sintéticas para producir movimiento; fibras tipo óptico para transmisión de señales o medición de tensión; y fibras/tendones estructurales para soportar carga. Los buses de ida y retorno conectan sensores con cerebro, cerebelo y médula artificial. La genética se estudia específicamente cuando intervienen **células y tejidos vivos**, no como componente necesario de la fibra óptica inerte. Es un bosquejo teórico, no un diseño físico probado.
+
+[Leer la nota íntegra sobre genética especial, fibras ópticas y músculos](TEORIA_CFB_GENETICA_MUSCULOS_BIOHIBRIDOS_Y_FIBRAS_INTELIGENTES_2026-11-24.md).
+
 ## Falta investigar
 Distribución física real, buses de comunicación, latencias críticas, coordinación entre módulos y detección de un módulo comprometido. Ninguno de estos dibujos equivale a una construcción viable hoy.
 
