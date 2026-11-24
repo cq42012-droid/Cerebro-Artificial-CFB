@@ -3,6 +3,22 @@
 
 > **ESTADO: ARCHIVO PRIVADO DE INVESTIGACIÓN.** Esta documentación prepara una posible invitación a la colaboración científica y técnica. **No se ha publicado, no hay socios confirmados y no se ha construido el cerebro artificial propuesto.**
 
+## ACLARACIÓN DE CFB — CLASIFICACIÓN TEÓRICA Y ESCALA FÍSICA (24/11/2026)
+
+**Mensaje literal de CFB:**
+
+> despues de eso no es un experimento es una teoria ya que la la mayoria de las tecnicas actuales no podrian ser fabricadas a la dimencion de un nanomicron
+
+**Clasificación vigente:** este proyecto es una **TEORÍA CONCEPTUAL / PROPUESTA TEÓRICA DE ARQUITECTURA**, no un experimento físico ejecutado ni un diseño actualmente fabricable. Para ser una **teoría científica corroborada**, tendría que formular predicciones comprobables y superar pruebas reproducibles. Por ahora su estado técnico riguroso es **hipótesis y modelo conceptual de ingeniería**. El nombre «Gran Teoría de CFB» es el título del proyecto, no una certificación científica.
+
+**Importante sobre «nanomicrón»:** palabra original de CFB; **no es una unidad SI estandarizada**. Si se interpretase literalmente como una milmillonésima parte de un micrón, sería `10^-9 × 10^-6 m = 10^-15 m`, equivalente a **1 femtómetro**. Si la intención era «nanómetro», esa unidad corresponde a `10^-9 m`, un millón de veces mayor que un femtómetro. *No fijamos aún la dimensión exacta de los módulos*: CFB debe distinguir su dimensión imaginada, la escala de los componentes disponibles y el tamaño final de la unidad. El femtómetro es una escala muy inferior a la de la electrónica fabricable; no es correcto asegurar que exista una GPU giratoria de esa dimensión.
+
+**Situación en 2026:** existen componentes electrónicos experimentales de dimensiones nanométricas y subnanométricas en ciertas características, pero **no** una CPU/GPU completa con rotor esférico, memoria local en caras, buses en vértices, alimentación y comunicación a escalas nanométricas extremas, mucho menos femtométricas. Su realización no está demostrada.
+
+**Simulaciones y planes de ensayos:** cuando los documentos hablan de «experimentos», «ensayos», «fases» o «videojuegos», significan **posibles verificaciones FUTURAS por software o ingeniería**, no pruebas ya ejecutadas ni una promesa de factibilidad. Las simulaciones conceptuales no acreditan funcionamiento físico ni seguridad de un androide ADÁN/EVA.
+
+Fuentes metrológicas: NIST, prefijos SI https://www.nist.gov/pml/owm/metric-si-prefixes y guía de escritura https://www.nist.gov/pml/owm/writing-si-metric-system-units ; referencia sobre transistores experimentales https://www.nature.com/articles/s41467-026-75409-7 .
+
 ### ¿Por qué existe este proyecto?
 
 Hace meses nació una conversación sobre cómo imaginar un **compañero o compañera artificial** que pueda escuchar, conversar, recordar lo importante, ayudar en las dificultades cotidianas y aprender a desenvolverse con cierta autonomía. No una máquina que repita siempre las mismas órdenes: un sistema capaz de **explorar, aprender de sus errores, respetar a los demás y pedir ayuda cuando no sepa qué hacer**.
@@ -61,7 +77,7 @@ Son un **marco ético de trabajo**, en proceso de redacción y validación técn
 | Notas | [Ocurrencias, metáforas y humor](09_NOTAS/OCURRENCIAS_Y_NOTAS_DE_CONVERSACION.md) | Las bromas también pueden generar hipótesis |
 | Etapas | [Plan de pruebas](10_PLAN/ETAPAS_Y_PRUEBAS.md) | Archivo → especificación → simulación → investigación |
 
-### El primer experimento que proponemos
+### Primeras pruebas virtuales posibles en el futuro (aún NO realizadas)
 
 Un **agente virtual** en un mundo dinámico, tipo Minecraft o creado en Unity, deberá percibir obstáculos, explorar, construir refugio, aprender de experiencias, diferenciar jugadores de peligros, pedir ayuda cuando reciba órdenes contradictorias y actuar según los Diez Mandamientos. Las pruebas se documentarán con versiones, datos de entorno, fallos y resultados repetibles. **El juego no sustituye una prueba de seguridad del mundo real.**
 
