@@ -56,6 +56,14 @@ CFB aclara que las necesidades humanas contempladas incluyen también la **compa
 
 **[Ver requisitos y plan completo ADÁN / EVA](../04_APRENDIZAJE/ADAN_EVA_INTIMIDAD_SALUD_SEXUAL_Y_SIMULACION_PREVIA_2026-11-24.md).**
 
+## Modo sueño artificial — extensión teórica de CFB
+
+Un nuevo escenario futuro compararía un agente Minecraft con y sin **fase offline de reactivación y reorganización de memoria**. Su tarea sería aprender a ir de casa a un árbol y retornar; después de descansar o procesar experiencias internamente, repetir la tarea en un mapa diferente. Se medirían recuerdo de referencias, éxito, errores, necesidad de ayuda, retención y pérdida de conocimientos previos.
+
+El agente puede generar rutas alternativas o escenas simuladas durante el reposo, pero debe etiquetarlas como **imaginadas, no recuerdos verdaderos**. En el robot futuro, la simulación de sueños no debe accionar actuadores; sus sistemas de seguridad y energía permanecen activos. **Esta es una propuesta de experimento futuro, NO una prueba realizada.**
+
+[Ver la teoría del sueño artificial y el diálogo literal de CFB](../04_APRENDIZAJE/SUENO_ARTIFICIAL_REACTIVACION_MEMORIA_Y_SEGURIDAD_2026-11-24.md).
+
 ## Registro de cada ensayo
 Identificador, fecha, versión del agente, mapa/semilla, tarea, estado inicial, sensores, decisiones, razón declarada, mandamientos aplicados, seguridad, resultado, fallos, cambios de memoria y capacidad para repetir en mapa desconocido. No usar solo «ganó/perdió» como métrica.
 
