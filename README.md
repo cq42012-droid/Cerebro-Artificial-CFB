@@ -41,6 +41,7 @@ Son un **marco ético de trabajo**, en proceso de redacción y validación técn
 | Simulaciones | [Plan Minecraft / Unity](05_SIMULADORES/PLAN_MINECRAFT_Y_UNITY.md) | Escenarios, métricas y plataformas reales |
 | Ciencia | [Dudas todavía sin resolver](06_PREGUNTAS/DUDAS_SIN_RESOLVER.md) | Preguntas para investigación y experimentos |
 | Memoria y salud | [Lamparita, energía y Alzheimer — nueva nota](06_PREGUNTAS/HIPOTESIS_MEMORIA_ENERGIA_Y_ALZHEIMER_2026-11-24.md) | Citas literales de CFB, hipótesis y datos médicos |
+| Neuroprótesis y aprendizaje | [Cerebro auxiliar del tamaño de una moneda](06_PREGUNTAS/CEREBRO_AUXILIAR_MONEDA_MEMORIA_Y_APRENDIZAJE_2026-11-24.md) | Idea literal de CFB, dispositivos en investigación, límites y pruebas |
 | Recursos | [Materiales, empresas y bibliografía](07_RECURSOS/FUENTES_Y_EMPRESAS.md) | Antecedentes verificables y limitaciones |
 | Documento anterior | [Libro Maestro de Materiales, íntegro en texto](FUENTES_ANTERIORES/Libro_Maestro_Materiales_Direcciones_2026-11-24.md) | Directorio recuperado del documento previo |
 | Colaboración futura | [Invitación a investigadores — borrador](08_COLABORACION/INVITACION_FUTURA_A_INVESTIGADORES.md) | Preguntas, aportes y recursos solicitados |
