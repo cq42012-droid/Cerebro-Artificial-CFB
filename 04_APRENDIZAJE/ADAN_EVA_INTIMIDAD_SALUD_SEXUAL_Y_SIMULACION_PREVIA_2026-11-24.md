@@ -19,6 +19,8 @@
 
 Fuentes metrológicas: NIST, prefijos SI https://www.nist.gov/pml/owm/metric-si-prefixes y guía de escritura https://www.nist.gov/pml/owm/writing-si-metric-system-units ; referencia sobre transistores experimentales https://www.nature.com/articles/s41467-026-75409-7 .
 
+**Rectificación posterior de CFB (24/11/2026):** el tamaño de referencia de las unidades de procesamiento es **el de una neurona biológica**, no el del átomo, el femtómetro ni un «nanomicrón». No existe un tamaño único oficial para todas las neuronas; el cuerpo neuronal suele medir del orden de micrómetros y sus prolongaciones se extienden mucho más. La arquitectura sigue siendo una teoría conceptual sin prototipo. **La cuestión decisiva es cómo materializar memoria y aprender de la experiencia, conservando habilidades entre partidas de Minecraft.** [Capítulo íntegro](04_APRENDIZAJE/TEORIA_MEMORIA_FISICA_APRENDIZAJE_PROGRESIVO_NEURONA_2026-11-24.md).
+
 ## 1. La observación original de CFB — conservada literalmente
 > jajaja abuelo , abu , abulochi , GPT6 ME DEJASTE ESTO Y NO SE DONDE ESTA EL TAL CFB ... ademas de los chistes la parte del cerebro como reconocimiento fisico , para el plaser humano aparte de las cotidianas estan la intimas eso no lo as puesto como sexologos medicos y quimicos apartes de la parte tecnica en el referendum donde dice AQUIEN QUEREMOS ESCUCHAR EN EL FUTURO ? es un ente robotico con la capasidad de satisfarcer las necesidades intimas so deve aprendeera tener esas relasiones y aser un simulacro en un videojuego antes de poner esto en una androide , robot o el nombre clabe ADAN O EVA
 
