@@ -36,6 +36,7 @@ Son un **marco ético de trabajo**, en proceso de redacción y validación técn
 | Propósito humano | [Historia y misión](01_PROPOSITO/HISTORIA_Y_MISION.md) | Compañía, ayuda, memoria y convivencia |
 | Arquitectura funcional | [Cerebro, cerebelo, médula y conexiones](02_ARQUITECTURA/MODULOS_Y_CONEXIONES.md) | Esquema editable y módulos |
 | Cerebro físico | [Esfera, cubo y masa electrónica](02_ARQUITECTURA/ESFERA_CUBO_Y_CEREBRO_FISICO.md) | Hipótesis, materiales, límites |
+| Miniaturización | [CPU, GPU y memoria en una unidad neuronal del tamaño de una moneda](02_ARQUITECTURA/ESCALA_NEURONA_CPU_GPU_MONEDA_2026-11-24.md) | Pregunta literal de CFB, cálculos, límites y fuentes |
 | Ética | [Los Diez Mandamientos](03_ETICA/LOS_DIEZ_MANDAMIENTOS.md) | Diez reglas, excepciones y pruebas |
 | Aprendizaje | [Sentidos, memoria y autonomía](04_APRENDIZAJE/SENTIDOS_MEMORIA_Y_AUTONOMIA.md) | Exploración, tacto, equilibrio y entrenamiento |
 | Simulaciones | [Plan Minecraft / Unity](05_SIMULADORES/PLAN_MINECRAFT_Y_UNITY.md) | Escenarios, métricas y plataformas reales |
