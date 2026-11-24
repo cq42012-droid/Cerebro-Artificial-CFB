@@ -6,11 +6,38 @@
 ## Pregunta original de CFB — transcripción literal del mensaje actual
 > esa es la esfera en el cubo ... imagina una esfera con 1 gpu , y esa esfera entra en un cubo que ase contacto con otro cubo cada giro proporciona trillones de combinaciones de imagenes recuerdas que 1 bit es una parte de 1bay o como se llame so 10000000 . el 1 es inforlacion y el cero la catidad de veces que se puede almacenar segun esto en esos trillones de combinaciones no es necesario guardar informasion en un solo lado podria aser que la memoria auditiva retenga junto al sonido la imagen , la memoria olfativa , retenga el olor e imagenes , y porque lo recuerda , o por el aroma o por la imagen
 
+
+## CORRECCIÓN FUNDAMENTAL DE CFB — 24 de noviembre de 2026
+
+**Texto literal de CFB:**
+
+> en la teoria el cubo seria fijo y la esfera la que gira so en una moneda de 1 centavo entran trillones de combinaciones
+
+**Diseño vigente:** el **CUBO ES FIJO** (es el soporte con contactos o rutas); **la ESFERA es la que GIRA DENTRO DEL CUBO**. Los cubos fijos vecinos pueden conectarse entre sí mediante caras y contactos. El giro de cada esfera cambiaría qué contactos interiores o rutas quedan alineadas, si se construyen superficies diferenciadas que permitan detectar y usar cada estado. Esta es la corrección explícita de CFB: las explicaciones anteriores que dicen que *gira el cubo* interpretaron mal la idea y **quedan rectificadas**.
+
+```mermaid
+flowchart LR
+    A["Cubo fijo A\ncontactos y enlace exterior"] <--> B["Cubo fijo B\ncontactos y enlace exterior"]
+    SA(("Esfera A\ngiratoria")) --> A
+    SB(("Esfera B\ngiratoria")) --> B
+    A --> M["Memorias y asociaciones\nimagen · voz · aroma"]
+    B --> M
+```
+
+**Diagrama conceptual nuevo.** Las flechas representan rutas lógicas; el diagrama no demuestra la mecánica de contacto ni un giro físico viable.
+
+**Combinaciones:** si, como *ejemplo puramente matemático*, cada esfera permitiera 24 estados distinguibles y estables, con nueve esferas independientes existirían `24^9 = 2.641.807.540.224` configuraciones abstractas, es decir, unos **2,64 billones en español** (aproximadamente 2,64 *trillion* en inglés). Para hacerlo realidad habría que conseguir nueve esferas y sus soportes, leer cada orientación con fiabilidad y conectar los estados sin interferencias. Los estados posibles **no equivalen automáticamente a igual cantidad de fotografías, recuerdos almacenados o combinaciones útiles**.
+
+Una esfera perfectamente lisa y simétrica, sin contactos o señales que distingan su orientación, **no aporta información por girar**. Hacen falta marcas, contactos conductores, elementos magnéticos/ópticos o códigos de estado que puedan leerse. La fuente de energía, el coste de rotación, fricción, desgaste, temperatura y dimensiones deben contabilizarse: **no se ha probado que quepan trillones de unidades autónomas en una moneda**.
+
+**Problema científico concreto:** ¿puede un módulo fijo con esfera orientable almacenar y recuperar asociaciones visuales, auditivas y olfativas a escala microscópica de manera más eficiente que memorias electrónicas sin partes móviles?
+
+
 La escritura y el razonamiento de CFB se conservan sin corrección dentro de esta cita. Lo siguiente es **análisis de GPT-6**, no una transcripción del primer chat de hace meses.
 
 ## 1. Idea de CFB
 - **Esfera = procesamiento interno**: podría incluir un motor de cálculo paralelo que CFB describe como «1 GPU», más estado o memoria local. Una micro-GPU funcional no equivale físicamente a una GPU comercial completa; la viabilidad necesita diseño.
-- **Cubo = interfaz de conexión**: múltiples caras o puntos de contacto entre cubos vecinos; cambiar su posición relativa por giro podría cambiar qué señales se encuentran y cómo fluye la información.
+- **Cubo = interfaz de conexión**: estructura fija con puntos de contacto entre cubos vecinos; **la esfera interior es la que gira**, modificando qué contactos internos se alinean con el soporte fijo.
 - **Red de cubos = combinaciones y asociaciones**: una red conectaría numerosas unidades de cálculo y memoria, con potencial para muchos estados configurables.
 - **Memoria no centralizada**: una misma experiencia contiene componentes visuales, auditivos, olfativos y otros; pueden vincularse sin almacenar copias completas en un solo «disco» central.
 - **Recuperación por pistas**: recordar una imagen al reconocer un olor, o recordar un olor al ver una imagen. La pregunta es cómo codificar esas asociaciones en la red de esferas y cubos.
@@ -64,7 +91,7 @@ Implementar en software una red modular:
 
 ## 6. Preguntas abiertas de CFB y GPT
 - ¿Esfera con GPU real, acelerador especializado o red de pequeños circuitos paralelos?
-- ¿Los cubos giran físicamente o alternan rutas sin movimiento?
+- ¿Cómo gira la esfera dentro del cubo fijo, y cómo se fabrican los contactos internos que distinguen las orientaciones?
 - ¿Se representa una imagen con datos completos, características comprimidas o referencias a otra memoria?
 - ¿Cómo se conectan memoria olfativa, visual y auditiva sin duplicar innecesariamente datos?
 - ¿Cuántos contactos, estados estables y conexiones requiere un módulo para recuperar recuerdos de forma fiable?
