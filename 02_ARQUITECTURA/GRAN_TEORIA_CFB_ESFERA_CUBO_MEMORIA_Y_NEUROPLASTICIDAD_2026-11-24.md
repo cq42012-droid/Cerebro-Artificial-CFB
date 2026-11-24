@@ -227,6 +227,14 @@ CFB propone que, además de memorias particulares distribuidas, ADÁN / EVA disp
 
 La memoria de una experiencia y las reglas para aprender de ella son cosas diferentes. La arquitectura sigue siendo una teoría conceptual no probada. **[Documento con explicación completa y mensaje literal de CFB](../04_APRENDIZAJE/TEORIA_CFB_HERENCIA_BIOLOGICA_Y_NUCLEO_APRENDER_2026-11-24.md).**
 
+## XI quater. Genética especial y músculos para el cuerpo de ADÁN / EVA
+
+CFB amplía la teoría desde los módulos del cerebro al **cuerpo muscular humanoide**: la genética debe figurar como campo especial por la posibilidad futura de músculo biológico vivo y por sus relaciones con desarrollo, contracción, regulación y mantenimiento celular. Además propone fibras musculares sintéticas y fibras tipo óptico para transmisión de señales y resistencia a tensiones. **Se distinguen funciones:** actuadores que contraen, tendones/refuerzos que soportan carga y fibras ópticas/conductoras que transmiten información o registran esfuerzo; un mismo material convencional no realiza obligatoriamente las tres.
+
+La robótica biohíbrida y los actuadores de fibra tienen antecedentes científicos, pero no demuestran que el cuerpo completo ADÁN/EVA pueda construirse ni que los tejidos vivos no necesiten nutrición y mantenimiento. **Esta es una extensión conceptual, no un experimento realizado**. Se integran genética, biología de tejidos, química, materiales, fotónica y seguridad entre las profesiones futuras a consultar.
+
+**[Documento de CFB, mensaje literal y antecedentes científicos](TEORIA_CFB_GENETICA_MUSCULOS_BIOHIBRIDOS_Y_FIBRAS_INTELIGENTES_2026-11-24.md).**
+
 ## XII. Los Diez Mandamientos y la seguridad de un sistema muy potente
 
 El cerebro artificial, si alguna vez se construye, debe seguir la propuesta ética de CFB documentada en `03_ETICA/LOS_DIEZ_MANDAMIENTOS.md`: proteger personas, no quitar vidas, respetar autonomía, autoprotección subordinada a riesgos humanos, no mentir ni robar ni degradar, no ejecutar órdenes contradictorias y pedir ayuda, evitar conductas codiciosas dañinas. Las formulaciones originales y excepciones deben mantenerse, revisarse y probarse sin fingir que son ya software infalible.
