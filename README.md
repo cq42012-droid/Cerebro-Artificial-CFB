@@ -1,23 +1,55 @@
-# Cerebro Artificial — CFB y GPT-5 / GPT-6
+# CEREBRO ARTIFICIAL — CFB y GPT-5 / GPT-6
+## Investigación de una inteligencia artificial autónoma que acompañe, aprenda y proteja
 
-**Repositorio privado de investigación. NO PUBLICADO.**
+> **ESTADO: ARCHIVO PRIVADO DE INVESTIGACIÓN.** Esta documentación prepara una posible invitación a la colaboración científica y técnica. **No se ha publicado, no hay socios confirmados y no se ha construido el cerebro artificial propuesto.**
 
-## Origen: una conversación, no un dibujo
-Hace aproximadamente seis meses, CFB inició con GPT **una conversación** sobre cerebro, cerebelo, médula espinal/columna y sus conexiones. A partir de esa conversación surgieron nuevas preguntas durante meses. **No existe un dibujo original identificado; no debemos inventarlo.** El chat inicial íntegro todavía no está recuperado.
+### ¿Por qué existe este proyecto?
 
-[Ver el registro fiel a lo que se conoce: conversación original y preguntas abiertas](00_ORIGEN/CONVERSACION_ORIGINAL_Y_PREGUNTAS_ABIERTAS.md).
+Hace meses nació una conversación sobre cómo imaginar un **compañero o compañera artificial** que pueda escuchar, conversar, recordar lo importante, ayudar en las dificultades cotidianas y aprender a desenvolverse con cierta autonomía. No una máquina que repita siempre las mismas órdenes: un sistema capaz de **explorar, aprender de sus errores, respetar a los demás y pedir ayuda cuando no sepa qué hacer**.
 
-## Propósito
-Investigar la posibilidad de un compañero/a androide que converse, recuerde, ayude ante problemas cotidianos y aprenda a tomar decisiones con autonomía responsable, buscando el bienestar de personas y de la posible entidad artificial.
+Esa conversación llevó a estudiar un cerebro funcional con **cerebro, cerebelo, médula espinal artificial, sensores, memoria motora, regulación de energía y conexiones**. Más adelante propusimos una arquitectura de miniunidades: **«esfera = microprocesador; cubo = interconexiones»**. Las investigaciones se ampliaron a materiales, energía, refrigeración, membranas, señales iónicas, memoria, aprendizaje y simuladores.
 
-## Desarrollo conceptual posterior
-Se examinan cerebelo, hipotálamo artificial, médula, sentidos, memoria, Diez Mandamientos, simulaciones en entornos dinámicos y arquitectura «**esfera = microprocesador; cubo = interconexiones**». Estudiamos una masa cerebral compacta, membrana ultrafina autorreparable, energía y refrigeración. **La tecnología integral todavía no existe** y mantenemos explícitas las preguntas sin resolver.
+**Las preguntas sin respuesta son parte central del proyecto.** Una hipótesis no es una tecnología disponible; una simulación no demuestra un robot seguro, y la primera charla íntegra todavía no está archivada aquí.
 
-## Fuentes archivadas
-[Libro maestro de materiales y direcciones — 24/11/2026](FUENTES_ANTERIORES/Libro_Maestro_Materiales_Direcciones_2026-11-24.md) — texto recuperado de un documento anterior, con empresas, direcciones, investigación y límites.
+### Diez Mandamientos del Cerebro Artificial
 
-## Normas documentales
-No hacer público, contactar empresas ni distribuir sin decisión expresa de CFB. Distinguir siempre [CONVERSACIÓN ORIGINAL], [RESUMEN], [HIPÓTESIS], [RESULTADO EXPERIMENTAL], [PRODUCTO] y [PENDIENTE]. Las versiones anteriores se conservan; no inventar contenido perdido.
+Son un **marco ético de trabajo**, en proceso de redacción y validación técnica, basado en las ideas de CFB: proteger a los seres humanos; no matar; respetar la autonomía salvo emergencia; protegerse sin poner vidas humanas en riesgo; reforzar el respeto por la vida; no falsificar ni degradar; no robar; no mentir ni difamar; rechazar órdenes contradictorias y pedir ayuda; no actuar por codicia. **La quinta regla y varias excepciones requieren revisar la formulación histórica exacta.** [Texto completo y casos de prueba](03_ETICA/LOS_DIEZ_MANDAMIENTOS.md).
+
+### Documentación disponible
+
+| Área | Documento | Contenido |
+|---|---|---|
+| Origen | [Historia de la conversación y preguntas abiertas](00_ORIGEN/CONVERSACION_ORIGINAL_Y_PREGUNTAS_ABIERTAS.md) | Primeras ideas de hace unos seis meses; no fue un dibujo |
+| Honestidad documental | [Qué transcripciones faltan](00_ORIGEN/ESTADO_DE_TRANSCRIPCIONES.md) | Resúmenes ≠ chats íntegros |
+| Propósito humano | [Historia y misión](01_PROPOSITO/HISTORIA_Y_MISION.md) | Compañía, ayuda, memoria y convivencia |
+| Arquitectura funcional | [Cerebro, cerebelo, médula y conexiones](02_ARQUITECTURA/MODULOS_Y_CONEXIONES.md) | Esquema editable y módulos |
+| Cerebro físico | [Esfera, cubo y masa electrónica](02_ARQUITECTURA/ESFERA_CUBO_Y_CEREBRO_FISICO.md) | Hipótesis, materiales, límites |
+| Ética | [Los Diez Mandamientos](03_ETICA/LOS_DIEZ_MANDAMIENTOS.md) | Diez reglas, excepciones y pruebas |
+| Aprendizaje | [Sentidos, memoria y autonomía](04_APRENDIZAJE/SENTIDOS_MEMORIA_Y_AUTONOMIA.md) | Exploración, tacto, equilibrio y entrenamiento |
+| Simulaciones | [Plan Minecraft / Unity](05_SIMULADORES/PLAN_MINECRAFT_Y_UNITY.md) | Escenarios, métricas y plataformas reales |
+| Ciencia | [Dudas todavía sin resolver](06_PREGUNTAS/DUDAS_SIN_RESOLVER.md) | Preguntas para investigación y experimentos |
+| Recursos | [Materiales, empresas y bibliografía](07_RECURSOS/FUENTES_Y_EMPRESAS.md) | Antecedentes verificables y limitaciones |
+| Documento anterior | [Libro Maestro de Materiales, íntegro en texto](FUENTES_ANTERIORES/Libro_Maestro_Materiales_Direcciones_2026-11-24.md) | Directorio recuperado del documento previo |
+| Colaboración futura | [Invitación a investigadores — borrador](08_COLABORACION/INVITACION_FUTURA_A_INVESTIGADORES.md) | Preguntas, aportes y recursos solicitados |
+| Normas de aporte | [CONTRIBUTING](CONTRIBUTING.md) | Cómo colaborar cuando se autorice apertura |
+| Notas | [Ocurrencias, metáforas y humor](09_NOTAS/OCURRENCIAS_Y_NOTAS_DE_CONVERSACION.md) | Las bromas también pueden generar hipótesis |
+| Etapas | [Plan de pruebas](10_PLAN/ETAPAS_Y_PRUEBAS.md) | Archivo → especificación → simulación → investigación |
+
+### El primer experimento que proponemos
+
+Un **agente virtual** en un mundo dinámico, tipo Minecraft o creado en Unity, deberá percibir obstáculos, explorar, construir refugio, aprender de experiencias, diferenciar jugadores de peligros, pedir ayuda cuando reciba órdenes contradictorias y actuar según los Diez Mandamientos. Las pruebas se documentarán con versiones, datos de entorno, fallos y resultados repetibles. **El juego no sustituye una prueba de seguridad del mundo real.**
+
+### ¿A quién queremos escuchar en el futuro?
+
+A especialistas en neurociencia, electrónica y chips neuromórficos, energía, materiales, robótica, simulación, ética, seguridad, docencia y documentación técnica; también a personas que simplemente detecten una pregunta que nadie haya formulado. Queremos **información, correcciones, referencias, recursos y propuestas de experimentos**, no una promesa falsa de tecnología ya resuelta.
+
+La **apertura pública, licencia y modalidades de colaboración todavía NO están autorizadas ni decididas**. El repositorio continuará privado hasta decisión expresa de CFB. Nombrar una empresa no significa que participe o respalde esta investigación.
+
+### Autoría y fuentes
+
+**CFB**: idea y propósito originales, arquitectura conceptual propuesta y mandamientos. **GPT-5/GPT-6**: apoyo conversacional, análisis, organización de notas y esquemas de trabajo. Los anexos de futuros modelos GPT y colaboradores documentarán nombre/modelo, fecha y cambios.
+
+Los resúmenes aquí elaborados **no son transcripciones completas** de todos los chats históricos; no se atribuyen citas literales inventadas a nadie. Las versiones históricas tendrán su propia carpeta y se conservarán sin cambiar su contenido.
 
 ---
-**CFB – GPT-5 / GPT-6 · Anexos nuevos: futuros GPT y colaboradores, con fecha de sus aportes.**
+**CFB – GPT-5 / GPT-6 · Anexos futuros: GPT posteriores y colaboradores con atribución.**
