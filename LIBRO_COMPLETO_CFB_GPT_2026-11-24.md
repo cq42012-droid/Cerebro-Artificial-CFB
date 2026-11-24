@@ -7032,3 +7032,18 @@ La propuesta de CFB considera un núcleo esférico microscópico alojado en una 
 ---
 
 **CFB y GPT-6 · Libro Maestro privado · NO PUBLICAR**
+
+
+---
+
+# ANEXO — RECUERDOS DE INFANCIA DE CFB: «SO SONIAR NO CUESTA NADA»
+
+**Fecha:** 24 de noviembre de 2026. **Testimonio personal original; archivo PRIVADO.**
+
+> yatu sabes a los 5 anios dibuje el portaviones nuclear de los estados unidos y el submarino ruso  a los 6 anios dibuje el avion mas grande del mundo y a los 10 anios dibuje los coetes de retorno a la tierra que lansa en la nasa so soniar no cuesta nada pero ver que se ase realidad es una alegria
+
+**Nota editorial separada de GPT-6:** testimonio autobiográfico de CFB sobre la imaginación tecnológica en su infancia; no verificado mediante los dibujos originales. Se conserva literalmente, sin corrección de ortografía, como parte de la historia del proyecto Cerebro Artificial CFB–GPT, ADÁN/EVA.
+
+[Documento individual con registro de procedencia](00_ORIGEN/CFB_RECUERDOS_INFANCIA_SONAR_2026-11-24.md).
+
+**CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
