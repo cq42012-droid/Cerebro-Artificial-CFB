@@ -28,6 +28,16 @@ Un mundo con clima, relieve, día/noche, recursos, estructuras, animales y otros
 
 Los escenarios son **propuestas nuevas para operacionalizar** conversaciones previas, no citas literales de esas conversaciones.
 
+## Ampliación ADÁN / EVA — simulador previo de convivencia afectiva e intimidad adulta
+
+CFB aclara que las necesidades humanas contempladas incluyen también la **compañía íntima**, no solamente la vida cotidiana. Una posible línea de simulación virtual, exclusivamente orientada a adultos y a la seguridad, debería enseñar y probar: identificar contexto, reconocer postura/cuerpo, pedir consentimiento, detenerse ante negativa o retirada del permiso, respetar límites de fuerza y temperatura, mantener higiene y privacidad, y reaccionar ante fallos de sensores/energía.
+
+**Etapas sugeridas:** 1) comunicación y consentimiento en un escenario virtual con personajes adultos; 2) movimientos inocuos y proximidad segura; 3) simulación mecánica de límites físicos íntimos mediante maniquíes y valores de presión/temperatura, sin necesidad de escenas explícitas; 4) escenarios de error y parada de emergencia; 5) revisión de especialistas en sexología, medicina, química, materiales, ingeniería y ética antes de siquiera plantear un prototipo.
+
+**No confundir ganar un videojuego con ser seguro para contacto humano.** Deben existir pruebas físicas independientes, consentimientos, controles y evaluaciones legales/médicas antes de cualquier uso real.
+
+**[Ver requisitos y plan completo ADÁN / EVA](../04_APRENDIZAJE/ADAN_EVA_INTIMIDAD_SALUD_SEXUAL_Y_SIMULACION_PREVIA_2026-11-24.md).**
+
 ## Registro de cada ensayo
 Identificador, fecha, versión del agente, mapa/semilla, tarea, estado inicial, sensores, decisiones, razón declarada, mandamientos aplicados, seguridad, resultado, fallos, cambios de memoria y capacidad para repetir en mapa desconocido. No usar solo «ganó/perdió» como métrica.
 
