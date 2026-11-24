@@ -21,6 +21,16 @@ Nos interesarían aportes críticos o experimentales de:
 - Seguridad, ética, gobernanza, privacidad y accesibilidad.
 - Documentación, traducción, diseño de ensayos reproducibles.
 
+## Línea de convivencia íntima adulta — ADÁN / EVA (añadida por CFB, 24/11/2026)
+
+El propósito del humanoide no se limita a tareas cotidianas. CFB pide incluir como **campo opcional de investigación** la compañía afectiva y la capacidad de interacción íntima física entre **adultos con consentimiento**, sin dar por construida ni probada esa capacidad.
+
+En la futura convocatoria también interesarían aportaciones de **sexología clínica, medicina sexual, ginecología, urología, dermatología, salud mental, rehabilitación, química, ciencia de materiales biocompatibles, higiene, prevención de infecciones, ingeniería biomédica, sensores táctiles, robótica blanda, privacidad y bioética**. El propósito es comprender necesidades humanas, riesgos y criterios responsables, no pedir pruebas con personas.
+
+CFB solicita **una simulación en videojuego antes de cualquier humanoide ADÁN o EVA**: interacción social y límites, reconocimiento del cuerpo y postura, presión y movimientos simulados, consentimiento reversible, respeto del rechazo, parada inmediata, privacidad y condiciones de fallo. No se requiere representación sexual gráfica para estudiar esos mecanismos de seguridad. La simulación no certifica hardware ni autoriza ensayos físicos.
+
+**[Capítulo completo ADÁN / EVA](../04_APRENDIZAJE/ADAN_EVA_INTIMIDAD_SALUD_SEXUAL_Y_SIMULACION_PREVIA_2026-11-24.md).**
+
 ## Tipos de colaboración
 Compartir publicaciones de calidad; identificar errores dimensionales; proponer un protocolo de prueba; crear simulaciones verificables; revisar definiciones de mandamientos; comentar costes y problemas de integración; ofrecer una crítica argumentada o material de referencia. **Ninguna aportación exige ofrecer dinero, acceso a secretos ni propiedad intelectual exclusiva.**
 
