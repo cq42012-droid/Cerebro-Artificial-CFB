@@ -21,6 +21,8 @@ Los hemisferios biológicos colaboran y no están divididos rígidamente en «l�
 
 **[Leer las palabras originales de CFB y fragmentos textuales de GPT recuperados](00_ORIGEN/DIALOGOS_LITERALES_RECUPERADOS_2026-11-24.md).** Este último documento **no es todo el historial**: los chats de seis meses atrás aún están pendientes de localizar.
 
+**Corrección del mecanismo (24/11/2026): CFB precisó que el cubo es fijo y la esfera interior gira; las referencias a cubos giratorios en borradores anteriores son incorrectas.** [Leer la rectificación y sus límites matemáticos](02_ARQUITECTURA/ESFERA_CUBO_GIROS_Y_MEMORIA_MULTISENSORIAL_2026-11-24.md).
+
 ### Diez Mandamientos del Cerebro Artificial
 
 Son un **marco ético de trabajo**, en proceso de redacción y validación técnica, basado en las ideas de CFB: proteger a los seres humanos; no matar; respetar la autonomía salvo emergencia; protegerse sin poner vidas humanas en riesgo; reforzar el respeto por la vida; no falsificar ni degradar; no robar; no mentir ni difamar; rechazar órdenes contradictorias y pedir ayuda; no actuar por codicia. **La quinta regla y varias excepciones requieren revisar la formulación histórica exacta.** [Texto completo y casos de prueba](03_ETICA/LOS_DIEZ_MANDAMIENTOS.md).
