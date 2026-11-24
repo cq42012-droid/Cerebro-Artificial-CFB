@@ -47,6 +47,8 @@ Los hemisferios biológicos colaboran y no están divididos rígidamente en «l�
 
 **Nota de arquitectura (24/11/2026):** el cubo permanece fijo; su **cara lisa representa memoria local** y sus **esquinas/vértices los buses de ida y retorno**. La esfera interior es la que gira. **Es un bosquejo de distribución de funciones, no el diseño real.**
 
+**Nueva cuestión de CFB: «¿Puede soñar una IA?»** Un *sueño artificial funcional* consistiría en reposo activo, reactivación y reorganización de recuerdos, y ensayo de escenarios imaginados sin que el cuerpo robótico los ejecute. **No afirma sueños conscientes ni hardware construido.** [Teoría y observaciones literales de CFB](04_APRENDIZAJE/SUENO_ARTIFICIAL_REACTIVACION_MEMORIA_Y_SEGURIDAD_2026-11-24.md).
+
 ### Diez Mandamientos del Cerebro Artificial
 
 Son un **marco ético de trabajo**, en proceso de redacción y validación técnica, basado en las ideas de CFB: proteger a los seres humanos; no matar; respetar la autonomía salvo emergencia; protegerse sin poner vidas humanas en riesgo; reforzar el respeto por la vida; no falsificar ni degradar; no robar; no mentir ni difamar; rechazar órdenes contradictorias y pedir ayuda; no actuar por codicia. **La quinta regla y varias excepciones requieren revisar la formulación histórica exacta.** [Texto completo y casos de prueba](03_ETICA/LOS_DIEZ_MANDAMIENTOS.md).
@@ -68,6 +70,7 @@ Son un **marco ético de trabajo**, en proceso de redacción y validación técn
 | Ética | [Los Diez Mandamientos](03_ETICA/LOS_DIEZ_MANDAMIENTOS.md) | Diez reglas, excepciones y pruebas |
 | Aprendizaje | [Sentidos, memoria y autonomía](04_APRENDIZAJE/SENTIDOS_MEMORIA_Y_AUTONOMIA.md) | Exploración, tacto, equilibrio y entrenamiento |
 | Memoria física y aprender desde cero | [Teoría de la memoria material, escala neuronal y aprendizaje progresivo](04_APRENDIZAJE/TEORIA_MEMORIA_FISICA_APRENDIZAJE_PROGRESIVO_NEURONA_2026-11-24.md) | Neuronas y engramas, Minecraft por niveles, habilidades persistentes y frase original de CFB |
+| Sueño artificial y memoria offline | [¿Puede soñar ADÁN / EVA?](04_APRENDIZAJE/SUENO_ARTIFICIAL_REACTIVACION_MEMORIA_Y_SEGURIDAD_2026-11-24.md) | REM, NREM, sueños, reactivación de recuerdos y bloqueo de movimientos durante reposo |
 | ADÁN / EVA — convivencia íntima | [Intimidad adulta, reconocimiento físico, salud sexual y simulación](04_APRENDIZAJE/ADAN_EVA_INTIMIDAD_SALUD_SEXUAL_Y_SIMULACION_PREVIA_2026-11-24.md) | Idea literal de CFB; especialistas, consentimiento, seguridad y ensayo virtual |
 | Simulaciones | [Plan Minecraft / Unity](05_SIMULADORES/PLAN_MINECRAFT_Y_UNITY.md) | Escenarios, métricas y plataformas reales |
 | Ciencia | [Dudas todavía sin resolver](06_PREGUNTAS/DUDAS_SIN_RESOLVER.md) | Preguntas para investigación y experimentos |
