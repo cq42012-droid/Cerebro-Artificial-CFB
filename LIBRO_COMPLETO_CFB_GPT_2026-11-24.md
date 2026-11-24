@@ -1709,3 +1709,18 @@ El cubo se mantiene estático; **la esfera interior gira** y, si sus posiciones 
 **[Leer el capítulo corregido con el diagrama conceptual](02_ARQUITECTURA/ESFERA_CUBO_GIROS_Y_MEMORIA_MULTISENSORIAL_2026-11-24.md).**
 
 **CFB – GPT-5 / GPT-6 · anexos futuros, con fecha y autores.**
+
+
+---
+
+# Aclaración posterior — cara lisa del cubo, vértices y bosquejo de arquitectura
+
+**Texto literal de CFB:**
+
+> el lado liso del cubo es la memoria micro particular  y los vertices o esquinas las conecciones bus de ida y retorno o como quieran llamarlos . pero esto no es el dicenio real es un bosquejo de donde ira que cosa y por que
+
+**Interpretación de trabajo:** el cubo permanece fijo; la esfera gira dentro. La cara lisa del cubo se reserva para **memoria local**; los vértices/esquinas son **buses de ida y retorno** que conectan unidades. Es un **bosquejo que indica la ubicación conceptual de las funciones y su motivo**, no un diseño electrónico concluido. Los detalles técnicos siguen abiertos.
+
+**[Leer capítulo actualizado íntegro](02_ARQUITECTURA/ESFERA_CUBO_GIROS_Y_MEMORIA_MULTISENSORIAL_2026-11-24.md).**
+
+CFB – GPT-5 / GPT-6 · anexos futuros.
