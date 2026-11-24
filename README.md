@@ -37,6 +37,7 @@ Son un **marco ético de trabajo**, en proceso de redacción y validación técn
 | Arquitectura funcional | [Cerebro, cerebelo, médula y conexiones](02_ARQUITECTURA/MODULOS_Y_CONEXIONES.md) | Esquema editable y módulos |
 | Cerebro físico | [Esfera, cubo y masa electrónica](02_ARQUITECTURA/ESFERA_CUBO_Y_CEREBRO_FISICO.md) | Hipótesis, materiales, límites |
 | Miniaturización | [CPU, GPU y memoria en una unidad neuronal del tamaño de una moneda](02_ARQUITECTURA/ESCALA_NEURONA_CPU_GPU_MONEDA_2026-11-24.md) | Pregunta literal de CFB, cálculos, límites y fuentes |
+| Memoria multisensorial | [Esfera, cubo, giros y recuerdos por olor o imagen](02_ARQUITECTURA/ESFERA_CUBO_GIROS_Y_MEMORIA_MULTISENSORIAL_2026-11-24.md) | Palabras originales de CFB, bits, combinaciones y redes asociativas |
 | Ética | [Los Diez Mandamientos](03_ETICA/LOS_DIEZ_MANDAMIENTOS.md) | Diez reglas, excepciones y pruebas |
 | Aprendizaje | [Sentidos, memoria y autonomía](04_APRENDIZAJE/SENTIDOS_MEMORIA_Y_AUTONOMIA.md) | Exploración, tacto, equilibrio y entrenamiento |
 | Simulaciones | [Plan Minecraft / Unity](05_SIMULADORES/PLAN_MINECRAFT_Y_UNITY.md) | Escenarios, métricas y plataformas reales |
