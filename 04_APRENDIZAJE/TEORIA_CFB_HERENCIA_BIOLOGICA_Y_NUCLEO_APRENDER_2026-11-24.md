@@ -10,6 +10,10 @@
 
 **Nota de integridad:** este párrafo reproduce el mensaje actual de CFB, pero no se presenta como una charla histórica recuperada. El comentario siguiente distingue evidencia e hipótesis artificial.
 
+## Extensión posterior de CFB: la genética también es parte del cuerpo físico
+
+CFB precisó que **la genética será un punto especial también para estudiar músculos vivos** en un androide y su posible combinación con fibras sintéticas, comunicaciones por fibra óptica y tendones resistentes a la tracción. Esta nueva rama se separa de la metáfora de «herencia genética» aplicada a las reglas de aprendizaje artificial: aquí hablamos de posibles **tejidos biológicos reales** y sus requisitos metabólicos, mecánicos y de bioseguridad. [Ver nuevo capítulo de genética y músculos](../02_ARQUITECTURA/TEORIA_CFB_GENETICA_MUSCULOS_BIOHIBRIDOS_Y_FIBRAS_INTELIGENTES_2026-11-24.md).
+
 ## 2. Pregunta esencial
 
 ¿Trae el cerebro biológico mecanismos heredados que predisponen a **explorar, seleccionar información importante, mantener aprendizajes y ponerlos en práctica**? Y, para nuestro androide, ¿debería existir un **núcleo inicial persistente de reglas para aprender** antes de construir recuerdos con experiencias reales?
