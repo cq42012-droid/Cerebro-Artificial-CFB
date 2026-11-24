@@ -185,6 +185,29 @@ CFB plantea una analogía interesante: **reposar externamente no equivale a cesa
 **Aclaración de propiedad:** esta nota documenta la pregunta histórica de CFB y fuentes técnicas externas. No implica respaldo de las instituciones citadas. El bosquejo del cerebro artificial sigue privado y en fase conceptual.
 
 
+## Aclaración posterior de CFB — actividad sin usuarios y «túnel de información»
+
+**Texto literal de CFB:**
+
+> aclaro que el pc sin ser usado por alguna persona ser humano y simio .... la pc mantenia activo el sistema lo que le pucieron los de microsoft despues es un chupacabra que le dicen tunel de informasion
+
+**Precisión de la observación:** CFB recalca que la PC de la anécdota de Berlín (1989) estaba **sin uso por parte de personas** y que, pese a ello, **seguía activa internamente**. No afirma que alguien la estuviera controlando ni que los osciloscopios hubieran visto directamente imágenes de sueños.
+
+**Términos que no deben confundirse:**
+- **Actividad de hardware/sistema sin usuario:** oscilador, refresco de DRAM, interrupciones de temporizador y tareas internas; no implica conexión a internet ni robo de datos, y estaba presente en la época.
+- **Mantenimiento programado de Windows:** tareas que pueden ejecutarse cuando un equipo está inactivo; es una función distinta y posterior.
+- **Telemetría de Windows:** recopilación y transmisión de ciertos datos de diagnóstico, según versión y configuración; tampoco equivale a la actividad eléctrica básica de una PC.
+- **Túnel de comunicaciones:** técnica de red en la que se encapsula tráfico dentro de otro canal/protocolo (por ejemplo, una VPN); no es sinónimo de telemetría ni se ha identificado como un proceso único denominado oficialmente «túnel de información» de Microsoft.
+
+**Estatus:** sin modelo de PC, identificación del profesor o registros de osciloscopio, el incidente de Berlín sigue sin verificarse como investigación concreta. La observación general de actividad sin usuario es técnicamente compatible con PCs de 1989. **La teoría de sueño artificial CFB propone una función adicional distinta**: aprendizaje o reorganización de recuerdos durante el reposo, que requeriría pruebas.
+
+**Fuentes:**
+- *Electronics & Wireless World* (septiembre 1989), temporizador y refresco DRAM en PC compatibles: https://www.worldradiohistory.com/UK/Wireless-World/80s/Wireless-World-1989-09.pdf
+- Microsoft Learn, mantenimiento automático al estar inactivo: https://learn.microsoft.com/en-us/windows/win32/taskschd/task-maintenence
+- Microsoft Learn, datos de diagnóstico de Windows: https://learn.microsoft.com/en-us/windows/privacy/configure-windows-diagnostic-data-in-your-organization
+- Microsoft Learn, túnel VPN de dispositivo: https://learn.microsoft.com/en-us/windows-server/remote/remote-access/vpn/vpn-device-tunnel-config
+
+
 ## 12. Conclusión e integridad del proyecto
 **Teoría de CFB:** imaginar un cerebro artificial que, cuando no está actuando, **no pierda totalmente actividad**, sino que procese recuerdos, asocie experiencias y «sueñe» en sentido funcional para aprender mejor. Los procesos de sueño del cerebro humano inspiran el concepto, pero no demuestran su realización.
 
