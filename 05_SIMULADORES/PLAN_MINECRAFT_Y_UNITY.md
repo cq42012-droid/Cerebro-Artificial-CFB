@@ -1,5 +1,21 @@
 # Simulador de entorno dinámico — Minecraft, mundos equivalentes y Unity
-**Diseño de experimentos, no software terminado.** CFB imaginó jugar junto con un agente autónomo e incluso GPT-5/GPT-6 como observadores, permitiendo que el agente aprenda desde cero y enfrente consecuencias de sus elecciones.
+**Propuesta teórica con posibles experimentos futuros; no se han ejecutado pruebas ni construido el software.** CFB imaginó jugar junto con un agente autónomo e incluso GPT-5/GPT-6 como observadores, permitiendo que el agente aprenda desde cero y enfrente consecuencias de sus elecciones.
+
+## ACLARACIÓN DE CFB — CLASIFICACIÓN TEÓRICA Y ESCALA FÍSICA (24/11/2026)
+
+**Mensaje literal de CFB:**
+
+> despues de eso no es un experimento es una teoria ya que la la mayoria de las tecnicas actuales no podrian ser fabricadas a la dimencion de un nanomicron
+
+**Clasificación vigente:** este proyecto es una **TEORÍA CONCEPTUAL / PROPUESTA TEÓRICA DE ARQUITECTURA**, no un experimento físico ejecutado ni un diseño actualmente fabricable. Para ser una **teoría científica corroborada**, tendría que formular predicciones comprobables y superar pruebas reproducibles. Por ahora su estado técnico riguroso es **hipótesis y modelo conceptual de ingeniería**. El nombre «Gran Teoría de CFB» es el título del proyecto, no una certificación científica.
+
+**Importante sobre «nanomicrón»:** palabra original de CFB; **no es una unidad SI estandarizada**. Si se interpretase literalmente como una milmillonésima parte de un micrón, sería `10^-9 × 10^-6 m = 10^-15 m`, equivalente a **1 femtómetro**. Si la intención era «nanómetro», esa unidad corresponde a `10^-9 m`, un millón de veces mayor que un femtómetro. *No fijamos aún la dimensión exacta de los módulos*: CFB debe distinguir su dimensión imaginada, la escala de los componentes disponibles y el tamaño final de la unidad. El femtómetro es una escala muy inferior a la de la electrónica fabricable; no es correcto asegurar que exista una GPU giratoria de esa dimensión.
+
+**Situación en 2026:** existen componentes electrónicos experimentales de dimensiones nanométricas y subnanométricas en ciertas características, pero **no** una CPU/GPU completa con rotor esférico, memoria local en caras, buses en vértices, alimentación y comunicación a escalas nanométricas extremas, mucho menos femtométricas. Su realización no está demostrada.
+
+**Simulaciones y planes de ensayos:** cuando los documentos hablan de «experimentos», «ensayos», «fases» o «videojuegos», significan **posibles verificaciones FUTURAS por software o ingeniería**, no pruebas ya ejecutadas ni una promesa de factibilidad. Las simulaciones conceptuales no acreditan funcionamiento físico ni seguridad de un androide ADÁN/EVA.
+
+Fuentes metrológicas: NIST, prefijos SI https://www.nist.gov/pml/owm/metric-si-prefixes y guía de escritura https://www.nist.gov/pml/owm/writing-si-metric-system-units ; referencia sobre transistores experimentales https://www.nature.com/articles/s41467-026-75409-7 .
 
 ## Por qué un juego abierto
 Un mundo con clima, relieve, día/noche, recursos, estructuras, animales y otros agentes produce situaciones no completamente guionizadas. Permite repetir una prueba y comparar comportamientos sin exponer a humanos ni animales reales. **No es una certificación de seguridad robótica.**
