@@ -17,6 +17,8 @@
 
 Fuentes metrológicas: NIST, prefijos SI https://www.nist.gov/pml/owm/metric-si-prefixes y guía de escritura https://www.nist.gov/pml/owm/writing-si-metric-system-units ; referencia sobre transistores experimentales https://www.nature.com/articles/s41467-026-75409-7 .
 
+**Rectificación posterior de CFB (24/11/2026):** el tamaño de referencia de las unidades de procesamiento es **el de una neurona biológica**, no el del átomo, el femtómetro ni un «nanomicrón». No existe un tamaño único oficial para todas las neuronas; el cuerpo neuronal suele medir del orden de micrómetros y sus prolongaciones se extienden mucho más. La arquitectura sigue siendo una teoría conceptual sin prototipo. **La cuestión decisiva es cómo materializar memoria y aprender de la experiencia, conservando habilidades entre partidas de Minecraft.** [Capítulo íntegro](04_APRENDIZAJE/TEORIA_MEMORIA_FISICA_APRENDIZAJE_PROGRESIVO_NEURONA_2026-11-24.md).
+
 ## Por qué un juego abierto
 Un mundo con clima, relieve, día/noche, recursos, estructuras, animales y otros agentes produce situaciones no completamente guionizadas. Permite repetir una prueba y comparar comportamientos sin exponer a humanos ni animales reales. **No es una certificación de seguridad robótica.**
 
