@@ -8364,3 +8364,16 @@ CFB retoma la posibilidad de una arquitectura de **neuronas artificiales individ
 [Consultar transcripción original de CFB y fuentes científicas](02_ARQUITECTURA/CFB_RETOMAR_NEURONAS_EFICIENCIA_EVOLUTIVA_GLIA_PROTEINAS_CALOR_2026-11-25.md).
 
 **CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
+
+
+---
+
+# ANEXO — CUERPO X CON CAPACITANCIA, ALIMENTACIÓN, IMPEDANCIA Y RUIDO (25/11/2026)
+
+CFB retoma **núcleo esférico** y el **cuerpo X** como componentes separados. Propone estudiar si el cuerpo X genera capacitancia propia o incorpora un capacitor para estabilizar alimentación, impedancia y ruido. Escribe literalmente la expresión **«IM x RS / Cp = ( ) - pi»**. Los significados de IM, RS, Cp y el paréntesis **no están definidos**: no atribuirles valores ni declarar que la ecuación está comprobada.
+
+Un capacitor requiere conductores separados por dieléctrico, puede colaborar con desacoplamiento local y respuesta a transitorios, pero no equivale a memoria permanente. El análisis futuro debe definir parámetros, unidades, frecuencia y parasitismos (ESR y ESL).
+
+[Leer el mensaje literal de CFB y notas técnicas con fuentes](02_ARQUITECTURA/CFB_CUERPO_X_CAPACITANCIA_IM_RS_CP_PI_2026-11-25.md).
+
+**CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
