@@ -8253,3 +8253,14 @@ CFB corrige la interpretación anterior sobre el uso de MOSFET: propone **modifi
 [Leer mensaje literal de CFB y análisis técnico diferenciado](02_ARQUITECTURA/CFB_MOSSFETM_TRANSISTOR_MODIFICADO_DOCE_PUERTAS_CONTACTO_DIRECTO_2026-11-25.md).
 
 **CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
+
+
+---
+
+# ANEXO — MOSFET A/V (ADÁN / EVA): T + t Y CONTACTO DIRECTO (25/11/2026)
+
+CFB introduce el nombre **«mosfetA/V (ADAN /EVA)»** y su fórmula conceptual **«T+ t = MOSFETA/V»**. Describe la idea de retirar placas y cobre de las pistas convencionales para conseguir uniones directas entre transistores en una estructura de múltiples capas. Este concepto es una **hipótesis de arquitectura nueva**, no un transistor comercial ni una tecnología construida. Se distingue entre la placa PCB que quizá pueda eliminarse y las conexiones conductoras/aislantes que necesariamente permanecen en un circuito funcional.
+
+[Leer mensaje literal de CFB y nota técnica diferenciada](02_ARQUITECTURA/CFB_MOSFET_AV_TRANSISTORES_CONTACTO_DIRECTO_SIN_PLACA_2026-11-25.md).
+
+**CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
