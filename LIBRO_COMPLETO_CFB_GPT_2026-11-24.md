@@ -8231,3 +8231,14 @@ CFB retoma la metáfora conceptual «1+1=3» como cooperación de neuronas y sol
 [Leer el mensaje literal de CFB, tabla de multiplicaciones y fuentes científicas](02_ARQUITECTURA/CFB_MULTIPLICACION_86000_MILLONES_NEURONAS_TRANSISTORES_2026-11-25.md).
 
 **CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
+
+
+---
+
+# ANEXO — TRES FUNCIONES DE LA NEURONA ELECTRÓNICA (25/11/2026)
+
+CFB especifica para los circuitos que estudia, en el contexto de MOSFET: **(1) memoria temporal, (2) memoria a largo plazo y (3) cálculos**. Señala explícitamente que dialecto/lenguaje, imagen, tacto, gusto y olfato se tratarán **en otro apartado**. Respetar esa división y no atribuir las funciones sensoriales a un único transistor.
+
+[Leer formulación literal y nota técnica diferenciada](02_ARQUITECTURA/CFB_TRES_FUNCIONES_MEMORIA_TEMPORAL_PERMANENTE_CALCULO_2026-11-25.md).
+
+**CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
