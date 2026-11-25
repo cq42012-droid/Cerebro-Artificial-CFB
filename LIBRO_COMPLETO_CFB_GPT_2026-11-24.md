@@ -7058,3 +7058,18 @@ La propuesta de CFB considera un núcleo esférico microscópico alojado en una 
 [Leer testimonio literal y esquema de las seis funciones: percepción, memoria, aprendizaje, emociones, razonamiento y movimiento](02_ARQUITECTURA/CFB_SEIS_FUNCIONES_PERCEPCION_MEMORIA_APRENDIZAJE_EMOCIONES_RAZONAMIENTO_MOVIMIENTO_2026-11-25.md).
 
 **CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
+
+
+---
+
+# ANEXO — CONDUCTORES MOLECULARES PARA LA NEURONA ELECTRÓNICA (25/11/2026)
+
+**Pregunta literal de CFB:**
+
+> ¿Se podrán encontrar elementos conductivos a nivel molecular? ¿O al tamaño de un transistor?
+
+**Respuesta documentada de GPT-6:** sí, se han estudiado uniones de molécula única, nanotubos de carbono, grafeno y transistores moleculares experimentales. Ningún resultado demuestra por sí solo el funcionamiento de la arquitectura esfera–cubo o cuerpo X. Se registran referencias científicas y problemas pendientes sin presentar la propuesta como tecnología existente.
+
+[Leer la investigación íntegra con referencias originales](07_RECURSOS/CFB_CONDUCTORES_ESCALA_MOLECULAR_TRANSISTOR_2026-11-25.md).
+
+**CFB y GPT-6 · Archivo privado — NO PUBLICAR.**
