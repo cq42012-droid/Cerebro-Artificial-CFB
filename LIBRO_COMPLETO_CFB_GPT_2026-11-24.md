@@ -8290,3 +8290,14 @@ CFB destaca la analogía y la tensión entre seis capas de neocorteza y múltipl
 **Precisión:** capas histológicas y capas de chip no son equivalentes, aunque pueden inspirar soluciones; emergencia no modifica la aritmética y el número de CPU/GPU completos no se deduce del número de transistores.
 
 **CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
+
+
+---
+
+# ANEXO — NÚMERO HIPOTÉTICO DE TRANSISTORES EN 1,5 KG DE VOLUMEN CEREBRAL (25/11/2026)
+
+CFB pide estimar cuántos transistores cabrían en un volumen correspondiente a 1,5 kg de cerebro, **sin huesos ni fluidos**. Con densidad cerebral aproximada de 1,04 g/cm³ resultan unos **1.442 cm³**, o 1,44 litros. Extrapolando la densidad superficial media de la GPU NVIDIA GB202 (92.200 millones en 750 mm²) a capas ideales de 1, 0,5 y 0,1 mm de espesor, los cálculos arrojan aproximadamente **1,77×10^14, 3,55×10^14 y 1,77×10^15** transistores equivalentes. Son equivalencias matemáticas; el espesor es arbitrario y no contempla conectores, energía, disipación térmica o fabricación real. El volumen de tejido no mantiene su masa de 1,5 kg si se sustituye por silicio.
+
+[Leer formulación literal de CFB, derivación y tabla de escenarios](02_ARQUITECTURA/CFB_CAPACIDAD_TRANSISTORES_VOLUMEN_CEREBRAL_1_5KG_2026-11-25.md).
+
+**CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
