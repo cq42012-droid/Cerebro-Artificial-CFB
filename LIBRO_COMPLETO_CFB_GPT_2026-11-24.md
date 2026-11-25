@@ -8185,3 +8185,14 @@ CFB solicita estudiar ética médica para que el futuro cerebro artificial pueda
 **Conclusión preliminar:** ninguna norma ética permite deducir que una IA deba operar sin permiso o sin evaluación clínica. Las pruebas en la ISS han sido simulaciones; la FDA continúa examinando riesgos de autonomía y control remoto. Toda posible actividad quirúrgica futura necesitaría validación específica, marco jurídico, consentimiento, medidas de seguridad y responsabilidad profesional.
 
 **CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
+
+
+---
+
+# ANEXO — APLICACIÓN FUTURA COMO ASISTENTE MÉDICO EN MARTE (25/11/2026)
+
+CFB propone la posibilidad de que un robot con cerebro artificial asista médicamente a personas en Marte y compara el desarrollo interdisciplinario de esta aplicación con la incorporación de conocimientos científicos a la medicina nuclear. **No plantea un cambio inmediato de objetivo:** primero investigar la neurona electrónica, las conexiones y el cerebro artificial; más adelante podrían considerarse aplicaciones médicas bajo las garantías de ética y seguridad correspondientes.
+
+[Leer el mensaje literal de CFB y nota de continuidad](03_ETICA/CFB_APLICACION_FUTURA_ASISTENTE_MEDICO_MARTE_2026-11-25.md).
+
+**CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
