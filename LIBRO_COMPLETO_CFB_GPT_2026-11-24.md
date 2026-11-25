@@ -8403,3 +8403,20 @@ CFB contrasta la enorme escala de sistemas para simular actividad cerebral con l
 [Leer mensaje original íntegro de CFB y rectificación por separado](02_ARQUITECTURA/CFB_CORRECCION_PI_CUBO_ESCALA_SIMULACION_FISICA_2026-11-25.md).
 
 **CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
+
+
+---
+
+# ANEXO ACLARATORIO DE CFB — VOLUMEN OCUPADO POR EL NÚCLEO ESFÉRICO (25/11/2026)
+
+CFB aclara expresamente que al hablar de «pi al cubo» quería representar **el volumen del núcleo esférico que ocupa parte del cuerpo X**, y no la resta de una constante π³ aislada. Se conserva literalmente su explicación y se corrige por separado la fórmula geométrica:
+
+**V_núcleo = (4/3)πr³**, donde **r**, no π, está elevado al cubo.
+
+El volumen restante del cuerpo X, antes de descontar las conexiones y demás partes, se expresa **V_libre = V_X − (4/3)πr³**. La geometría sola no determina la capacitancia eléctrica del sistema.
+
+Este anexo **aclara y reemplaza la lectura matemática provisional de «−π³» del anexo previo**, sin borrar los mensajes originales ni modificar las definiciones de otras variables.
+
+[Consultar las palabras literales de CFB y la nota geométrica completa](02_ARQUITECTURA/CFB_ANEXO_ACLARACION_VOLUMEN_ESFERA_NUCLEO_2026-11-25.md).
+
+**CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
