@@ -7129,3 +7129,16 @@ CFB corrige la escala del modelo: una neurona electrónica propuesta **no alberg
 No se borran las respuestas históricas, pero cualquier lector debe interpretar la nota anterior titulada «Corrección: una neurona no contiene las seis funciones» como **corrección del asistente**, no como retractación del autor. Los chats históricos aún no recuperados no permiten afirmaciones absolutas sobre cada palabra dicha durante los últimos seis meses.
 
 **CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
+
+
+---
+
+# ANEXO DE CONTINUIDAD — NÚCLEO ESFÉRICO Y CUERPO X FLEXIBLE A ESCALA DE NEURONA (25/11/2026)
+
+CFB precisa que el objetivo es **el tamaño físico microscópico aproximado de una neurona, no el nivel atómico**. La **esfera** es el núcleo procesador de cada neurona electrónica; el **cuerpo X**, denominado «cubo» en las primeras formulaciones, es una estructura física de conexión **que no tiene que ser geométricamente cúbica**. Su forma podría variar para alojar múltiples unidades en un volumen semejante al cráneo del humanoide. Se propone explorar cuerpos y filamentos flexibles, conductores eléctricos o de señales ópticas, semejantes funcionalmente a las prolongaciones y sinapsis neuronales.
+
+[Leer el mensaje literal completo de CFB y la revisión técnica documentada](02_ARQUITECTURA/CFB_ESCALA_NEURONAL_CUERPO_X_FLEXIBLE_FILAMENTOS_2026-11-25.md).
+
+La expresión original «hoy en el año 2045» se preserva sin corregir; este registro se realizó el 25/11/2026. Las tecnologías actuales citadas son líneas de investigación parciales, no un cerebro artificial construido. La rectificación anterior sigue vigente: **una neurona no es un cerebro completo; redes de neuronas cumplirían funciones especializadas**.
+
+**CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
