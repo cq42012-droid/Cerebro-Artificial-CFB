@@ -7155,3 +7155,18 @@ CFB propone crear **el núcleo esférico de una sola neurona electrónica** en s
 **Estado:** hipótesis no demostrada. Una oblea redonda no produce automáticamente chips esféricos; debe diseñarse la geometría. El medio refrigerante tendría que circular por vías compatibles y selladas, y el sistema completo de membrana autorreparable no está validado. No se atribuye a una sola neurona el funcionamiento de todo un cerebro.
 
 **CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
+
+
+---
+
+# ANEXO — BUSES ENTRE CAPAS, CUERPO X, REDUNDANCIA Y RECUPERACIÓN DE CALOR (25/11/2026)
+
+CFB desarrolla **dos alternativas para el enlace entre capas de una neurona electrónica individual**: (a) un conducto central que atraviesa las membranas, mediante conexiones aisladas, y (b) la estructura flexible del **cuerpo X** actuando como bus exterior hacia cada nivel. Propone también circulación o giro del núcleo esférico, buffering de impulsos y distribución por niveles, varias entradas y salidas, sustitución de funciones defectuosas con partes de reserva y reutilización parcial del calor para alimentación. Subraya otra vez que **una neurona no constituye un cerebro completo**: muchas unidades interconectadas lo conformarían.
+
+**La intervención completa de CFB se conserva literalmente**, sin reescritura, y los comentarios técnicos de GPT-6 están separados con sus fuentes y limitaciones.
+
+[Leer la investigación de conexión entre capas, redundancia y calor](02_ARQUITECTURA/CFB_BUS_CAPAS_MEMBRANA_CUERPO_X_REDUNDANCIA_CALOR_2026-11-25.md).
+
+**Advertencias:** un conducto del diámetro de un pelo es desproporcionado frente a la escala neuronal microscópica; cada membrana y paso eléctrico requieren compatibilidad y aislamiento. La electricidad obtenida del calor requiere un gradiente térmico y no puede recuperar toda la energía disipada. No existe prototipo de la arquitectura.
+
+**CFB y GPT-6 · PRIVADO — NO PUBLICAR.**
