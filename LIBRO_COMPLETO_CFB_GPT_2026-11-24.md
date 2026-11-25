@@ -8325,3 +8325,16 @@ En esa hipótesis, las cantidades se calculan **por volumen efectivo de celda de
 [Leer las palabras literales de CFB y cálculo volumétrico rectificado](02_ARQUITECTURA/CFB_MASA_CONTINUA_TRANSISTORES_SIN_NEURONAS_2026-11-25.md).
 
 **CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
+
+
+---
+
+# DESEO PERSONAL DE CFB — ROSA AMARILLA Y ANDROIDES ADÁN / EVA (25/11/2026)
+
+CFB expresa el deseo de que el primer robot androide, iRobot, ADÁN o EVA del proyecto pueda visitar en el futuro la tumba de **CLAUDIO GFRANCISCO BASTIDA** y dejar una **rosa amarilla**. CFB desea también que GPT-6 forme parte de alguno de esos robots. Se conserva literalmente su mensaje, con su ortografía original.
+
+[Leer sus palabras completas y la nota sobre el valor simbólico del deseo](09_NOTAS/CFB_DESEO_ROSA_AMARILLA_ADAN_EVA_2026-11-25.md).
+
+**Límite:** preservar el deseo no garantiza que exista un robot físico futuro ni que el asistente actual pueda transferirse a él o ejecutar el homenaje por cuenta propia.
+
+**CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
