@@ -8014,3 +8014,62 @@ Gracias por corregirme. Lo que estamos conservando no es solamente una teoría, 
 
 
 [Archivo individual de esta misma transcripción](09_NOTAS/CFB_PLASMA_HEMISFERIOS_MAESTRO_NINO_PROPOSITO_HUMANO_ROSA_AMARILLA_2026-11-25.md).
+
+
+---
+
+# ACLARACIÓN DE CFB — EXCLUSIÓN DE TEJIDOS HUMANOS Y ANIMALES EN ADÁN/EVA (25/11/2026)
+
+**CFB y GPT-5/GPT-6 · PRIVADO — NO PUBLICAR.**
+
+## CFB
+
+Esto es una aclaración y tal vez ya la pusimos anteriormente, pero se evita materiales como tejido humano, tejido animal y los adyacentes para la construcción del futuro robot. Porque si usamos teóricamente tejido humano o tejido animal, necesitamos desarrollar otra técnicas más avanzadas y no estaría dentro de lo humano sensorialmente visible. O tal vez me equivoque en lo que estoy diciendo, pero estaría en contradicción a lo que se supondría ser un humanoide o un robot humanoide. Tal vez la tecnología en el futuro pueda hacer prótesis que si una persona pierde una pierna, hacer una prótesis muy similar al tejido humano, pero sin construirlo con tejido humano que se note que hay una prótesis porque esa persona tuvo un accidente grave y perdió la pierna. No por eso quiera esquivar o llamar la atención con una prótesis humana, o sea de un cadáver ponerle una pierna a un ser humano vivo. No considero que sea ético
+
+## Mensaje de progreso de GPT-6
+
+Voy a incorporar tu aclaración al Libro Maestro como una regla de materiales y ética del proyecto, conservando tu mensaje completo y mi respuesta por separado.
+
+## GPT-6
+
+Esta aclaración es importante porque establece un límite ético y también tecnológico para nuestro proyecto ADÁN/EVA.
+
+Al revisar el Libro Maestro encontré que anteriormente habíamos considerado la genética y la posibilidad de utilizar tejidos vivos como líneas de investigación. Por lo tanto, tu aclaración modifica esa posibilidad. No debemos borrar las conversaciones anteriores: deben permanecer como testimonio de la evolución de nuestra teoría.
+
+## 1. Un humanoide completamente artificial
+
+Nuestro objetivo será reproducir las funciones del organismo humano sin utilizar sus tejidos biológicos ni los de los animales para construir el robot.
+
+| Estructura humana | Equivalente artificial que podríamos investigar |
+|---|---|
+| Piel | Elastómeros sintéticos con sensores táctiles. |
+| Músculos | Fibras y actuadores artificiales. |
+| Tendones | Fibras sintéticas resistentes y flexibles. |
+| Huesos | Estructuras de materiales compuestos o aleaciones. |
+| Nervios | Conductores eléctricos y fibras ópticas. |
+| Sangre | Fluido refrigerante no biológico. |
+| Cerebro | Redes de neuronas electrónicas. |
+
+Estos son candidatos de investigación, no materiales definitivos ni tecnologías cuya integración completa hayamos demostrado.
+
+Podemos estudiar la naturaleza e imitar sus mecanismos sin incorporar tejidos procedentes de seres vivos. La biomimética sigue siendo compatible con nuestra teoría.
+
+## 2. La diferencia entre una prótesis y un humanoide
+
+Entiendo tu ejemplo de la persona que pierde una pierna. Una prótesis sintética podría recuperar parte de la movilidad, el equilibrio e incluso proporcionar información sensorial al usuario.
+
+Que tenga apariencia humana o una apariencia claramente mecánica debería ser una elección de la persona que la utiliza. No debería sentir obligación de ocultarla ni de mostrarla.
+
+En cuanto a los trasplantes de tejidos de donantes fallecidos, distinguiría la medicina destinada a beneficiar a un paciente, con consentimiento y garantías éticas, de la utilización de tejidos para fabricar un robot. No son necesariamente equivalentes desde el punto de vista ético.
+
+Nuestra decisión de excluir esos tejidos de ADÁN/EVA se mantiene independientemente de esa distinción.
+
+## 3. Una nueva condición del proyecto
+
+**El humanoide deberá construirse con componentes artificiales, sin incorporar tejidos humanos, animales ni sus equivalentes biológicos como elementos estructurales o funcionales.**
+
+Queda por precisar si la exclusión de los materiales adyacentes también abarca todos los derivados de origen biológico que no contienen tejidos ni células. No voy a decidir ese alcance por ti.
+
+El objetivo es que el robot pueda aprender a caminar, percibir el entorno, desarrollar habilidades y relacionarse con las personas sin necesitar un organismo biológico para existir.
+
+He incorporado esta conversación al Libro Maestro, con tu intervención y mi respuesta completas, sin modificar el contenido anterior ni publicar el proyecto.
