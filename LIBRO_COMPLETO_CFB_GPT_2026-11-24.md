@@ -8312,3 +8312,16 @@ CFB objeta que la comparación anterior imponía a la capacidad de todo el cereb
 [Leer mensaje original íntegro de CFB, corrección dimensional y fuentes](02_ARQUITECTURA/CFB_CONSISTENCIA_ESCALA_144K_TRANSISTORES_TRIPLICACION_2026-11-25.md).
 
 **CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
+
+
+---
+
+# RECTIFICACIÓN PRINCIPAL DE CFB — MASA ELECTRÓNICA CONTINUA SIN CUERPOS NEURONALES (25/11/2026)
+
+**CFB corrige explícitamente la interpretación anterior:** no pide triplicar 144.000 transistores por neurona ni conservar 86.000 millones de esferas. Propone **eliminar el cuerpo individual de las neuronas artificiales y construir directamente una masa electrónica continua de transistores MOSFET A/V interconectados en capas**, dentro del volumen equivalente a 1,5 kg de cerebro (~1,44 L).
+
+En esa hipótesis, las cantidades se calculan **por volumen efectivo de celda de transistor, sin multiplicación por número de neuronas**. Para celdas cúbicas geométricas *supuestas* de 1 µm, 500 nm, 200 nm, 100 nm y 50 nm de lado se obtienen aproximadamente 1,44×10^15, 1,15×10^16, 1,80×10^17, 1,44×10^18 y 1,15×10^19 celdas, respectivamente. **Ningún tamaño de celda se ha demostrado para MOSFET A/V**, y todos deben incluir conexiones, aislamiento, alimentación y calor antes de considerarse físicamente realizables.
+
+[Leer las palabras literales de CFB y cálculo volumétrico rectificado](02_ARQUITECTURA/CFB_MASA_CONTINUA_TRANSISTORES_SIN_NEURONAS_2026-11-25.md).
+
+**CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
