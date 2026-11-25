@@ -8301,3 +8301,14 @@ CFB pide estimar cuántos transistores cabrían en un volumen correspondiente a 
 [Leer formulación literal de CFB, derivación y tabla de escenarios](02_ARQUITECTURA/CFB_CAPACIDAD_TRANSISTORES_VOLUMEN_CEREBRAL_1_5KG_2026-11-25.md).
 
 **CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
+
+
+---
+
+# ANEXO — CORRECCIÓN DE ESCALAS: 144.000 TRANSISTORES POR NEURONA Y TRIPLICACIÓN (25/11/2026)
+
+CFB objeta que la comparación anterior imponía a la capacidad de todo el cerebro **un espesor arbitrario** no utilizado en las esferas neuronales individuales. Exige coherencia en la escala de transistores y propone triplicar los **144.000 transistores** inicialmente considerados por neurona, bajo una hipótesis de miniaturización atómica para MOSFET A/V. Resultados aritméticos de la hipótesis: **12.384.000.000.000.000** transistores (86.000 millones × 144.000); triplicados, **37.152.000.000.000.000** (86.000 millones × 432.000). No implica viabilidad comprobada: un transistor atómico experimental no equivale a un circuito funcional de un átomo, con alimentación y contactos completos.
+
+[Leer mensaje original íntegro de CFB, corrección dimensional y fuentes](02_ARQUITECTURA/CFB_CONSISTENCIA_ESCALA_144K_TRANSISTORES_TRIPLICACION_2026-11-25.md).
+
+**CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
