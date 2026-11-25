@@ -8242,3 +8242,14 @@ CFB especifica para los circuitos que estudia, en el contexto de MOSFET: **(1) m
 [Leer formulación literal y nota técnica diferenciada](02_ARQUITECTURA/CFB_TRES_FUNCIONES_MEMORIA_TEMPORAL_PERMANENTE_CALCULO_2026-11-25.md).
 
 **CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
+
+
+---
+
+# RECTIFICACIÓN DE CFB — TRANSISTOR MODIFICADO «MOSSFETM» Y CONTACTO DIRECTO (25/11/2026)
+
+CFB corrige la interpretación anterior sobre el uso de MOSFET: propone **modificar la propia estructura del transistor**, a la que denomina provisionalmente **«mossfetm»**. En su exposición menciona cuatro puertas iniciales y la adición de ocho, con aprovechamiento de superficies y **contacto directo** en lugar de dividir o perder superficie mediante uniones. Esta es la formulación conceptual de CFB, **no una descripción técnica confirmada de un MOSFET convencional** (el MOSFET estándar tiene gate, source, drain y en ocasiones body como cuarto terminal, no cuatro gates).
+
+[Leer mensaje literal de CFB y análisis técnico diferenciado](02_ARQUITECTURA/CFB_MOSSFETM_TRANSISTOR_MODIFICADO_DOCE_PUERTAS_CONTACTO_DIRECTO_2026-11-25.md).
+
+**CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
