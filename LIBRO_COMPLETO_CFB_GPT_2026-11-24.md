@@ -8159,3 +8159,14 @@ CFB propone que las redes de neuronas electrónicas, formadas por núcleos esfé
 **Evaluación provisional:** el efecto de flotación tiene antecedente biológico en el líquido cefalorraquídeo y la inmersión dieléctrica tiene precedentes industriales, pero todavía se necesitaría una retícula flexible que limite desplazamientos, circulación, intercambiador de calor y pruebas de compatibilidad. No demuestra que sea factible fabricar la neurona esférica ni el cerebro entero.
 
 **CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
+
+
+---
+
+# ANEXO — CEREBELO E INTERMEDIOS COMO CONEXIONES PRIORITARIAS; CERVICALES PROVISIONALES (25/11/2026)
+
+CFB deja para **una etapa posterior** el estudio detallado de columna y médula artificiales. En cambio, considera **importantes desde ahora** las conexiones entre cerebro, cerebelo y las estructuras intermedias que establecerán una base de comunicación externa del sistema. Las **cervicales artificiales** se contemplan solamente como apoyo mecánico temporal durante un posible prototipo, sin fijar todavía su diseño.
+
+[Leer la transcripción literal y la nota de continuidad](02_ARQUITECTURA/CFB_CEREBELO_CONEXIONES_INTERMEDIAS_CERVICALES_PROVISIONALES_2026-11-25.md).
+
+**CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
