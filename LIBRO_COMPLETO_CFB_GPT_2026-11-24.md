@@ -7102,3 +7102,17 @@ CFB describe una **membrana ultradelgada aislante, autorrenovable y refrigerante
 **Nota:** los capítulos anteriores ya proponen membranas ultrafinas, aislantes y potencialmente autorreparables, pero no prueban que una única membrana combine todas las propiedades para esta arquitectura. La disipación necesita una ruta de calor hacia fuera. Un transistor único puede requerir circuitería adicional para entrada y distribución confiables.
 
 **CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
+
+
+---
+
+# CORRECCIÓN FUNDAMENTAL DE CFB — UNA NEURONA ES UNA UNIDAD; LAS SEIS FUNCIONES PERTENECEN A LAS REDES (25/11/2026)
+
+CFB corrige la escala del modelo: una neurona electrónica propuesta **no albergaría las seis funciones completas**. Es un componente elemental, comparable con un punto de una fotografía o una estrella entre muchas. La información y las acciones surgirían de conjuntos de neuronas, redes y regiones especializadas. CFB considera capacidades hipotéticas de memoria por unidad (1, 16 o 256 bytes); falta comprobarlas. También distingue actividades de análisis y automatismos/reflejos.
+
+**Transcripción literal del mensaje de CFB, con todos sus errores originales, aclaraciones de GPT-6 y enlaces de continuidad:**
+[Leer la corrección íntegra](02_ARQUITECTURA/CFB_CORRECCION_NEURONA_ELEMENTAL_RED_DISTRIBUIDA_2026-11-25.md).
+
+**Nota editorial:** este anexo rectifica la interpretación de las seis funciones del cerebro sin borrar los documentos históricos. Ninguna afirmación implica que la arquitectura esté construida o validada.
+
+**CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
