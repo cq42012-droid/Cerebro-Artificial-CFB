@@ -8351,3 +8351,16 @@ CFB señala que el máximo geométrico **≈1,44×10¹⁸** de celdas de transis
 [Leer el mensaje literal, escenarios de volumen y referencias científicas](02_ARQUITECTURA/CFB_DESCUENTO_REFRIGERACION_CONEXIONES_PLIEGUES_HEMISFERIOS_2026-11-25.md).
 
 **CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
+
+
+---
+
+# ANEXO — EFICIENCIA EVOLUTIVA DE NEURONAS FRENTE A MASA ELECTRÓNICA CONTINUA (25/11/2026)
+
+CFB retoma la posibilidad de una arquitectura de **neuronas artificiales individuales** tras explorar el número extremo de transistores de una masa electrónica sin separaciones. Propone que las neuronas y sus conexiones selectivas pueden ofrecer mejores condiciones de eficiencia, y subraya la importancia de los sistemas biológicos de soporte —proteínas, regulación, transporte de calor y elementos auxiliares— como inspiración de ingeniería.
+
+**Verificación diferenciada:** los sistemas nerviosos surgieron hace unos 600 millones de años; la vida es más antigua. La eficiencia nerviosa depende de actividad selectiva y organización de redes, no solo del número bruto de neuronas o transistores. La superioridad de un modelo neuronal electrónico sobre una masa electrónica continua no está demostrada; es una hipótesis por comparar mediante energía, rendimiento, memoria, aprendizaje, calor y resiliencia.
+
+[Consultar transcripción original de CFB y fuentes científicas](02_ARQUITECTURA/CFB_RETOMAR_NEURONAS_EFICIENCIA_EVOLUTIVA_GLIA_PROTEINAS_CALOR_2026-11-25.md).
+
+**CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
