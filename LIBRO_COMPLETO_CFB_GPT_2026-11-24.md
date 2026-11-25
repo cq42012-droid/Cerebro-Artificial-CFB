@@ -8390,3 +8390,16 @@ CFB aclara explícitamente las siglas y relaciones de su hipótesis del cuerpo X
 [Leer formulación textual literal de CFB, glosario y notas dimensionales](02_ARQUITECTURA/CFB_DEFINICIONES_IM_RS_CP_MI_PI_GEOMETRIA_NUCLEO_2026-11-25.md).
 
 **CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
+
+
+---
+
+# RECTIFICACIÓN CFB — π AL CUBO Y LÍMITES DE ESCALA FÍSICA (25/11/2026)
+
+CFB corrige que **faltaba π³** en su expresión anterior, sin sustituirla por la fórmula geométrica que GPT-6 había sugerido. Se conserva provisionalmente **«IM × RS / Cp = ( ) − π³»** con los significados de símbolos previamente definidos por CFB y con término entre paréntesis aún pendiente. No es una fórmula física validada.
+
+CFB contrasta la enorme escala de sistemas para simular actividad cerebral con la miniaturización aritmética ideal a un cráneo o incluso «un centavo de grande»: su punto es que los **cálculos hipotéticos sin parámetros de fabricación, energía, conexiones y refrigeración pueden producir expectativas que la práctica no garantiza**. El ejemplo exacto de un edificio de cinco pisos no está verificado; «1+1=3» continúa como metáfora del pensamiento exploratorio.
+
+[Leer mensaje original íntegro de CFB y rectificación por separado](02_ARQUITECTURA/CFB_CORRECCION_PI_CUBO_ESCALA_SIMULACION_FISICA_2026-11-25.md).
+
+**CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
