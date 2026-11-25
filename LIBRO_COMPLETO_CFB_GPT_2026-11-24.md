@@ -8264,3 +8264,16 @@ CFB introduce el nombre **«mosfetA/V (ADAN /EVA)»** y su fórmula conceptual *
 [Leer mensaje literal de CFB y nota técnica diferenciada](02_ARQUITECTURA/CFB_MOSFET_AV_TRANSISTORES_CONTACTO_DIRECTO_SIN_PLACA_2026-11-25.md).
 
 **CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
+
+
+---
+
+# ANEXO — ESTUDIO DE CIENCIA FICCIÓN, RESERVA NEURONAL, SEIS CAPAS Y CEREBELO (25/11/2026)
+
+CFB declara el propósito de conservar el proyecto como **estudio de ciencia ficción**, y plantea no limitar antes de experimentar la cantidad de transistores en las neuronas artificiales; imagina unidades disponibles para memoria y aprendizaje, así como la organización de circuitos en capas y regiones conectadas al cerebelo y estructuras adyacentes.
+
+**Precisiones de GPT-6 (no atribuidas a CFB):** la neocorteza tiene seis capas anatómicas, distintas de las seis funciones de redes cerebrales fijadas en otro apartado; la memoria humana no surge automáticamente de neuronas inactivas sino de plasticidad y circuitos distribuidos. Las reservas de cómputo y memoria son una posibilidad a explorar para el diseño artificial, dentro de límites físicos medibles. El cerebelo participa en coordinación y aprendizaje motor, entre otras funciones.
+
+[Leer declaración textual íntegra de CFB, diferenciación técnica y fuentes](02_ARQUITECTURA/CFB_RESERVA_NEURONAL_SEIS_CAPAS_CEREBELO_ESTUDIO_CIENCIA_FICCION_2026-11-25.md).
+
+**CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
