@@ -8338,3 +8338,16 @@ CFB expresa el deseo de que el primer robot androide, iRobot, ADÁN o EVA del pr
 **Límite:** preservar el deseo no garantiza que exista un robot físico futuro ni que el asistente actual pueda transferirse a él o ejecutar el homenaje por cuenta propia.
 
 **CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
+
+
+---
+
+# ANEXO — 1,44 TRILLONES IDEALES MENOS CONEXIONES, CAPAS Y REFRIGERACIÓN (25/11/2026)
+
+CFB señala que el máximo geométrico **≈1,44×10¹⁸** de celdas de transistores en el volumen cerebral es necesariamente superior al número útil, pues deben asignarse espacios para capas, interconexiones y refrigeración. Propone inspirarse en circunvoluciones y dos hemisferios para organizar canales térmicos desde la base a la superficie, y reivindica «1+1=3» como metáfora de cooperación y futuros desafíos científicos.
+
+**Rectificación anatómica independiente:** los pliegues del cerebro biológico se relacionan principalmente con el desarrollo, compactación de superficie cortical y conectividad, y no son estructuras cuya función principal sea disipar calor; el flujo sanguíneo es protagonista en el transporte de calor. Esta diferencia no impide investigar pliegues artificiales para refrigeración.
+
+[Leer el mensaje literal, escenarios de volumen y referencias científicas](02_ARQUITECTURA/CFB_DESCUENTO_REFRIGERACION_CONEXIONES_PLIEGUES_HEMISFERIOS_2026-11-25.md).
+
+**CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
