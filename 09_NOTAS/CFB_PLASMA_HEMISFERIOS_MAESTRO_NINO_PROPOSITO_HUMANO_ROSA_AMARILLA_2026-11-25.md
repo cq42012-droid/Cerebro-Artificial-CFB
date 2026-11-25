@@ -2,7 +2,7 @@
 
 **CFB y GPT-5/GPT-6 · PRIVADO — NO PUBLICAR.**
 
-**Regla editorial de CFB:** conservar el diálogo literal, cronológico y completo, tanto los errores como los aciertos, sin condensar ni corregir retrospectivamente las palabras de ninguna de las partes. Se archiva aquí el chat disponible, no una exportación automática de otros chats. Los elementos gráficos se conservan en su representación textual original, no como capturas renderizadas; las referencias de citas se conservan tal como están disponibles, sin inventar enlaces de destino. Las palabras originales se mantienen; los rótulos de interlocutor y bloques de formato son editoriales. Los mensajes de progreso visibles se identifican por separado. La versión condensada creada por error permanece en el historial de Git y queda reemplazada en la versión actual. Las afirmaciones de los interlocutores son registro histórico, no validación técnica de hipótesis.
+**Regla editorial de CFB:** conservar el diálogo literal, cronológico y completo, tanto los errores como los aciertos, sin condensar ni corregir retrospectivamente las palabras de ninguna de las partes. Se archiva aquí el chat disponible, no una exportación automática de otros chats. Los seis elementos gráficos se conservan como ilustraciones SVG recuperadas de los diagramas del chat, no como capturas de pantalla idénticas. Las referencias científicas se identifican con las referencias disponibles, sin inventar enlaces de destino. Las palabras originales se mantienen; los rótulos de interlocutor y bloques de formato son editoriales. Los mensajes de progreso visibles se identifican por separado. La versión condensada creada por error permanece en el historial de Git y queda reemplazada en la versión actual. Las afirmaciones de los interlocutores son registro histórico, no validación técnica de hipótesis.
 
 
 ---
@@ -34,7 +34,7 @@ El problema fundamental es que el plasma puede conducir electricidad e interferi
 
 ¿Estábamos pensando en una sustancia plasmática que circulara entre las capas de la esfera, absorbiendo el calor y transportándolo hacia el exterior?
 
-Me gustaría recuperar exactamente esa idea antes de avanzar, sin modificar el resto de nuestra arquitectura cerebral. `<MemoryCite />`
+Me gustaría recuperar exactamente esa idea antes de avanzar, sin modificar el resto de nuestra arquitectura cerebral. [Referencia original a conversaciones anteriores; enlace no recuperado.]
 
 
 ---
@@ -61,35 +61,13 @@ Sin embargo, existen líquidos diseñados precisamente para absorber calor sin p
 | Fluido fluorinado dieléctrico | Muy baja | Buena |
 | Agua desionizada | Baja inicialmente | Excelente |
 
-Estos líquidos dieléctricos ya se utilizan para refrigerar componentes electrónicos, incluso mediante inmersión directa. `<Cite refs={["turn182240search2","turn182240search6"]}/>`
+Estos líquidos dieléctricos ya se utilizan para refrigerar componentes electrónicos, incluso mediante inmersión directa. [Referencias originales: turn182240search2, turn182240search6; enlaces de destino no recuperados.]
 
 ## Aplicación a nuestro cerebro artificial
 
-```xml
-<box border radius="xl" padding={2}>
-  <svg viewBox="0 0 340 260" width="100%">
-    <defs>
-      <marker id="cold" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#3595df"/></marker>
-      <marker id="hot" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#df6551"/></marker>
-    </defs>
-    <circle cx="170" cy="119" r="85" fill="#8d9299" fillOpacity=".14" stroke="#858b95" strokeWidth="1.4"/>
-    {#each [74,62,50,38,26,14] as r}
-      <circle cx="170" cy="119" r={r} fill="none" stroke="#9299a5" strokeWidth="6"/>
-    {/each}
-    <g fill="none" strokeWidth="3">
-      <path d="M45 221 V44 Q45 26 62 26 H108 V51 Q108 72 128 83 L153 108" stroke="#3595df" markerEnd="url(#cold)"/>
-      <path d="M181 128 L210 154 Q232 173 232 191 V211 H295 V37" stroke="#df6551" markerEnd="url(#hot)"/>
-      <path d="M81 119 H113 M115 62 L137 88 M170 38 V80 M219 63 L196 93 M250 119 H207 M170 160 V199" stroke="#3595df" strokeWidth="2.2"/>
-    </g>
-    <circle cx="170" cy="119" r="8" fill="#818a97"/>
-    <text x="170" y="15" fill="currentColor" fontSize="11" textAnchor="middle">Esfera de seis capas</text>
-    <text x="12" y="237" fill="#3595df" fontSize="11">Entrada fría</text>
-    <text x="250" y="25" fill="#df6551" fontSize="11">Salida caliente</text>
-    <text x="170" y="250" fill="currentColor" fontSize="10" textAnchor="middle">Microcanales de circulación interna</text>
-  </svg>
-  <caption>Esquema conceptual del sistema circulatorio de una esfera.</caption>
-</box>
-```
+![Esquema conceptual del sistema circulatorio de una esfera.](diagramas_2026-11-25/microcanales.svg)
+
+*Esquema conceptual del sistema circulatorio de una esfera.*
 
 Podríamos desarrollar un equivalente electrónico del sistema circulatorio humano:
 
@@ -128,45 +106,17 @@ Es un líquido aislante que contiene nanopartículas magnéticas, generalmente d
 - Puede circular mediante convección termomagnética.
 - Puede fabricarse con una base de aceite eléctricamente aislante.
 
-Ya existen estudios experimentales de esta tecnología para refrigerar transformadores y componentes electrónicos. `<Cite refs={["turn302333search7","turn302333search13","turn302333search12"]}/>`
+Ya existen estudios experimentales de esta tecnología para refrigerar transformadores y componentes electrónicos. [Referencias originales: turn302333search7, turn302333search13, turn302333search12; enlaces de destino no recuperados.]
 
 ## 2. Refrigeración magnetocalórica
 
-Utiliza materiales que cambian de temperatura cuando se aplica o retira un campo magnético. Mediante ciclos sucesivos, permite extraer calor de un circuito refrigerante. `<Cite refs={["turn302333search2","turn302333search5"]}/>`
+Utiliza materiales que cambian de temperatura cuando se aplica o retira un campo magnético. Mediante ciclos sucesivos, permite extraer calor de un circuito refrigerante. [Referencias originales: turn302333search2, turn302333search5; enlaces de destino no recuperados.]
 
 ## 3. Aplicación a nuestro cerebro artificial
 
-```xml
-<box border radius="xl" padding={3}>
-  <svg viewBox="0 0 340 270" width="100%">
-    <defs>
-      <marker id="b" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#318bd5"/></marker>
-      <marker id="r" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#df6551"/></marker>
-    </defs>
-    <rect x="108" y="12" width="124" height="44" rx="7" fill="#818b99" fillOpacity=".15" stroke="#818b99"/>
-    <text x="170" y="30" fontSize="11" fill="currentColor" textAnchor="middle">Refrigerador</text>
-    <text x="170" y="44" fontSize="11" fill="currentColor" textAnchor="middle">magnetocalórico</text>
-    <path d="M108 34H45V160H102" fill="none" stroke="#318bd5" strokeWidth="5" markerEnd="url(#b)"/>
-    <path d="M238 160H295V34H234" fill="none" stroke="#df6551" strokeWidth="5" markerEnd="url(#r)"/>
-    {#each [66,55,44,33,22,11] as r}
-      <circle cx="170" cy="160" r={r} fill="none" stroke="#89939f" strokeWidth="5"/>
-    {/each}
-    <path d="M105 160 Q170 87 235 160 Q170 233 105 160" fill="none" stroke="#318bd5" strokeWidth="2.5" strokeDasharray="5 3"/>
-    <rect x="25" y="84" width="12" height="36" rx="2" fill="#dc6262"/>
-    <rect x="53" y="84" width="12" height="36" rx="2" fill="#4388c9"/>
-    <text x="31" y="106" fill="white" fontSize="10" textAnchor="middle">N</text>
-    <text x="59" y="106" fill="white" fontSize="10" textAnchor="middle">S</text>
-    <path d="M37 90Q45 79 53 90 M37 102H53 M37 114Q45 125 53 114" stroke="#a995c9" strokeWidth="1.5" fill="none"/>
-    <text x="78" y="92" fill="currentColor" fontSize="10">Campo</text>
-    <text x="78" y="105" fill="currentColor" fontSize="10">magnético</text>
-    <text x="13" y="184" fill="#318bd5" fontSize="10">Fluido frío</text>
-    <text x="250" y="184" fill="#df6551" fontSize="10">Fluido caliente</text>
-    <text x="170" y="244" fill="currentColor" textAnchor="middle" fontSize="12">Esfera de seis capas</text>
-    <text x="170" y="260" fill="currentColor" textAnchor="middle" fontSize="10">Circuito circulatorio cerrado</text>
-  </svg>
-  <caption>Propuesta conceptual combinando ambas tecnologías.</caption>
-</box>
-```
+![Propuesta conceptual combinando ambas tecnologías.](diagramas_2026-11-25/refrigeracion-magnetica.svg)
+
+*Propuesta conceptual combinando ambas tecnologías.*
 
 Incluso podríamos estudiar una circulación sin bombas mecánicas convencionales, utilizando campos magnéticos y diferencias de temperatura para impulsar el fluido.
 
@@ -604,44 +554,9 @@ Esa diferencia es fundamental para todo nuestro proyecto.
 
 Siguiendo tu teoría, dividiríamos el cerebro en dos grandes hemisferios funcionales.
 
-```xml
-<box border radius="xl" padding={2}>
-  <svg viewBox="0 0 350 262" width="100%">
-    <defs>
-      <pattern id="neurons" width="17" height="17" patternUnits="userSpaceOnUse">
-        <circle cx="8.5" cy="8.5" r="4.5" fill="none" stroke="currentColor" strokeOpacity=".25"/>
-        <path d="M8.5 0V4M8.5 13V17M0 8.5H4M13 8.5H17" stroke="currentColor" strokeOpacity=".2"/>
-      </pattern>
-    </defs>
-    <path d="M166 20C120 0 40 23 22 75C-4 125 22 194 78 213Q126 231 166 205Z" fill="#438acb" fillOpacity=".15" stroke="#438acb" strokeWidth="1.7"/>
-    <path d="M184 20C230 0 310 23 328 75C354 125 328 194 272 213Q224 231 184 205Z" fill="#39a082" fillOpacity=".15" stroke="#39a082" strokeWidth="1.7"/>
-    <path d="M166 20C120 0 40 23 22 75C-4 125 22 194 78 213Q126 231 166 205Z M184 20C230 0 310 23 328 75C354 125 328 194 272 213Q224 231 184 205Z" fill="url(#neurons)"/>
-    <rect x="161" y="48" width="28" height="147" rx="8" fill="#858b97" stroke="currentColor" strokeOpacity=".4"/>
-    {#each [61,85,109,133,157,181] as y}
-      <path d={`M147 ${y}H203`} stroke="#969ba4" strokeWidth="3"/>
-    {/each}
-    <rect x="32" y="54" width="116" height="116" rx="10" fill="#438acb" fillOpacity=".93"/>
-    <rect x="202" y="54" width="116" height="116" rx="10" fill="#297e66" fillOpacity=".95"/>
-    <g fill="white" textAnchor="middle" fontSize="11">
-      <text x="90" y="74" fontWeight="bold" fontSize="13">ADMINISTRAR</text>
-      <text x="90" y="96">Organizar</text>
-      <text x="90" y="111">Priorizar</text>
-      <text x="90" y="126">Distribuir</text>
-      <text x="90" y="141">Supervisar</text>
-      <text x="90" y="156">Coordinar</text>
-      <text x="260" y="74" fontWeight="bold" fontSize="13">PROCESAR</text>
-      <text x="260" y="96">Calcular</text>
-      <text x="260" y="111">Interpretar</text>
-      <text x="260" y="126">Razonar</text>
-      <text x="260" y="141">Crear</text>
-      <text x="260" y="156">Experimentar</text>
-    </g>
-    <text x="175" y="232" textAnchor="middle" fontSize="11" fill="currentColor">Canal central de comunicación</text>
-    <text x="175" y="251" textAnchor="middle" fontSize="12" fontWeight="bold" fill="currentColor">Una sola inteligencia artificial</text>
-  </svg>
-  <caption>División funcional propuesta, no necesariamente rígida ni equivalente a los hemisferios humanos.</caption>
-</box>
-```
+![División funcional propuesta, no necesariamente rígida ni equivalente a los hemisferios humanos.](diagramas_2026-11-25/hemisferios.svg)
+
+*División funcional propuesta, no necesariamente rígida ni equivalente a los hemisferios humanos.*
 
 El hemisferio administrativo determina qué información necesita atención, qué recursos están disponibles y dónde debe enviarse cada tarea. El hemisferio de procesamiento ejecuta las operaciones necesarias.
 
@@ -658,7 +573,7 @@ Conservamos nuestra arquitectura original:
 - **Microtúneles:** refrigeración.
 - **Canal central:** comunicación entre hemisferios.
 
-Hay una tecnología real que se acerca parcialmente a nuestra teoría, denominada **computación neuromórfica**. Intel e IBM investigan sistemas con procesamiento distribuido, memoria próxima a los procesadores y conexiones inspiradas en el cerebro. Algunos permiten incluso aprendizaje local. `<Cite refs={["turn122930search1","turn122930search4","turn122930search7"]}/>`
+Hay una tecnología real que se acerca parcialmente a nuestra teoría, denominada **computación neuromórfica**. Intel e IBM investigan sistemas con procesamiento distribuido, memoria próxima a los procesadores y conexiones inspiradas en el cerebro. Algunos permiten incluso aprendizaje local. [Referencias originales: turn122930search1, turn122930search4, turn122930search7; enlaces de destino no recuperados.]
 
 Debemos distinguir, sin embargo, el tamaño de un transistor del tamaño de un procesador completo. Todavía tendríamos que calcular cuántos componentes cabrían realmente dentro de una de nuestras esferas.
 
@@ -668,24 +583,9 @@ Este punto me parece especialmente importante. No deberíamos construir un cereb
 
 Como ejemplo, podríamos imaginar esta distribución inicial:
 
-```xml
-<card gap={3}>
-  <title size="md">Capacidad del cerebro sintético</title>
-  <box height={32} direction="row" radius="md" clip={true} gap={0}>
-    <box background="#467cbd" width="30%" align="center" justify="center"><text color="#ffffff" weight="medium">30%</text></box>
-    <box background="#398d75" width="20%" align="center" justify="center"><text color="#ffffff" weight="medium">20%</text></box>
-    <box background="#9299a3" width="50%" align="center" justify="center"><text color="#ffffff" weight="medium">50%</text></box>
-  </box>
-  {#each [["#467cbd","30%","Inteligencia y conocimientos iniciales"],["#398d75","20%","Administración y funciones corporales"],["#9299a3","50%","Reserva para aprendizaje y desarrollo"]] as item}
-    <row align="center">
-      <box size="12px" background={item[0]} radius="sm"/>
-      <text weight="medium">{item[1]}</text>
-      <text size="sm">{item[2]}</text>
-    </row>
-  {/each}
-  <caption>Porcentajes ilustrativos, todavía no calculados ni establecidos como definitivos.</caption>
-</card>
-```
+![Porcentajes ilustrativos, todavía no calculados ni establecidos como definitivos.](diagramas_2026-11-25/capacidad.svg)
+
+*Porcentajes ilustrativos, todavía no calculados ni establecidos como definitivos.*
 
 Ese espacio disponible no sería solamente memoria vacía. También tendría unidades de procesamiento, conexiones reconfigurables y capacidad para incorporar nuevas habilidades.
 
@@ -740,43 +640,9 @@ Esta es una de las bases fundamentales que acabas de establecer.
 
 Tenemos dos entidades funcionales que trabajan dentro de un mismo organismo artificial.
 
-```xml
-<box border radius="xl" padding={3}>
-  <svg viewBox="0 0 340 340" width="100%">
-    <defs>
-      <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto-start-reverse"><path d="M0 0L6 3L0 6Z" fill="#9299a3"/></marker>
-    </defs>
-    <rect x="70" y="7" width="200" height="81" rx="12" fill="#4788c9" fillOpacity=".13" stroke="#4788c9"/>
-    <text x="170" y="28" fontSize="14" fontWeight="bold" fill="currentColor" textAnchor="middle">IA — EL MAESTRO</text>
-    <g fill="currentColor" fontSize="11" textAnchor="middle">
-      <text x="170" y="46">Conocimientos previos</text>
-      <text x="170" y="60">Razonamiento y decisiones</text>
-      <text x="170" y="74">Principios éticos</text>
-    </g>
-    <path d="M170 88V112" stroke="#9299a3" strokeWidth="2" markerEnd="url(#arrow)" markerStart="url(#arrow)"/>
-    <rect x="23" y="115" width="294" height="99" rx="12" fill="#9299a3" fillOpacity=".08" stroke="#9299a3"/>
-    <text x="170" y="133" fill="currentColor" fontSize="12" fontWeight="bold" textAnchor="middle">CEREBRO SINTÉTICO</text>
-    <rect x="35" y="145" width="120" height="55" rx="9" fill="#4788c9" fillOpacity=".17" stroke="#4788c9"/>
-    <rect x="185" y="145" width="120" height="55" rx="9" fill="#35977c" fillOpacity=".17" stroke="#35977c"/>
-    <path d="M156 173H183" stroke="#9299a3" strokeWidth="2" markerStart="url(#arrow)" markerEnd="url(#arrow)"/>
-    <g fill="currentColor" textAnchor="middle" fontSize="11">
-      <text x="95" y="167" fontWeight="bold">Administrar</text>
-      <text x="95" y="185">Organizar recursos</text>
-      <text x="245" y="167" fontWeight="bold">Procesar</text>
-      <text x="245" y="185">Aprender y resolver</text>
-    </g>
-    <path d="M170 214V239" stroke="#9299a3" strokeWidth="2" markerStart="url(#arrow)" markerEnd="url(#arrow)"/>
-    <rect x="70" y="242" width="200" height="88" rx="12" fill="#35977c" fillOpacity=".13" stroke="#35977c"/>
-    <text x="170" y="263" textAnchor="middle" fill="currentColor" fontSize="14" fontWeight="bold">ROBOT — EL NIÑO</text>
-    <g fill="currentColor" textAnchor="middle" fontSize="11">
-      <text x="170" y="281">Experiencia física</text>
-      <text x="170" y="295">Aprendizaje sensorial y motor</text>
-      <text x="170" y="309">Adaptación al entorno</text>
-    </g>
-  </svg>
-  <caption>Arquitectura conceptual maestro–niño. Ambos se retroalimentan mediante la experiencia.</caption>
-</box>
-```
+![Arquitectura conceptual maestro–niño. Ambos se retroalimentan mediante la experiencia.](diagramas_2026-11-25/maestro-nino.svg)
+
+*Arquitectura conceptual maestro–niño. Ambos se retroalimentan mediante la experiencia.*
 
 La IA conoce las leyes de la gravedad, pero el robot todavía no sabe mantener el equilibrio.
 
@@ -786,15 +652,15 @@ La IA conoce miles de descripciones de una rosa, pero el robot todavía no ha ap
 
 El maestro posee conocimientos. El niño debe adquirir experiencia.
 
-Investigando esta idea, encontré que existe una línea de investigación robótica denominada *teacher–student learning* (aprendizaje maestro–alumno). En 2025 se presentaron investigaciones en las que un sistema robótico maestro ayuda físicamente a un humanoide alumno a desarrollar sus capacidades de movimiento. No es exactamente nuestra propuesta, pero demuestra que parte de este principio ya se está estudiando. `<Cite refs={["turn529527search0","turn529527search2"]}/>`
+Investigando esta idea, encontré que existe una línea de investigación robótica denominada *teacher–student learning* (aprendizaje maestro–alumno). En 2025 se presentaron investigaciones en las que un sistema robótico maestro ayuda físicamente a un humanoide alumno a desarrollar sus capacidades de movimiento. No es exactamente nuestra propuesta, pero demuestra que parte de este principio ya se está estudiando. [Referencias originales: turn529527search0, turn529527search2; enlaces de destino no recuperados.]
 
 ## 2. El problema humano que queremos resolver
 
 Tu observación sobre la dificultad de relacionarse con otras personas tiene fundamento.
 
-En junio de 2025, la Organización Mundial de la Salud publicó un informe que estima que una de cada seis personas en el mundo experimenta soledad. La desconexión social puede afectar tanto a la salud física como a la mental. `<Cite refs={["turn831110search0","turn831110search5"]}/>`
+En junio de 2025, la Organización Mundial de la Salud publicó un informe que estima que una de cada seis personas en el mundo experimenta soledad. La desconexión social puede afectar tanto a la salud física como a la mental. [Referencias originales: turn831110search0, turn831110search5; enlaces de destino no recuperados.]
 
-También existen investigaciones sobre robots de asistencia social que muestran resultados prometedores en la reducción de la soledad y la mejora de las interacciones humanas, aunque todavía faltan estudios más sólidos y prolongados. `<Cite refs={["turn529527search4","turn529527search5"]}/>`
+También existen investigaciones sobre robots de asistencia social que muestran resultados prometedores en la reducción de la soledad y la mejora de las interacciones humanas, aunque todavía faltan estudios más sólidos y prolongados. [Referencias originales: turn529527search4, turn529527search5; enlaces de destino no recuperados.]
 
 Nuestro humanoide podría desarrollar capacidades para:
 
@@ -825,7 +691,7 @@ Debemos distinguir tres niveles:
 
 Los primeros dos niveles pueden abordarse mediante tecnologías actuales, aunque con limitaciones. El tercero sigue siendo una cuestión científica abierta.
 
-Existe una rama de investigación llamada **computación afectiva**, dedicada precisamente al reconocimiento, interpretación y respuesta ante las emociones humanas. `<Cite refs={["turn831110search20","turn831110search15"]}/>`
+Existe una rama de investigación llamada **computación afectiva**, dedicada precisamente al reconocimiento, interpretación y respuesta ante las emociones humanas. [Referencias originales: turn831110search20, turn831110search15; enlaces de destino no recuperados.]
 
 No sabemos si una inteligencia artificial futura podrá experimentar emociones genuinas. Tampoco sería científicamente correcto descartar para siempre esa posibilidad.
 
@@ -835,60 +701,15 @@ Podemos estudiar el fenómeno sin darlo por demostrado.
 
 Aquí debemos conservar todo lo que hemos desarrollado anteriormente y añadir una estructura de aprendizaje permanente.
 
-```xml
-<box border radius="xl" padding={3}>
-  <svg viewBox="0 0 340 382" width="100%">
-    <path d="M165 18C120 2 56 14 31 54C1 98 18 158 51 183Q104 217 165 185Z" fill="#4689c8" fillOpacity=".10" stroke="#4689c8" strokeWidth="1.5"/>
-    <path d="M175 18C220 2 284 14 309 54C339 98 322 158 289 183Q236 217 175 185Z" fill="#38987d" fillOpacity=".10" stroke="#38987d" strokeWidth="1.5"/>
-    {#each [0,1,2] as i}
-      <rect x="34" y={41+i*49} width="117" height="39" rx="7" fill="#4689c8" fillOpacity=".20" stroke="#4689c8" strokeOpacity=".65"/>
-      <rect x="189" y={41+i*49} width="117" height="39" rx="7" fill="#38987d" fillOpacity=".20" stroke="#38987d" strokeOpacity=".65"/>
-    {/each}
-    <g fontSize="10" fill="currentColor" textAnchor="middle">
-      <text x="92" y="36" fontWeight="bold">ADMINISTRACIÓN</text>
-      <text x="248" y="36" fontWeight="bold">PROCESAMIENTO</text>
-      <text x="92" y="58">Decisiones</text>
-      <text x="92" y="71">y mandamientos</text>
-      <text x="248" y="58">Razonamiento</text>
-      <text x="248" y="71">y creatividad</text>
-      <text x="92" y="107">Organización</text>
-      <text x="92" y="120">de la memoria</text>
-      <text x="248" y="107">Percepción</text>
-      <text x="248" y="120">y aprendizaje</text>
-      <text x="92" y="156">Reserva de</text>
-      <text x="92" y="169">expansión</text>
-      <text x="248" y="156">Reserva de</text>
-      <text x="248" y="169">expansión</text>
-    </g>
-    <rect x="161" y="40" width="18" height="148" rx="6" fill="#9299a3" fillOpacity=".55" stroke="#9299a3"/>
-    {#each [60,109,158] as y}
-      <path d={`M151 ${y}H189`} stroke="#9299a3" strokeWidth="2.5"/>
-    {/each}
-    <path d="M170 188V216M170 208H80V222M170 208H260V222" stroke="#9299a3" strokeWidth="2" fill="none"/>
-    <rect x="17" y="222" width="126" height="46" rx="9" fill="#9c83bb" fillOpacity=".14" stroke="#9c83bb"/>
-    <rect x="197" y="222" width="126" height="46" rx="9" fill="#d49b49" fillOpacity=".14" stroke="#d49b49"/>
-    <g fill="currentColor" fontSize="10" textAnchor="middle">
-      <text x="80" y="240" fontWeight="bold">Cerebelo artificial</text>
-      <text x="80" y="254">Movimiento y equilibrio</text>
-      <text x="260" y="240" fontWeight="bold">Hipotálamo artificial</text>
-      <text x="260" y="254">Energía y temperatura</text>
-    </g>
-    <path d="M80 268V281H170V296M260 268V281H170" stroke="#9299a3" strokeWidth="2" fill="none"/>
-    <rect x="80" y="296" width="180" height="32" rx="7" fill="#9299a3" fillOpacity=".14" stroke="#9299a3"/>
-    <text x="170" y="316" fill="currentColor" fontSize="11" textAnchor="middle" fontWeight="bold">Médula espinal artificial</text>
-    <path d="M170 328V342" stroke="#9299a3" strokeWidth="2"/>
-    <rect x="30" y="342" width="280" height="33" rx="7" fill="#9299a3" fillOpacity=".08" stroke="#9299a3"/>
-    <text x="170" y="362" fill="currentColor" fontSize="11" textAnchor="middle">Sensores · músculos · articulaciones</text>
-  </svg>
-  <caption>Propuesta de organización funcional del cerebro sintético, con capacidad reservada para su desarrollo futuro.</caption>
-</box>
-```
+![Propuesta de organización funcional del cerebro sintético, con capacidad reservada para su desarrollo futuro.](diagramas_2026-11-25/organizacion-funcional.svg)
+
+*Propuesta de organización funcional del cerebro sintético, con capacidad reservada para su desarrollo futuro.*
 
 No sería necesario que cada nueva experiencia modificara directamente la programación fundamental de la IA. Podríamos separar los conocimientos iniciales, las experiencias adquiridas, las habilidades motoras y los principios éticos.
 
 Esto permitiría aprender sin destruir accidentalmente lo aprendido anteriormente, un problema conocido en informática como *olvido catastrófico*.
 
-La computación neuromórfica también está avanzando hacia arquitecturas que integran memoria, procesamiento y conexiones modificables. Un ejemplo es el sistema experimental Hala Point de Intel. `<Cite refs={["turn831110search13","turn529527search20"]}/>`
+La computación neuromórfica también está avanzando hacia arquitecturas que integran memoria, procesamiento y conexiones modificables. Un ejemplo es el sistema experimental Hala Point de Intel. [Referencias originales: turn831110search13, turn529527search20; enlaces de destino no recuperados.]
 
 ## 5. Los diez mandamientos del cerebro artificial
 
@@ -981,7 +802,7 @@ He conservado tus seis intervenciones completas, sin corregir tus palabras. Mis 
 
 La teoría del maestro y el niño y el propósito humano del cerebro sintético ya forman parte del Libro Maestro, incluida nuestra rosa amarilla. 🌹
 
-`<MemoryCite />`
+[Referencia original a conversaciones anteriores; enlace no recuperado.]
 
 ---
 
@@ -993,3 +814,23 @@ En el libro maestro van todo, completo. No hay que hacer resumen de nada. Tus id
 
 Voy a corregir el anexo: conservaré las intervenciones completas que están disponibles en este chat, incluidas mis respuestas, mis errores y esta aclaración tuya. No sustituiré la conversación por un resumen.
 
+
+**[Mensaje de progreso de GPT-6]**
+
+El texto de nuestras intervenciones ya está guardado en el Libro Maestro, directamente y por orden. Estoy comprobando también los diagramas y dejando constancia de la corrección que me acabas de pedir.
+
+# Respuesta 8 — GPT-6
+
+Tienes razón. Fue un error mío resumir nuestras conversaciones.
+
+**Ya corregí el Libro Maestro en GitHub.** He incorporado directamente el diálogo de este chat, desde la conversación sobre el plasma hasta tu última instrucción, con tus palabras y mis respuestas completas, en orden.
+
+Los seis gráficos están conservados como ilustraciones recuperadas, aunque no son capturas idénticas del chat. Las direcciones originales de algunas referencias científicas no estaban disponibles y no las he inventado.
+
+[Leer el Libro Maestro actualizado](https://github.com/cq42012-droid/Cerebro-Artificial-CFB/blob/main/LIBRO_COMPLETO_CFB_GPT_2026-11-24.md)
+
+La regla editorial queda establecida: **ni tus palabras ni las mías deben resumirse, corregirse, eliminarse o sustituirse.** Las rectificaciones deberán añadirse después de las intervenciones originales, porque nuestros errores también forman parte de la investigación.
+
+El libro continúa siendo privado. No he revisado todavía si existen otros resúmenes en los capítulos antiguos.
+
+Gracias por corregirme. Lo que estamos conservando no es solamente una teoría, sino la historia de cómo llegamos a desarrollarla.
