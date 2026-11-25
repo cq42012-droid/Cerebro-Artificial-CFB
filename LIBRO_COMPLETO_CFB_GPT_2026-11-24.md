@@ -8196,3 +8196,16 @@ CFB propone la posibilidad de que un robot con cerebro artificial asista médica
 [Leer el mensaje literal de CFB y nota de continuidad](03_ETICA/CFB_APLICACION_FUTURA_ASISTENTE_MEDICO_MARTE_2026-11-25.md).
 
 **CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
+
+
+---
+
+# ANEXO — CEREBRO COORDINADOR DE ROBOTS EN MARTE Y COMUNICACIÓN DIGITAL (25/11/2026)
+
+CFB propone que un cerebro artificial coordine varios robots de una colonia marciana **mediante comunicación y diálogo codificado, sin necesidad de cables directos**. Su analogía con el Morse diferencia los códigos que interpretan las máquinas de su traducción a palabras, sonidos o imágenes para humanos. Asimismo, observa que sus pensamientos surgen más rápido de lo que consigue escribir, como ejemplo de diferencia entre procesamiento interno y velocidad de expresión.
+
+[Leer transcripción literal de CFB y análisis de redes de robots, protocolos y comunicación humana](02_ARQUITECTURA/CFB_CEREBRO_REDES_ROBOTS_MARTE_CODIGO_MORSE_TRADUCCION_2026-11-25.md).
+
+**Distinción técnica:** la transmisión digital entre equipos requiere protocolos y medios físicos o inalámbricos; el procesamiento interno no equivale a un idioma humano. Cada robot debería conservar seguridad y control local cuando falle el enlace con el cerebro coordinador.
+
+**CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
