@@ -8146,3 +8146,16 @@ Yo empezaría por una sola articulación de un dedo, después por una mano y fin
 **La idea es imitar el funcionamiento de la naturaleza, no utilizar el organismo biológico para construir al humanoide.** Las fibras vegetales no vivas y los materiales inspirados en ellas quedan como posibilidades de estudio, sin autorizar tejidos humanos o animales.
 
 He incorporado tu aclaración y esta respuesta completas al [Libro Maestro](https://github.com/cq42012-droid/Cerebro-Artificial-CFB/blob/main/LIBRO_COMPLETO_CFB_GPT_2026-11-24.md), con las referencias científicas y sin borrar mi interpretación anterior. El proyecto continúa privado.
+
+
+---
+
+# ANEXO — SOPORTE DEL CEREBRO ARTIFICIAL MEDIANTE LÍQUIDO REFRIGERANTE (25/11/2026)
+
+CFB propone que las redes de neuronas electrónicas, formadas por núcleos esféricos y cuerpos X enlazados con filamentos flexibles, se sostengan en la cavidad craneal mediante un líquido que además sirva como refrigerante.
+
+[Consultar intervención literal y análisis diferenciado de flotación, inmersión dieléctrica y sujeción](02_ARQUITECTURA/CFB_SOPORTE_POR_FLOTACION_LIQUIDO_REFRIGERANTE_CRANEO_2026-11-25.md).
+
+**Evaluación provisional:** el efecto de flotación tiene antecedente biológico en el líquido cefalorraquídeo y la inmersión dieléctrica tiene precedentes industriales, pero todavía se necesitaría una retícula flexible que limite desplazamientos, circulación, intercambiador de calor y pruebas de compatibilidad. No demuestra que sea factible fabricar la neurona esférica ni el cerebro entero.
+
+**CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
