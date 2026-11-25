@@ -8377,3 +8377,16 @@ Un capacitor requiere conductores separados por dieléctrico, puede colaborar co
 [Leer el mensaje literal de CFB y notas técnicas con fuentes](02_ARQUITECTURA/CFB_CUERPO_X_CAPACITANCIA_IM_RS_CP_PI_2026-11-25.md).
 
 **CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
+
+
+---
+
+# ANEXO — DEFINICIONES DE CFB: IM, RS, Cp, MI Y π (25/11/2026)
+
+CFB aclara explícitamente las siglas y relaciones de su hipótesis del cuerpo X y núcleo esférico: **IM = impedancia**, **RS = ruido suspendido («ruido blanco»)**, **Cp = capacidad**, **MI = magnetismo y fricción**. Explica que **π** está asociado en su planteamiento a la circunferencia del núcleo o al espacio/capacidad que ocupa; conserva la expresión previa «IM x RS / Cp = ( ) - pi» y menciona «capacidad = x - pi».
+
+**Aclaración técnica separada:** π no tiene dimensiones; las relaciones entre impedancia, ruido, capacitancia y geometría aún requieren unidades, materiales, radios y un término de resultado definido. El final literal de su mensaje «que pi a» quedó incompleto y no se suple por conjetura.
+
+[Leer formulación textual literal de CFB, glosario y notas dimensionales](02_ARQUITECTURA/CFB_DEFINICIONES_IM_RS_CP_MI_PI_GEOMETRIA_NUCLEO_2026-11-25.md).
+
+**CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
