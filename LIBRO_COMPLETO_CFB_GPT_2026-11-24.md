@@ -8220,3 +8220,14 @@ CFB pregunta cuántos transistores podrían entrar en un núcleo esférico del t
 [Leer mensaje literal de CFB, fórmulas, fuentes y advertencias](02_ARQUITECTURA/CFB_CANTIDAD_TRANSISTORES_ESFERA_NEURONAL_GPU_REFERENCIA_2026-11-25.md).
 
 **CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
+
+
+---
+
+# ANEXO — MULTIPLICACIÓN DE TRANSISTORES POR NEURONAS HUMANAS (25/11/2026)
+
+CFB retoma la metáfora conceptual «1+1=3» como cooperación de neuronas y solicita multiplicar la población humana estimada de unos **86.000 millones de neuronas** por las cifras hipotéticas de transistores de nuestros modelos esféricos. Con 65.000 transistores por unidad, serían **5,59 × 10^15**; con 145.000, **1,247 × 10^16**; con 258.000, **2,2188 × 10^16**. Son cálculos de extrapolación, no dimensiones fabricables ni pruebas de equivalencia con un cerebro humano.
+
+[Leer el mensaje literal de CFB, tabla de multiplicaciones y fuentes científicas](02_ARQUITECTURA/CFB_MULTIPLICACION_86000_MILLONES_NEURONAS_TRANSISTORES_2026-11-25.md).
+
+**CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
