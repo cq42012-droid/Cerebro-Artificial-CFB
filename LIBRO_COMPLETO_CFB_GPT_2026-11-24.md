@@ -8170,3 +8170,18 @@ CFB deja para **una etapa posterior** el estudio detallado de columna y médula 
 [Leer la transcripción literal y la nota de continuidad](02_ARQUITECTURA/CFB_CEREBELO_CONEXIONES_INTERMEDIAS_CERVICALES_PROVISIONALES_2026-11-25.md).
 
 **CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
+
+
+---
+
+# ANEXO DE INVESTIGACIÓN — ÉTICA MÉDICA Y CIRUGÍA ROBÓTICA EN EL ESPACIO (25/11/2026)
+
+CFB solicita estudiar ética médica para que el futuro cerebro artificial pueda operar en entornos sanitarios o espaciales, incluso valorar la idea de un robot que asista a pacientes a bordo de una estación espacial, con o sin asistencia desde la Tierra. Se revisaron fuentes primarias: Código Internacional de Ética Médica de la Asociación Médica Mundial, Declaración de Lisboa, OMS sobre IA sanitaria, FDA sobre dispositivos quirúrgicos autónomos y teleoperados, y NASA sobre medicina autónoma y demostraciones quirúrgicas simuladas a bordo de la ISS.
+
+**La intervención completa de CFB se preserva literalmente**, junto a comparaciones con los Diez Mandamientos CFB–GPT, límites técnicos, consentimiento, autonomía, confidencialidad, responsabilidad y protocolos de validación.
+
+[Leer la investigación y sus fuentes](03_ETICA/CFB_ETICA_MEDICA_ROBOT_QUIRURGICO_ESPACIO_2026-11-25.md).
+
+**Conclusión preliminar:** ninguna norma ética permite deducir que una IA deba operar sin permiso o sin evaluación clínica. Las pruebas en la ISS han sido simulaciones; la FDA continúa examinando riesgos de autonomía y control remoto. Toda posible actividad quirúrgica futura necesitaría validación específica, marco jurídico, consentimiento, medidas de seguridad y responsabilidad profesional.
+
+**CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
