@@ -8209,3 +8209,14 @@ CFB propone que un cerebro artificial coordine varios robots de una colonia marc
 **Distinción técnica:** la transmisión digital entre equipos requiere protocolos y medios físicos o inalámbricos; el procesamiento interno no equivale a un idioma humano. Cada robot debería conservar seguridad y control local cuando falle el enlace con el cerebro coordinador.
 
 **CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
+
+
+---
+
+# ANEXO — CÁLCULO DE TRANSISTORES EN UNA NEURONA ESFÉRICA (25/11/2026)
+
+CFB pregunta cuántos transistores podrían entrar en un núcleo esférico del tamaño físico del cuerpo de una neurona. Comparación matemática con densidad media de la GPU NVIDIA GB202: 92.200 millones de transistores / 750 mm², sin representar un método ya demostrado de fabricación esférica. Secciones máximas de 10, 15 y 20 µm: aproximadamente 9.700, 21.700 y 38.600 transistores equivalentes; una ilustración geométrica de diez estratos da unos 65.000, 145.000 y 258.000 equivalentes, respectivamente, **sin reservar componentes de alimentación, aislamiento, memoria, conexiones o refrigeración**.
+
+[Leer mensaje literal de CFB, fórmulas, fuentes y advertencias](02_ARQUITECTURA/CFB_CANTIDAD_TRANSISTORES_ESFERA_NEURONAL_GPU_REFERENCIA_2026-11-25.md).
+
+**CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
