@@ -8277,3 +8277,16 @@ CFB declara el propósito de conservar el proyecto como **estudio de ciencia fic
 [Leer declaración textual íntegra de CFB, diferenciación técnica y fuentes](02_ARQUITECTURA/CFB_RESERVA_NEURONAL_SEIS_CAPAS_CEREBELO_ESTUDIO_CIENCIA_FICCION_2026-11-25.md).
 
 **CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
+
+
+---
+
+# ANEXO — CAPAS CEREBRALES, CAPAS ELECTRÓNICAS Y METÁFORA «1+1=3» (25/11/2026)
+
+CFB destaca la analogía y la tensión entre seis capas de neocorteza y múltiples capas electrónicas, y propone imaginar una capacidad extraordinaria a través de apilamiento de componentes, con su metáfora «1+1=3». El mensaje incluye la idea especulativa de «más de una trillon de gpu o cpu»; se conserva textualmente sin elevarla a cálculo de ingeniería probado.
+
+[Leer palabras literales de CFB y notas conceptuales de GPT-6](02_ARQUITECTURA/CFB_CAPAS_COMPARACION_GPU_CPU_EMERGENCIA_1MAS1_2026-11-25.md).
+
+**Precisión:** capas histológicas y capas de chip no son equivalentes, aunque pueden inspirar soluciones; emergencia no modifica la aritmética y el número de CPU/GPU completos no se deduce del número de transistores.
+
+**CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
