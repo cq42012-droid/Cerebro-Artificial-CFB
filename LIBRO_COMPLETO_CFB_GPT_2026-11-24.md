@@ -7116,3 +7116,16 @@ CFB corrige la escala del modelo: una neurona electrónica propuesta **no alberg
 **Nota editorial:** este anexo rectifica la interpretación de las seis funciones del cerebro sin borrar los documentos históricos. Ninguna afirmación implica que la arquitectura esté construida o validada.
 
 **CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
+
+
+---
+
+# RECTIFICACIÓN DE ATRIBUCIÓN — CFB NO AFIRMÓ QUE UNA SOLA NEURONA FUERA EL CEREBRO COMPLETO (25/11/2026)
+
+**Conclusión de revisión del material accesible:** no se ha encontrado una afirmación de CFB en tal sentido. Sus formulaciones documentadas proponen neuronas o microprocesadores elementales que **se agrupan y conectan** para constituir redes y módulos funcionales de un cerebro artificial. La confusión entre la unidad elemental y las seis funciones globales provino de una interpretación de GPT-6 y no debe atribuirse a CFB.
+
+**La intervención literal completa de CFB, la revisión de fuentes concretas y la rectificación expresa de GPT-6 están archivadas aquí:** [Rectificación: neurona individual no equivale a cerebro completo](02_ARQUITECTURA/CFB_RECTIFICACION_AUTORIA_NEURONA_NO_ES_CEREBRO_2026-11-25.md).
+
+No se borran las respuestas históricas, pero cualquier lector debe interpretar la nota anterior titulada «Corrección: una neurona no contiene las seis funciones» como **corrección del asistente**, no como retractación del autor. Los chats históricos aún no recuperados no permiten afirmaciones absolutas sobre cada palabra dicha durante los últimos seis meses.
+
+**CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
