@@ -7087,3 +7087,18 @@ CFB plantea construir el procesador **desde un transistor central hacia capas tr
 **Conclusión provisional:** se pueden investigar vías de alimentación y retorno eléctrico aisladas, por analogía con redes de interconexión 3D; no hay demostración del módulo esférico. Su fabricación, refrigeración y eventual rotación quedan por resolver.
 
 **CFB y GPT-6 · PRIVADO — NO PUBLICAR.**
+
+
+---
+
+# ANEXO DE CONTINUIDAD — MEMBRANA, TRANSISTOR DE ENTRADA Y MEMORIA SENSORIAL (25/11/2026)
+
+CFB describe una **membrana ultradelgada aislante, autorrenovable y refrigerante**, un **transistor central de baja tensión** que permitiría o bloquearía la entrada de impulsos, la distribución a las capas interiores y el almacenamiento de señales sensoriales en el cuerpo X/cubo. También propone el aprendizaje del habla y el movimiento, la generación de recuerdos y posibles procesos de sueño artificial, manteniendo el cuerpo externo de la neurona como geometría abierta.
+
+**El texto literal completo de CFB se archiva sin correcciones**, con revisión de los capítulos anteriores, distinción de hipótesis y hechos y enlaces a investigaciones.
+
+[Leer el documento íntegro y sus referencias](02_ARQUITECTURA/CFB_MEMBRANA_TERMOAISLANTE_TRANSISTOR_ENTRADA_MEMORIA_SENSORIAL_2026-11-25.md).
+
+**Nota:** los capítulos anteriores ya proponen membranas ultrafinas, aislantes y potencialmente autorreparables, pero no prueban que una única membrana combine todas las propiedades para esta arquitectura. La disipación necesita una ruta de calor hacia fuera. Un transistor único puede requerir circuitería adicional para entrada y distribución confiables.
+
+**CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
