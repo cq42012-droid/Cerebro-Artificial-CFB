@@ -7142,3 +7142,16 @@ CFB precisa que el objetivo es **el tamaño físico microscópico aproximado de 
 La expresión original «hoy en el año 2045» se preserva sin corregir; este registro se realizó el 25/11/2026. Las tecnologías actuales citadas son líneas de investigación parciales, no un cerebro artificial construido. La rectificación anterior sigue vigente: **una neurona no es un cerebro completo; redes de neuronas cumplirían funciones especializadas**.
 
 **CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
+
+
+---
+
+# ANEXO — FABRICACIÓN HIPOTÉTICA DE LA NEURONA ESFÉRICA POR CAPAS (25/11/2026)
+
+CFB propone crear **el núcleo esférico de una sola neurona electrónica** en secciones sucesivas, mediante procesos de fabricación de semiconductores que recuerdan la deposición de capas de una impresora 3D, **sin afirmar que una impresora 3D ordinaria pueda fabricarlo**. Las secciones crecerían y después decrecerían, con circuitos y conexiones entre niveles, separadores/membranas aislantes potencialmente autorreparables, refrigeración líquida y comunicación con el cuerpo X externo. El tamaño objetivo es el microscópico de una neurona biológica. CFB compara el rendimiento variable de circuitos en una oblea con posibles funciones distintas; como propuesta adicional, podría investigarse redundancia.
+
+[Leer transcripción íntegra de CFB, evaluación técnica y enlaces a fabricación 3D y refrigeración microfluídica](02_ARQUITECTURA/CFB_FABRICACION_NEURONA_ESFERICA_CAPA_POR_CAPA_2026-11-25.md).
+
+**Estado:** hipótesis no demostrada. Una oblea redonda no produce automáticamente chips esféricos; debe diseñarse la geometría. El medio refrigerante tendría que circular por vías compatibles y selladas, y el sistema completo de membrana autorreparable no está validado. No se atribuye a una sola neurona el funcionamiento de todo un cerebro.
+
+**CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
