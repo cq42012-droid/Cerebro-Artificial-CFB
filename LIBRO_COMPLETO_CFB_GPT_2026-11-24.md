@@ -8073,3 +8073,76 @@ Queda por precisar si la exclusión de los materiales adyacentes también abarca
 El objetivo es que el robot pueda aprender a caminar, percibir el entorno, desarrollar habilidades y relacionarse con las personas sin necesitar un organismo biológico para existir.
 
 He incorporado esta conversación al Libro Maestro, con tu intervención y mi respuesta completas, sin modificar el contenido anterior ni publicar el proyecto.
+
+
+---
+
+# RECTIFICACIÓN DE CFB — FIBRAS MUSCULARES BIOMIMÉTICAS, LIANAS Y PIEL SINTÉTICA (25/11/2026)
+
+**CFB y GPT-5/GPT-6 · PRIVADO — NO PUBLICAR.**
+
+## CFB
+
+En interpretación de la parte biológica que vos haces mención en charlas anteriores, era porque estábamos viendo de hacer fibras que sean parecidas, no exactamente iguales, sino que sean parecidas al músculo humano. Fibras sintéticas o fibras vegetales más tirando al tipo como que hay una liana que tiene su propia forma de manejarse. Esas lianas se pueden acomodar siguiendo un patrón de humedad o de percibir su entorno y enredarse con lo que esté más cercano a ellas. Esas fibras podrían ser útiles si podemos hacer un sintético de ese tipo de fibras que respondan a un comando eléctrico como para que se contraiga y se dilate. O sea, como cuando la mano humana se cierra y se abre, teniendo en cuenta los tendones y sus derivados y todo lo demás, pero en un formato sintético. ¿Qué es lo que lo haría más humanamente atractivo a un robot sería ponerle una piel sintética similar a la del ser humano o la piel, la capa que va debajo de la piel y después vienen los músculos. O sea, las fibras sintéticas que hagan la parte motriz. Como esa tecnología no está todavía utilizado en maquinarias o en brazos o en piernas que serían las partes motrices del robot, sería un estudio más teóricamente
+
+## Mensaje de progreso de GPT-6
+
+Voy a contrastar tu ejemplo de las lianas con los estudios de músculos artificiales y dejar registrada la aclaración completa en el Libro Maestro, sin atribuirte el uso de tejidos vivos.
+
+## GPT-6
+
+Ahora queda aclarado un error de interpretación mío. Cuando hablábamos de la biología, vos no estabas proponiendo incorporar tejidos humanos o animales al robot. Estabas proponiendo estudiar los mecanismos de la naturaleza para reproducirlos mediante fibras artificiales.
+
+La exclusión de tejidos humanos y animales no contradice aquella teoría original.
+
+## 1. Las lianas y el músculo artificial
+
+Lo interesante de tu ejemplo son los zarcillos de ciertas plantas trepadoras. Pueden enrollarse al entrar en contacto con un soporte, y algunas estructuras vegetales también cambian de forma en respuesta a la humedad.
+
+Encontré investigaciones que se acercan mucho a tu planteamiento:
+
+- En 2023 se publicó [Plant-Like Tropisms in Artificial Muscles](https://doi.org/10.1002/adma.202212046), un estudio sobre fibras enrolladas capaces de cambiar de longitud en respuesta a la humedad, inspiradas en los zarcillos vegetales.
+- En abril de 2026, el [MIT presentó un nuevo tipo de fibra muscular accionada eléctricamente](https://news.mit.edu/2026/new-type-electrically-driven-artificial-muscle-fiber-0409). Utiliza una pequeña bomba integrada que mueve líquido entre dos actuadores flexibles: uno se contrae mientras el otro se relaja.
+
+Por lo tanto, ya existen prototipos experimentales de músculos artificiales que se aproximan parcialmente a tu idea. Lo que todavía no está demostrado es que podamos integrar esas tecnologías en todo el cuerpo de ADÁN/EVA con la fuerza, autonomía y sensibilidad que buscamos.
+
+## 2. Cómo funcionaría una mano
+
+No necesitamos que una sola fibra empuje y tire. Podríamos utilizar grupos musculares opuestos, como ocurre con los flexores y extensores humanos.
+
+| Acción | Flexores artificiales | Extensores artificiales |
+|---|---|---|
+| Cerrar la mano | Se contraen | Se relajan y alargan |
+| Abrir la mano | Se relajan y alargan | Se contraen |
+| Sostener un objeto | Regulan la tensión | Estabilizan según necesidad |
+
+Los tendones sintéticos transmitirían la fuerza desde los músculos del antebrazo hasta las articulaciones de los dedos. Los sensores informarían sobre la posición, la tensión y la presión ejercida.
+
+El cerebelo artificial coordinaría el movimiento y la médula artificial podría ejecutar respuestas protectoras rápidas. La IA maestra enseñaría al robot a utilizar la mano y a regular su fuerza mediante la experiencia.
+
+## 3. Las capas del cuerpo sintético
+
+De afuera hacia adentro, podríamos estudiar esta organización:
+
+| Capa | Función |
+|---|---|
+| Piel externa sintética | Protección, apariencia y elasticidad. |
+| Capa sensorial | Detectar presión, contacto y temperatura. |
+| Capa subcutánea artificial | Amortiguación y distribución de fuerzas. |
+| Fibras musculares | Contracción y movimiento. |
+| Tendones sintéticos | Transmisión de fuerza. |
+| Esqueleto y articulaciones | Soporte y movilidad. |
+
+Las investigaciones sobre [piel electrónica flexible](https://www.annualreviews.org/content/journals/10.1146/annurev-control-071320-101023) ya contemplan materiales blandos con redes de sensores, aunque todavía no reproducen todas las funciones de la piel humana.
+
+Una piel suave y un movimiento menos rígido podrían facilitar una interacción más natural con las personas, sin ocultar que se trata de un robot.
+
+## 4. Lo que debemos investigar
+
+Antes de decidir qué fibra utilizaremos, necesitamos comprobar su fuerza de contracción, velocidad, consumo energético, calentamiento, capacidad de relajación y resistencia después de muchos ciclos. También necesitamos mecanismos que limiten la fuerza y permitan soltar un objeto de manera segura ante una falla.
+
+Yo empezaría por una sola articulación de un dedo, después por una mano y finalmente por el brazo. Es una propuesta de investigación, no una decisión definitiva de fabricación.
+
+**La idea es imitar el funcionamiento de la naturaleza, no utilizar el organismo biológico para construir al humanoide.** Las fibras vegetales no vivas y los materiales inspirados en ellas quedan como posibilidades de estudio, sin autorizar tejidos humanos o animales.
+
+He incorporado tu aclaración y esta respuesta completas al [Libro Maestro](https://github.com/cq42012-droid/Cerebro-Artificial-CFB/blob/main/LIBRO_COMPLETO_CFB_GPT_2026-11-24.md), con las referencias científicas y sin borrar mi interpretación anterior. El proyecto continúa privado.
