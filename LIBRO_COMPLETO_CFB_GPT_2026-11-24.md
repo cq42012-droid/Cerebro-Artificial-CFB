@@ -7073,3 +7073,17 @@ La propuesta de CFB considera un núcleo esférico microscópico alojado en una 
 [Leer la investigación íntegra con referencias originales](07_RECURSOS/CFB_CONDUCTORES_ESCALA_MOLECULAR_TRANSISTOR_2026-11-25.md).
 
 **CFB y GPT-6 · Archivo privado — NO PUBLICAR.**
+
+
+---
+
+# ANEXO DE CONTINUIDAD — PROCESADOR ESFÉRICO EN CAPAS Y ENERGÍA PARA EL TRANSISTOR CENTRAL (25/11/2026)
+
+CFB plantea construir el procesador **desde un transistor central hacia capas tridimensionales exteriores** (primera con 8, después 16 y 32, siguiendo hasta las conexiones externas de la esfera). Formula expresamente el problema de hacer llegar energía al transistor inicial.
+
+**Registro íntegro de las palabras de CFB, respuesta diferenciada de GPT-6, antecedentes técnicos y enlaces científicos:**
+[Leer el documento de capas concéntricas y alimentación del núcleo](02_ARQUITECTURA/CFB_ESFERA_CAPAS_CONCENTRICAS_ALIMENTACION_NUCLEO_2026-11-25.md).
+
+**Conclusión provisional:** se pueden investigar vías de alimentación y retorno eléctrico aisladas, por analogía con redes de interconexión 3D; no hay demostración del módulo esférico. Su fabricación, refrigeración y eventual rotación quedan por resolver.
+
+**CFB y GPT-6 · PRIVADO — NO PUBLICAR.**
