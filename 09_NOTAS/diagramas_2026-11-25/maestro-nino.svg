@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Arial,sans-serif" color="#222" viewBox="0 0 340 340" width="680"><rect width="100%" height="100%" fill="white"/>
+    <defs>
+      <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto-start-reverse"><path d="M0 0L6 3L0 6Z" fill="#9299a3"/></marker>
+    </defs>
+    <rect x="70" y="7" width="200" height="81" rx="12" fill="#4788c9" fill-opacity=".13" stroke="#4788c9"/>
+    <text x="170" y="28" font-size="14" font-weight="bold" fill="currentColor" text-anchor="middle">IA — EL MAESTRO</text>
+    <g fill="currentColor" font-size="11" text-anchor="middle">
+      <text x="170" y="46">Conocimientos previos</text>
+      <text x="170" y="60">Razonamiento y decisiones</text>
+      <text x="170" y="74">Principios éticos</text>
+    </g>
+    <path d="M170 88V112" stroke="#9299a3" stroke-width="2" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+    <rect x="23" y="115" width="294" height="99" rx="12" fill="#9299a3" fill-opacity=".08" stroke="#9299a3"/>
+    <text x="170" y="133" fill="currentColor" font-size="12" font-weight="bold" text-anchor="middle">CEREBRO SINTÉTICO</text>
+    <rect x="35" y="145" width="120" height="55" rx="9" fill="#4788c9" fill-opacity=".17" stroke="#4788c9"/>
+    <rect x="185" y="145" width="120" height="55" rx="9" fill="#35977c" fill-opacity=".17" stroke="#35977c"/>
+    <path d="M156 173H183" stroke="#9299a3" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+    <g fill="currentColor" text-anchor="middle" font-size="11">
+      <text x="95" y="167" font-weight="bold">Administrar</text>
+      <text x="95" y="185">Organizar recursos</text>
+      <text x="245" y="167" font-weight="bold">Procesar</text>
+      <text x="245" y="185">Aprender y resolver</text>
+    </g>
+    <path d="M170 214V239" stroke="#9299a3" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+    <rect x="70" y="242" width="200" height="88" rx="12" fill="#35977c" fill-opacity=".13" stroke="#35977c"/>
+    <text x="170" y="263" text-anchor="middle" fill="currentColor" font-size="14" font-weight="bold">ROBOT — EL NIÑO</text>
+    <g fill="currentColor" text-anchor="middle" font-size="11">
+      <text x="170" y="281">Experiencia física</text>
+      <text x="170" y="295">Aprendizaje sensorial y motor</text>
+      <text x="170" y="309">Adaptación al entorno</text>
+    </g>
+  </svg>
