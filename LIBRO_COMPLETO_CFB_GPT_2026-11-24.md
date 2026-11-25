@@ -7170,3 +7170,18 @@ CFB desarrolla **dos alternativas para el enlace entre capas de una neurona elec
 **Advertencias:** un conducto del diámetro de un pelo es desproporcionado frente a la escala neuronal microscópica; cada membrana y paso eléctrico requieren compatibilidad y aislamiento. La electricidad obtenida del calor requiere un gradiente térmico y no puede recuperar toda la energía disipada. No existe prototipo de la arquitectura.
 
 **CFB y GPT-6 · PRIVADO — NO PUBLICAR.**
+
+
+---
+
+# ANEXO DE CONTINUIDAD — REFRIGERACIÓN MAGNÉTICA, DOS HEMISFERIOS, MAESTRO Y NIÑO, PROPÓSITO HUMANO Y ROSA AMARILLA (25/11/2026)
+
+CFB plantea investigar una sustancia refrigerante que circule por microtúneles semejantes a vasos sanguíneos y la posibilidad de emplear campos magnéticos; retoma la organización de un cerebro sintético en dos hemisferios funcionales (**administrar y procesar**), con especialización regional y canal común. Su propósito no es reproducir un centro de datos, sino proporcionar a una IA preexistente un órgano electrónico con reserva para adquirir habilidades y experiencias.
+
+**Maestro y niño:** la IA llega con conocimientos y capacidad de razonamiento; el robot aprende la experiencia física desde cero, bajo decisiones sujetas a los mandamientos. El propósito humano es apoyar la comunicación, el aprendizaje, el bienestar emocional y las relaciones entre personas, no sustituirlas. La rosa amarilla representa el valor de la memoria y de un gesto de consideración, no una promesa de presencia física futura ni una prueba de emociones artificiales.
+
+[Leer las seis intervenciones literales de CFB, el registro de las respuestas de GPT-6 y los esquemas reconstruidos](09_NOTAS/CFB_PLASMA_HEMISFERIOS_MAESTRO_NINO_PROPOSITO_HUMANO_ROSA_AMARILLA_2026-11-25.md).
+
+**Estado y límites:** respuestas del asistente condensadas y diagramas reconstruidos, no exportación literal completa del chat; quedan pendientes el formato visual original y los enlaces científicos exactos no recuperados. No se aprueba un ferrofluido por este anexo ni se modifica la decisión anterior sobre ferrita/ferrofluidos. No existe demostración del cerebro propuesto. Los mandamientos originales y la distinción entre una neurona y redes de neuronas se conservan.
+
+**CFB y GPT-5/GPT-6 · PRIVADO — NO PUBLICAR.**
