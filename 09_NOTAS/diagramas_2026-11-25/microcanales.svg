@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Arial,sans-serif" color="#222" viewBox="0 0 340 260" width="680"><rect width="100%" height="100%" fill="white"/>
+    <defs>
+      <marker id="cold" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#3595df"/></marker>
+      <marker id="hot" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#df6551"/></marker>
+    </defs>
+    <circle cx="170" cy="119" r="85" fill="#8d9299" fill-opacity=".14" stroke="#858b95" stroke-width="1.4"/>
+    
+      <circle cx="170" cy="119" r="74" fill="none" stroke="#9299a5" stroke-width="6"/>
+    
+      <circle cx="170" cy="119" r="62" fill="none" stroke="#9299a5" stroke-width="6"/>
+    
+      <circle cx="170" cy="119" r="50" fill="none" stroke="#9299a5" stroke-width="6"/>
+    
+      <circle cx="170" cy="119" r="38" fill="none" stroke="#9299a5" stroke-width="6"/>
+    
+      <circle cx="170" cy="119" r="26" fill="none" stroke="#9299a5" stroke-width="6"/>
+    
+      <circle cx="170" cy="119" r="14" fill="none" stroke="#9299a5" stroke-width="6"/>
+    
+    <g fill="none" stroke-width="3">
+      <path d="M45 221 V44 Q45 26 62 26 H108 V51 Q108 72 128 83 L153 108" stroke="#3595df" marker-end="url(#cold)"/>
+      <path d="M181 128 L210 154 Q232 173 232 191 V211 H295 V37" stroke="#df6551" marker-end="url(#hot)"/>
+      <path d="M81 119 H113 M115 62 L137 88 M170 38 V80 M219 63 L196 93 M250 119 H207 M170 160 V199" stroke="#3595df" stroke-width="2.2"/>
+    </g>
+    <circle cx="170" cy="119" r="8" fill="#818a97"/>
+    <text x="170" y="15" fill="currentColor" font-size="11" text-anchor="middle">Esfera de seis capas</text>
+    <text x="12" y="237" fill="#3595df" font-size="11">Entrada fría</text>
+    <text x="250" y="25" fill="#df6551" font-size="11">Salida caliente</text>
+    <text x="170" y="250" fill="currentColor" font-size="10" text-anchor="middle">Microcanales de circulación interna</text>
+  </svg>
