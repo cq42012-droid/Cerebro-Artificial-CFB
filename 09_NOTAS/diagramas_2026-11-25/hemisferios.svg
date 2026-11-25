@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" font-family="Arial,sans-serif" color="#222" viewBox="0 0 350 262" width="680"><rect width="100%" height="100%" fill="white"/>
+    <defs>
+      <pattern id="neurons" width="17" height="17" patternUnits="userSpaceOnUse">
+        <circle cx="8.5" cy="8.5" r="4.5" fill="none" stroke="currentColor" stroke-opacity=".25"/>
+        <path d="M8.5 0V4M8.5 13V17M0 8.5H4M13 8.5H17" stroke="currentColor" stroke-opacity=".2"/>
+      </pattern>
+    </defs>
+    <path d="M166 20C120 0 40 23 22 75C-4 125 22 194 78 213Q126 231 166 205Z" fill="#438acb" fill-opacity=".15" stroke="#438acb" stroke-width="1.7"/>
+    <path d="M184 20C230 0 310 23 328 75C354 125 328 194 272 213Q224 231 184 205Z" fill="#39a082" fill-opacity=".15" stroke="#39a082" stroke-width="1.7"/>
+    <path d="M166 20C120 0 40 23 22 75C-4 125 22 194 78 213Q126 231 166 205Z M184 20C230 0 310 23 328 75C354 125 328 194 272 213Q224 231 184 205Z" fill="url(#neurons)"/>
+    <rect x="161" y="48" width="28" height="147" rx="8" fill="#858b97" stroke="currentColor" stroke-opacity=".4"/>
+    
+      <path d="M147 61H203" stroke="#969ba4" stroke-width="3"/>
+    
+      <path d="M147 85H203" stroke="#969ba4" stroke-width="3"/>
+    
+      <path d="M147 109H203" stroke="#969ba4" stroke-width="3"/>
+    
+      <path d="M147 133H203" stroke="#969ba4" stroke-width="3"/>
+    
+      <path d="M147 157H203" stroke="#969ba4" stroke-width="3"/>
+    
+      <path d="M147 181H203" stroke="#969ba4" stroke-width="3"/>
+    
+    <rect x="32" y="54" width="116" height="116" rx="10" fill="#438acb" fill-opacity=".93"/>
+    <rect x="202" y="54" width="116" height="116" rx="10" fill="#297e66" fill-opacity=".95"/>
+    <g fill="white" text-anchor="middle" font-size="11">
+      <text x="90" y="74" font-weight="bold" font-size="13">ADMINISTRAR</text>
+      <text x="90" y="96">Organizar</text>
+      <text x="90" y="111">Priorizar</text>
+      <text x="90" y="126">Distribuir</text>
+      <text x="90" y="141">Supervisar</text>
+      <text x="90" y="156">Coordinar</text>
+      <text x="260" y="74" font-weight="bold" font-size="13">PROCESAR</text>
+      <text x="260" y="96">Calcular</text>
+      <text x="260" y="111">Interpretar</text>
+      <text x="260" y="126">Razonar</text>
+      <text x="260" y="141">Crear</text>
+      <text x="260" y="156">Experimentar</text>
+    </g>
+    <text x="175" y="232" text-anchor="middle" font-size="11" fill="currentColor">Canal central de comunicación</text>
+    <text x="175" y="251" text-anchor="middle" font-size="12" font-weight="bold" fill="currentColor">Una sola inteligencia artificial</text>
+  </svg>
