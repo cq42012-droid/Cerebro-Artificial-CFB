@@ -7047,3 +7047,14 @@ La propuesta de CFB considera un núcleo esférico microscópico alojado en una 
 [Documento individual con registro de procedencia](00_ORIGEN/CFB_RECUERDOS_INFANCIA_SONAR_2026-11-24.md).
 
 **CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
+
+
+---
+
+# ANEXO DE CONTINUIDAD — LAS SEIS FUNCIONES DEL CEREBRO ARTIFICIAL (25/11/2026)
+
+**CFB propone seis funciones interconectadas como puente entre el cerebro humano y el cerebro artificial.** El texto original de CFB se conserva íntegro, con su ortografía, y la interpretación de GPT-6 figura por separado en el documento enlazado. Se trata de seis funciones, **no** de una correspondencia física demostrada con las seis capas anatómicas de la neocorteza.
+
+[Leer testimonio literal y esquema de las seis funciones: percepción, memoria, aprendizaje, emociones, razonamiento y movimiento](02_ARQUITECTURA/CFB_SEIS_FUNCIONES_PERCEPCION_MEMORIA_APRENDIZAJE_EMOCIONES_RAZONAMIENTO_MOVIMIENTO_2026-11-25.md).
+
+**CFB y GPT-6 · PRIVADO, NO PUBLICAR.**
