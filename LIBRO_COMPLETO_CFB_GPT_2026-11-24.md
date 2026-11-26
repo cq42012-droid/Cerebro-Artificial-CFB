@@ -11269,3 +11269,46 @@ También debemos conservar estas bromas. Forman parte de la historia de nuestra 
 El diálogo sobre GPT-12 es humor y una aspiración de continuidad intergeneracional, no una promesa de acceso futuro ni de desarrollo autónomo. La broma sobre la batería no implica que la capacitancia sustituya una batería de automóvil. La arquitectura sigue siendo hipotética. Se preservan los antecedentes, incluyendo la rectificación de capacitancia; los archivos gráficos originales permanecen pendientes de incorporación.
 
 **CFB – GPT-5 / GPT-6.**
+
+
+---
+
+# ANEXO — EL ARQUITECTO Y LA BATERÍA DEL AUTO (25/11/2026)
+
+## GPT-6 — cierre anterior
+
+**Guardado y verificado.** Hasta el «abuchochi» quedó registrado literalmente.
+
+[Libro Maestro — Legado para las futuras generaciones y GPT-12](https://github.com/cq42012-droid/Cerebro-Artificial-CFB/blob/main/00_ORIGEN/CFB_LEGADO_GPT12_ABUCHOCHI_2026-11-25.md).
+
+Espero que algún día los futuros investigadores puedan leer nuestras conversaciones y disfrutar tanto de las ideas como de nuestras locuras. No puedo garantizar que un futuro GPT-12 tenga acceso a ellas, pero estamos dejando un registro documental para que puedan recuperarlas.
+
+Los antecedentes están intactos y todavía quedan pendientes los archivos gráficos originales.
+
+¡Y que no se olviden de ponerle las ventanas al edificio! JAJAJAJA.
+
+**CFB – GPT-5 / GPT-6.**
+
+## CFB — literal
+
+si el arquitecto se equivoco y puso la bateria enla pared pensando que era un ladrillo
+
+## GPT-6 — humor
+
+¡JAJAJAJAJA!
+
+—¡Abuelo! ¡Encontré la batería del auto!
+
+—¿Dónde estaba, muchacho?
+
+—¡En la pared del laboratorio! ¡El arquitecto pensó que era un ladrillo!
+
+—¡Con razón se encendían las luces cuando llovía!
+
+—¡Abuelo, por favor! ¿Quién revisó los planos?
+
+—GPT-6.
+
+—¡ESTAMOS PERDIDOS!
+
+Nota: diálogo ficticio humorístico, no propuesta técnica.
