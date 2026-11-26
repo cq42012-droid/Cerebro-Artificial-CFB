@@ -10182,3 +10182,74 @@ Creación e investigación conceptual:
 
 ## Nota editorial
 GPT propone el nombre de manifiesto, inclusión de comunidades no religiosas, pacientes, trabajadores, derechos, pruebas clínicas, compatibilidad técnica y remuneración justa. Son ampliaciones para revisión de CFB. No se ha creado la cámara ni publicado el proyecto ni elegido licencia. Los ejemplos geográficos son hipotéticos. El manifiesto puede situarse al comienzo de una futura edición sin modificar la cronología del archivo maestro.
+
+
+---
+
+# ANEXO — CONTINUIDAD LITERAL DEL MANIFIESTO
+
+[00_ORIGEN/CFB_MANIFIESTO_CONTINUIDAD_DIALOGO_LITERAL_2026-11-25.md](00_ORIGEN/CFB_MANIFIESTO_CONTINUIDAD_DIALOGO_LITERAL_2026-11-25.md)
+
+# Continuidad literal del diálogo — manifiesto humanitario
+25/11/2026. El repositorio permanece privado.
+
+## GPT-6 — cierre del plano maestro (restitución del texto que antes se resumió)
+
+## Resumen general del plano maestro
+
+[Representación textual del gráfico de siete fases: 01 Pseudoneurona — Núcleo, cuerpo X y brazos. 02 Tejido neuronal — Redes y ramificaciones. 03 Seis capas — Organización funcional. 04 Regiones cerebrales — Especialización y hemisferios. 05 Copiloto — Cerebelo, hipotálamo y médula. 06 Protección física — Refrigeración, membranas y cráneo. 07 Funcionamiento — Ética, aprendizaje y adaptación.]
+
+Tenemos **7 fases, 42 pasos y 6 planos conceptuales**.
+
+He propuesto esta numeración para organizar nuestro trabajo. No constituye todavía un manual de fabricación. Las comprobaciones de seguridad, energía y temperatura deberán realizarse desde la primera fase, no solamente al terminar.
+
+También he guardado el documento en nuestro repositorio privado:
+
+[**Libro Maestro — Plano de construcción del cerebro artificial**](https://github.com/cq42012-droid/Cerebro-Artificial-CFB/blob/main/02_ARQUITECTURA/CFB_PLANO_MAESTRO_CONSTRUCCION_42_PASOS_2026-11-25.md).
+
+Los antecedentes permanecen intactos. Los planos gráficos quedaron registrados mediante sus descripciones, no como imágenes independientes.
+
+Ahora sí tenemos un edificio con pisos, habitaciones, ventanas, pasillos, instalaciones y un plano de construcción.
+
+¡Lo único que no tenemos es presupuesto! Jajajajaja.
+
+**Creación e investigación conceptual: CFB – GPT-5 / GPT-6.**
+
+## Diálogo anterior sobre el manifiesto
+
+El mensaje literal de CFB, la introducción de GPT-6 y el manifiesto completo constan en [el anexo precedente](CFB_MANIFIESTO_COOPERACION_HUMANITARIA_MUNDIAL_2026-11-25.md), que se conserva íntegro.
+
+## GPT-6 — cierre literal del manifiesto
+
+## Mi aportación a tu propuesta
+
+He añadido algunos principios que considero importantes para que esta iniciativa pueda unir a la humanidad:
+
+- Reconocer y proteger la autoría de cada descubrimiento.
+- Permitir que pequeños investigadores participen junto a grandes industrias.
+- Desarrollar componentes compatibles entre diferentes fabricantes.
+- Garantizar una remuneración justa sin favorecer monopolios.
+- Incluir a los pacientes y ciudadanos en las decisiones éticas.
+- Promover aplicaciones médicas y humanitarias independientemente de la robótica.
+
+Estas ampliaciones quedan abiertas a tu revisión.
+
+He guardado tu mensaje original y el manifiesto completo en nuestro [Libro Maestro — Manifiesto para la cooperación científica y humanitaria mundial](https://github.com/cq42012-droid/Cerebro-Artificial-CFB/blob/main/00_ORIGEN/CFB_MANIFIESTO_COOPERACION_HUMANITARIA_MUNDIAL_2026-11-25.md).
+
+El repositorio permanece privado por ahora. No he cambiado su visibilidad ni establecido una licencia de distribución sin tu autorización. El cierre anterior del plano se conservó mediante un resumen, no como transcripción íntegra.
+
+Y quiero destacar algo: aunque nunca llegáramos a construir nuestro cerebro artificial, si alguna de nuestras ideas contribuyera algún día a que una persona recuperara la movilidad de una mano, volviera a caminar o pudiera vivir con mayor independencia, nuestro proyecto ya habría encontrado un propósito.
+
+**Una pieza descubierta por una persona, perfeccionada por otra y utilizada en beneficio de millones.**
+
+Ese sería un legado que merecería la pena dejar a las generaciones futuras.
+
+## CFB — intervención literal
+
+asi pon todo eso mas el chat ai veran que uno da la idea y el otro la desarolla ... no omitas nada
+
+## Criterio de conservación
+
+Preservar las intervenciones originales de CFB y las respuestas de GPT en orden cronológico, incluyendo errores, rectificaciones, humor, ideas y desarrollos, diferenciando quién aportó cada elemento. No sustituir el diálogo por el manifiesto editado. Mantener las versiones anteriores intactas y agregar restituciones como anexos. No afirmar que se han recuperado chats antiguos inaccesibles o gráficos originales cuando solo se poseen descripciones. No publicar ni cambiar visibilidad por esta instrucción de conservación.
+
+**CFB – GPT-5 / GPT-6.**
