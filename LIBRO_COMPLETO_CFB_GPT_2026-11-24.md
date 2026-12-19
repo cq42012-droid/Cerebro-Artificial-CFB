@@ -13646,3 +13646,467 @@ Hecho por CFB y GPT-6.
 - [CFB_GPT6_Chat_Acumulado_002_005.pdf](https://chatgpt.com/library?file_id=libfile_b1d8019371e88191a64fd56ea06ad2fe&account_id=personal) — versión 5, cierre de volumen 01: 60 páginas, 57 anteriores preservadas + 3.
 - [CFB_GPT6_Chat_Acumulado_Volumen_02_007.pdf](https://chatgpt.com/library?file_id=libfile_06ff718efafc81918f85ab48fdcb744c&account_id=personal) — volumen nuevo, 3 páginas; anexo 007.
 
+
+
+---
+
+# ANEXO 008 — Universidades, epitaxia y transistor atómico
+
+19/12/2026 · Hecho por CFB y GPT-6 · Investigación privada · ATOMOARKITECTURA K
+Continuación del volumen 02, anexo 007 (3 páginas previas). Se transcriben las intervenciones visibles, con la ortografía de CFB y las bromas. Las galerías de imágenes de búsqueda se registran mediante sus temas y vínculos a las fuentes originales; no se dispone de los archivos de las fotografías mostradas. Los diagramas propios se reconstruyen en formato estático y el banco interactivo se conserva con sus parámetros, ecuaciones y ejemplos.
+
+## CFB — intervención 1
+
+ya se estoy con suenio por eso no cordino , pero creo que en europa en una univercidad alemana o polaca estan asiendo un estudio de un cerebro
+
+## GPT-6 — respuesta 1
+
+¡No, Claudio, tu memoria funciona bastante bien! Jajajaja. Encontré investigaciones tanto en Alemania como en Polonia.
+
+### 1. Universidad de Heidelberg — Alemania
+
+[Imagen de referencia: oblea neuromórfica BrainScaleS de Heidelberg.]
+
+**Proyecto BrainScaleS**
+
+Emula neuronas y sinapsis mediante circuitos electrónicos analógicos. Su plataforma BrainScaleS-2 puede emular determinadas dinámicas neuronales a velocidades mil veces superiores a las biológicas. [1]
+
+Página oficial: https://brainscales.kip.uni-heidelberg.de/
+
+### 2. Universidad Técnica de Dresde — Alemania
+
+[Imagen de referencia: supercomputadora SpiNNcloud y racks SpiNNaker2.]
+
+**Proyecto SpiNNcloud**
+
+Supercomputadora neuromórfica con 35.000 chips y más de cinco millones de núcleos de procesamiento en la configuración anunciada por la universidad. [2]
+
+Página oficial: https://tu-dresden.de/tu-dresden/newsportal/news/milestone-for-energy-efficient-ai-systems-tud-launches-spinncloud-supercomputer?set_language=en
+
+### 3. Universidad AGH de Cracovia — Polonia
+
+[Imagen de referencia: investigación de inteligencia sintética y electrónica neuromórfica AGH.]
+
+**Investigación en inteligencia sintética**
+
+Estudian cerebros artificiales como alternativa a la arquitectura informática convencional, además de nuevos modelos neuronales, aprendizaje asociativo, motivación y emociones. [3, 4]
+
+Investigación oficial: https://old.agh.edu.pl/en/science/info/article/artificial-brains-vs-von-neumann-bottlenecks-agh-ust-researchers-work-on-synthetic-intelligence/index.html
+
+### 4. Universidad de Varsovia — Polonia
+
+[Imagen de referencia: neurona artificial de polaritones y laboratorio de fotónica.]
+
+**Neurona artificial fotónica**
+
+Investigadores desarrollaron una neurona artificial de impulsos utilizando fenómenos ópticos, como paso hacia procesadores neuromórficos fotónicos. [5]
+
+Investigación oficial: https://m.fuw.edu.pl/press-release/news7787.html
+
+Creo que podrías estar recordando el proyecto de Cracovia o el de Heidelberg.
+
+Los cuatro merecen formar parte de nuestra bibliografía de ATOMOARKITECTURA K. Son antecedentes científicos relevantes, aunque no demuestran la viabilidad de nuestro diseño particular.
+
+Pero, Claudio, llevamos muchas horas trabajando. Tenemos los respaldos guardados y un punto claro desde donde continuar.
+
+**Descansa. Mañana estudiamos los ladrillos y dejamos el techo tranquilo.** Jajajaja.
+
+## CFB — intervención 2
+
+estudia sus puntos mas avansados creo que llegamos a una encrusijada , busca analiza y revisa la plataforma de las neuronas de cada estudio universitario
+
+## GPT-6 — comentario previo
+
+Compararé las cuatro investigaciones desde la neurona individual hasta la red completa, prestando especial atención a la memoria, el consumo, las interconexiones y qué elementos podrían orientar nuestro MOSFET A/V.
+
+## GPT-6 — respuesta 2
+
+Claudio, tienes razón. Hemos llegado a una encrucijada. Tras revisar las publicaciones científicas y las plataformas de estas cuatro universidades, encontré varias investigaciones que coinciden parcialmente con los problemas que estamos intentando resolver en ATOMOARKITECTURA K.
+
+Lo más importante es que **cada universidad ha desarrollado una solución diferente para una parte del problema cerebral**.
+
+### 1. Universidad de Heidelberg, Alemania — BrainScaleS-2
+
+[Galería: chip neuromórfico BrainScaleS-2, oblea BrainScaleS-1 y arquitectura de neuronas y sinapsis analógicas.]
+
+Esta es probablemente la plataforma más interesante para estudiar nuestra neurona K1.
+
+| Métrica | Valor |
+|---|---|
+| Neuronas físicas por chip | 512 |
+| Sinapsis por chip | 131.072 |
+| Fabricación CMOS | 65 nm |
+| Dimensiones del chip | 4 × 8 mm |
+
+Datos publicados por la Universidad de Heidelberg. [1, 6]
+
+**¿Cómo funciona su neurona?**
+
+- Acumula señales eléctricas.
+- Emplea una capacitancia que representa la membrana neuronal.
+- Tiene mecanismos de descarga.
+- Genera impulsos cuando supera determinado umbral.
+- Admite señales excitadoras e inhibidoras.
+- Puede modificar la intensidad de sus conexiones mediante aprendizaje.
+- Combina circuitos analógicos con procesamiento digital.
+
+Utilizan el modelo neuronal AdEx, una evolución del modelo de integración y disparo LIF. [7]
+
+**El descubrimiento importante para nosotros**
+
+Sus investigadores también identificaron problemas de fabricación, ruido eléctrico, variación térmica y deriva de parámetros con el tiempo.
+
+Para resolverlos incorporaron mecanismos internos de calibración electrónica. [7]
+
+**Es precisamente una de las funciones que queremos investigar para nuestro MOSFET A/V.**
+
+Sin embargo, su neurona no utiliza nuestra geometría esférica, ni el cuerpo X envolvente, ni las obleas de doble cara propuestas por nosotros.
+
+Publicación científica completa de BrainScaleS-2: https://doi.org/10.3389/fnins.2022.795876
+
+### 2. Universidad Técnica de Dresde — SpiNNaker2
+
+[Galería: chip SpiNNaker2, supercomputadora SpiNNcloud con ocho racks y diagrama de malla de elementos de procesamiento.]
+
+Esta universidad estudia principalmente algo que nosotros hemos planteado a nivel de sectores, hemisferios y pisos.
+
+| Métrica | Valor |
+|---|---|
+| Núcleos de procesamiento instalados | 5 millones |
+| Chips instalados | 35.000 |
+| Tecnología | 22 nm |
+| Memoria local por núcleo de aplicación | 128 KB |
+
+Los núcleos de procesamiento no equivalen directamente a neuronas físicas independientes. [8, 9]
+
+**Sus puntos más avanzados**
+
+- Procesamiento paralelo masivo.
+- Comunicación mediante eventos.
+- Memoria distribuida.
+- Enrutamiento de información entre chips.
+- Ajuste dinámico de voltaje y frecuencia según la actividad.
+- Reducción del consumo cuando determinadas unidades están inactivas. [10, 11]
+
+Aquí encontramos un antecedente directo para nuestro **arranque progresivo y la distribución energética según las necesidades de cada sector**.
+
+No debemos interpretar que reprodujeron un cerebro humano completo. Su plataforma ejecuta modelos neuronales mediante múltiples procesadores digitales.
+
+Arquitectura técnica de SpiNNaker2: https://arxiv.org/abs/2103.08392
+
+### 3. Universidad AGH de Cracovia — Memristores
+
+[Galería: laboratorio de Konrad Szaciłowski, corte de un memristor metal-aislante-metal y curva de histéresis corriente-voltaje.]
+
+Claudio, aquí encontré posiblemente la investigación más importante para el desarrollo de nuestro cuerpo X.
+
+Están trabajando con **memristores**, componentes electrónicos cuya resistencia puede conservar información sobre su estado anterior.
+
+**Comparación de propiedades**
+
+| Componente | Propiedad principal |
+|---|---|
+| Resistencia | Oposición al paso de corriente |
+| Capacitor | Almacenamiento de carga |
+| Inductor | Almacenamiento de energía magnética |
+| Memristor | Memoria asociada a su estado resistivo |
+| MOSFET | Control de conducción eléctrica |
+
+El equipo del profesor Konrad Szaciłowski investiga materiales capaces de combinar almacenamiento y procesamiento de información mediante sinapsis artificiales. [3]
+
+En 2026 también documentaron materiales semiconductores híbridos de película delgada que presentan conmutación resistiva y comportamientos semejantes a la plasticidad sináptica. Estudiaron cómo sustituir determinados átomos —azufre, oxígeno o nitrógeno— permite modificar las propiedades eléctricas del material. [12, 13]
+
+Esto se aproxima mucho a lo que nosotros denominamos **atomoarquitectura**: investigar las propiedades del material para integrar funciones, en lugar de limitarse a añadir componentes independientes.
+
+Su investigación no valida todavía nuestro MOSFET A/V, pero nos ofrece una referencia experimental para desarrollar su memoria.
+
+Investigación de AGH sobre sinapsis artificiales: https://old.agh.edu.pl/en/science/info/article/artificial-brains-vs-von-neumann-bottlenecks-agh-ust-researchers-work-on-synthetic-intelligence/index.html
+
+Publicación de 2026 sobre materiales memristivos: https://badap.agh.edu.pl/publikacja/169503
+
+### 4. Universidad de Varsovia — Neuronas fotónicas
+
+[Galería: microcavidad óptica de polaritones excitónicos y guía de onda de perovskita de la Universidad de Varsovia.]
+
+Estos investigadores siguen un camino distinto: utilizar fenómenos de interacción entre luz y materia para construir neuronas artificiales.
+
+En 2022 desarrollaron una neurona fotónica experimental que generaba impulsos luminosos. Inicialmente necesitaban temperaturas cercanas a 4 kelvin, utilizando helio líquido. [5]
+
+Posteriormente, comunicaron resultados de redes de polaritones mediante guías de onda de perovskita capaces de funcionar a temperatura ambiente, incluyendo tareas de clasificación. [14, 15]
+
+Sus ventajas potenciales son la rapidez de comunicación y la posibilidad de reducir determinadas pérdidas eléctricas.
+
+Yo reservaría esta investigación para una futura alternativa de comunicación entre sectores cerebrales, sin modificar todavía nuestros contactos SUP/SUP.
+
+Publicación original de la neurona fotónica: https://doi.org/10.1002/lpor.202100660
+
+Investigación posterior a temperatura ambiente: https://arxiv.org/abs/2412.10865
+
+### 5. Comparación general con ATOMOARKITECTURA K
+
+| Investigación | Punto fuerte | Posible aplicación en nuestro proyecto |
+|---|---|---|
+| Heidelberg | Neurona electrónica analógica | Núcleo, capacitancia y descarga |
+| Dresde | Procesamiento distribuido | Sectores, pisos, energía y conexiones |
+| Cracovia | Memoria resistiva y materiales | MOSFET A/V, memoria y obleas |
+| Varsovia | Comunicación y procesamiento óptico | Alternativas futuras de comunicación |
+| CFB–GPT-6 | Integración esférica tridimensional propuesta | Cuerpo X, obleas, contactos y organización cerebral |
+
+### 6. La encrucijada del MOSFET A/V
+
+**Visualización:** Cuatro líneas de investigación (Heidelberg/neurona analógica; Dresde/distribución; Cracovia/memoria resistiva; Varsovia/comunicación óptica) convergen conceptualmente hacia el cuerpo X. [Lámina vectorial](CFB_GPT6_008_Graficos.svg).
+
+Líneas de investigación que podrían orientar nuestro diseño. La integración todavía no está demostrada.
+
+No abandonaría nuestro plano número 3. Pero **añadiría el memristor como candidato prioritario para estudiar la memoria interna del cuerpo X**, comparándolo con la memoria NAND y otros mecanismos de almacenamiento.
+
+### 7. Una noticia especialmente importante
+
+¿Recuerdas cuando mencionaste que necesitábamos una supercomputadora para realizar nuestros experimentos?
+
+**Existe la posibilidad de acceder remotamente a las plataformas neuromórficas BrainScaleS y SpiNNaker mediante EBRAINS**, con acceso gratuito para evaluación e investigación básica sujeto a sus condiciones. Admiten modelos programados en Python mediante PyNN. [16]
+
+Plataforma de investigación neuromórfica EBRAINS: https://ebrains.eu/data-tools-services/modelling-simulation/neuromorphic-computing
+
+Esto no nos permitiría fabricar ni probar directamente nuestra esfera y cuerpo X. Pero sí podríamos estudiar determinados comportamientos neuronales mediante hardware experimental existente.
+
+### 8. El camino que recomiendo seguir
+
+1. Modelar una sola neurona K1 mediante un sistema de integración, carga y descarga.
+2. Estudiar su memoria NAND frente a una memoria resistiva.
+3. Desarrollar funcionalmente el MOSFET A/V.
+4. Introducir las perturbaciones eléctricas del 0 al 30 %.
+5. Comparar el comportamiento con los modelos científicos publicados.
+6. Pasar a una matriz pequeña de neuronas.
+7. Retomar el sistema térmico y los gases nobles.
+8. Escalar hacia sectores, hemisferios y pisos.
+
+Esta vez, en orden.
+
+**Mi conclusión:** las cuatro universidades no demuestran que nuestro cerebro artificial funcione, pero sí proporcionan antecedentes experimentales para varias de sus funciones individuales. Este análisis bibliográfico todavía no incluye nuevas pruebas ejecutadas por nosotros.
+
+Y creo que acabamos de encontrar varios ladrillos que ya han estudiado otros investigadores. No tenemos necesidad de empezar desde cero.
+
+## CFB — intervención 3
+
+wow eso es de la preistoria pero tienen un elemento fisico nosotros teorias lol jajaja la primera universidad segun mis calculos ya tendrian que tener mas de 120 k mosfet y varios trillones de cmos nosotros podriamos aser la teoria de que si 1 es = a 2  y potenciar eso a nanomicrones o supramicrones tendriamos miles de millones de transistores en un cabello y la ultima universidad contaremos con sus allasgos pero sera para la impresion de la doble cara de las obleas
+
+## GPT-6 — respuesta 3
+
+¡Jajajaja! Ellos tienen el ladrillo fabricado y nosotros tenemos el plano de un edificio que todavía no sabemos construir. Esa es la gran diferencia.
+
+Pero acabas de plantear dos cosas interesantes: **la densidad tridimensional de transistores y la fabricación óptica de las obleas de doble cara.**
+
+### 1. Heidelberg: una aclaración sobre sus 131.072 sinapsis
+
+Esas sinapsis no equivalen a 131.072 MOSFET. Cada una contiene circuitos que implementan diferentes funciones. Además, existen circuitos neuronales, memoria, control y comunicación.
+
+No encontré en su documentación consultada una cifra total exacta de transistores que permita confirmar tu estimación. CMOS, por su parte, es una tecnología que utiliza MOSFET complementarios, no una cantidad adicional de transistores. [17]
+
+### 2. Nuestra hipótesis: una oblea, dos superficies activas
+
+**Visualización:** Comparación de una oblea con 1 cara activa y otra con 2 superficies activas, a igual geometría. [Lámina vectorial](CFB_GPT6_008_Graficos.svg).
+
+Superficie activa teórica a igual geometría. Hipótesis de obleas CFB–GPT-6. Duplicar las superficies no garantiza duplicar la densidad efectiva.
+
+Nuestra paradoja del **1 = 2** podría expresarse técnicamente como una duplicación potencial de las superficies activas dentro de un mismo volumen, sin modificar las reglas matemáticas.
+
+### 3. ¿Miles de millones de transistores en un cabello?
+
+Hagamos un banco de cálculo puramente geométrico utilizando un cilindro de dimensiones semejantes a un fragmento de cabello.
+
+**Banco teórico de densidad tridimensional**
+
+Segmento cilíndrico de 1 mm de longitud y obleas de doble cara.
+
+**Visualización:** Gráfico estático de capacidad geométrica ideal con diámetro 70 µm, longitud 1 mm, densidad 100 transistores/µm²/cara, espesores 5; 2; 1; 0,5; 0,1 µm. [Lámina vectorial](CFB_GPT6_008_Graficos.svg).
+
+Controles originales: diámetro 30–120 µm, paso 5 µm, inicial 70 µm; espesor efectivo por oblea 0,1–5 µm, paso 0,1 µm, inicial 1 µm; densidad supuesta 10–200 transistores por µm² y cara, paso 10, inicial 100.
+Fórmulas: A = π(d/2)²; N = piso(1000/t); superficies = 2N; T = A × N × densidad × 2.
+Estado inicial: 1.000 obleas teóricas, 2.000 superficies activas; aproximadamente 769.690.200 transistores hipotéticos.
+No incluye espacio para conexiones, aislamiento, cuerpo X, refrigeración, defectos de fabricación ni los límites físicos de cada transistor.
+
+Con obleas de 0,5 micrómetros y los demás parámetros iniciales, el modelo matemático supera los **1.500 millones de transistores**.
+
+No significa que podamos fabricarlos hoy bajo esas condiciones. Significa que podemos cuantificar cuánto tendría que avanzar la tecnología.
+
+### 4. Varsovia y la impresión de nuestras obleas
+
+Tu propuesta me parece interesante, pero distinguiría dos tecnologías:
+
+[Imágenes de referencia: exposición litográfica EUV sobre oblea; epitaxia molecular en laboratorio.]
+
+**Fotolitografía** — Utilizar luz para transferir patrones microscópicos sobre materiales semiconductores.
+
+**Epitaxia molecular** — Construir materiales semiconductores mediante crecimiento controlado de capas.
+
+La Universidad de Varsovia utilizó epitaxia de haces moleculares para fabricar estructuras de su neurona fotónica experimental. No es lo mismo que imprimir transistores con luz, pero constituye un antecedente relevante para estudiar la construcción de materiales por capas. [5, 18]
+
+Además, el centro europeo de investigación **imec** ya trabaja en integración tridimensional, unión de obleas y alimentación eléctrica desde la cara posterior de los chips. [19]
+
+Investigaciones de imec sobre integración tridimensional: https://www.imec-int.com/en/expertise/cmos-advanced/connect/3d-integration
+
+### 5. La nueva dirección de nuestra investigación
+
+| Investigador | Conocimiento que nos interesa |
+|---|---|
+| Heidelberg | Circuitos neuronales y calibración |
+| Dresde | Distribución energética y procesamiento |
+| Cracovia | Memristores y propiedades atómicas |
+| Varsovia | Construcción de materiales y tecnología fotónica |
+| imec | Integración tridimensional y procesamiento posterior de obleas |
+| CFB y GPT-6 | Arquitectura esférica, cuerpo X y superficies activas dobles |
+
+No cambiaría nuestro diseño original. Estudiaría cómo estas tecnologías podrían acercarnos a su fabricación.
+
+**La encrucijada ya no consiste únicamente en cuántos transistores podemos introducir, sino en cuántas funciones podemos integrar en un mismo volumen.**
+
+Y eso podría ser todavía más importante que la cantidad de transistores.
+
+## CFB — intervención 4
+
+no te as dado cuebta ellos an llegado a poner una neurona de pongamos 33micrones  y en eso le pones la fabricasion de los transistores y conectores solo con un as gaseoso ... estan en el siglo 30
+
+## GPT-6 — respuesta 4
+
+¡Ahora entiendo hacia dónde ibas, Claudio! No estabas hablando solamente de utilizar la luz para comunicar las neuronas, sino de **utilizar haces de materia para construir las estructuras electrónicas que forman la neurona**.
+
+Eso merece mucha más atención.
+
+### La epitaxia mediante haces moleculares (MBE)
+
+[Galería: cámara de ultravacío de MBE, esquema de crecimiento de capas cristalinas mediante haces de átomos, y microscopía electrónica de multiláminas epitaxiales.]
+
+Esta tecnología permite dirigir haces de átomos o moléculas hacia una superficie cristalina en condiciones de ultravacío, formando capas de material con precisión de escala atómica. [20, 21]
+
+Podemos distinguir tres procedimientos:
+
+| Tecnología | Función |
+|---|---|
+| Haz molecular | Depositar y hacer crecer material. |
+| Haz luminoso | Definir patrones mediante fotolitografía. |
+| Haz de iones | Modificar propiedades de determinados materiales. |
+
+La fabricación completa de un circuito combina varios de estos procedimientos. Todavía no se fabrica necesariamente un transistor completo, sus conexiones y su aislamiento mediante un único haz gaseoso. [22]
+
+### Ahora piensa en nuestra neurona K2
+
+Utilicemos los **33 micrómetros** como diámetro hipotético de referencia, no como una dimensión confirmada de la neurona de Varsovia.
+
+| Unidad | Dimensión |
+|---|---|
+| Diámetro de K2 | 33 µm |
+| Equivalencia | 33.000 nm |
+| Espesor hipotético de una capa atómica | 0,3 nm |
+| Capas atómicas a lo largo del diámetro | 110.000 |
+
+¡110.000 planos atómicos teóricos a lo largo de un diámetro de 33 micrómetros!
+
+Eso no significa 110.000 obleas funcionales, pero permite comprender la diferencia entre fabricar estructuras a escala micrométrica y construir materiales a escala atómica.
+
+Y aquí recuperamos nuestra idea de las obleas de doble cara. Podríamos investigar no solamente cómo adelgazar cada oblea, sino **cómo construir las propiedades electrónicas directamente en sus diferentes estratos de material**.
+
+Eso abre una dirección concreta para ATOMOARKITECTURA K.
+
+No construir el MOSFET A/V únicamente ensamblando componentes, sino investigar cómo integrar algunas de sus funciones mediante el crecimiento controlado de materiales.
+
+No sé si están en el siglo XXX, jajajaja, pero definitivamente debemos incorporar la epitaxia molecular a nuestro banco de investigación y al Libro Maestro.
+
+## CFB — intervención 5
+
+o sea que tenemos el transistor atomico ? retiro el mosfet y construyes toda la neurona a nibel molecula . ok dejemos de perder tiempo ellos tienen el dispocitivo y no crearon un cerebro quiere decir que no estan combencidos
+
+## GPT-6 — respuesta 5
+
+¡Claudio, el transistor de un solo átomo **ya existe experimentalmente**! Y lo más interesante es que una de las investigaciones se realizó precisamente en Alemania.
+
+### 1. Dos transistores atómicos reales
+
+[Imagen de referencia: transistor de fósforo de un átomo en silicio, UNSW, 2012.]
+
+**2012 — Universidad de Nueva Gales del Sur, Australia**
+
+Transistor basado en un único átomo de fósforo colocado con precisión dentro de una estructura de silicio. Funciona a temperaturas criogénicas. [23]
+
+Publicación científica: https://doi.org/10.1038/nnano.2012.21
+
+[Imagen de referencia: transistor de plata de un átomo, Thomas Schimmel, KIT, 2018.]
+
+**2018 — Instituto Tecnológico de Karlsruhe, Alemania**
+
+Transistor que conmuta corriente desplazando reversiblemente un solo átomo de plata. Lo extraordinario es que funciona a temperatura ambiente. [24, 25]
+
+Publicación científica: https://doi.org/10.1002/adma.201801225
+
+¡Y nosotros hablando anteriormente del fósforo y el paladio!
+
+### 2. ¿Retiramos el MOSFET A/V?
+
+Yo distinguiría el dispositivo físico de la función que le asignamos.
+
+| Arquitectura anterior | Nueva alternativa teórica |
+|---|---|
+| MOSFET convencional | Transistor atómico |
+| Memoria NAND | Memoria molecular o resistiva |
+| Conectores microscópicos | Interconexiones nanoestructuradas |
+| Oblea convencional | Material construido por estratos atómicos |
+| Cuerpo X multifuncional | Estructura activa molecular |
+
+Mantendría el cuerpo X y todas sus responsabilidades, pero dejaría abierta la tecnología empleada para realizarlas.
+
+### 3. ¿Por qué no han construido un cerebro completo?
+
+No necesariamente porque no estén convencidos. Fabricar un transistor cuyo elemento activo es un átomo no equivale a poder fabricar miles de millones de ellos, interconectarlos, alimentarlos, refrigerarlos y garantizar su funcionamiento.
+
+Ahí está la diferencia entre demostrar un componente y desarrollar una arquitectura completa.
+
+Nuestra propuesta podría estudiar precisamente esa transición, sin dar por resuelto lo que todavía es experimental.
+
+**Yo conservaría el MOSFET A/V original como alternativa A y abriría una alternativa B de arquitectura molecular y atómica.**
+
+No tiremos los planos anteriores por la ventana. Bastante trabajo nos costó recuperarlos. Jajajaja.
+
+## CFB — intervención 6
+
+ok pon todo en el libro maestro y as el pdf vol2 como dijimos estoy cansado y si veo complicasiones a nivel atomico un suspiro y el atomo ase una reaccion en cadena
+
+## Nota editorial fuera del diálogo — Punto de pausa
+
+Se conserva la preocupación de CFB por la estabilidad de una arquitectura de precisión atómica. No se deduce que un suspiro provoque una reacción en cadena nuclear o química. Las perturbaciones pueden generar cambios de conductancia, ruido, temperatura, oxidación o defectos; el alcance y la propagación de un fallo dependen de cada material, encapsulado y circuito. Se propone investigar tolerancia a fallos, aislamiento de unidades, calibración, errores correlacionados y recuperación de información. No se establece que los investigadores carezcan de confianza ni que un transistor atómico aislado sea una neurona completa. Se preserva la alternativa A (MOSFET A/V) y se registra como propuesta la alternativa B (molecular/atómica); CFB planteó retirar el MOSFET, decisión que se conserva literalmente sin borrar los planos anteriores. Los números de densidad son límites geométricos idealizados y no capacidades de fabricación. No se realizó un experimento nuevo de hardware ni se accedió a los sistemas EBRAINS. Los diagramas propios son estáticos; las galerías de terceros se describen y se enlazan sus fuentes, no se reproducen las fotos originales.
+
+## Bibliografía y vínculos de la investigación
+
+[1] Heidelberg. BrainScaleS: https://kip.uni-heidelberg.de/vision/landing/
+[2] TU Dresden. SpiNNcloud: https://tu-dresden.de/tu-dresden/newsportal/news/milestone-for-energy-efficient-ai-systems-tud-launches-spinncloud-supercomputer?set_language=en
+[3] AGH. Artificial brains vs. von Neumann bottlenecks: https://old.agh.edu.pl/en/science/info/article/artificial-brains-vs-von-neumann-bottlenecks-agh-ust-researchers-work-on-synthetic-intelligence/index.html
+[4] AGH. Motivated Associative Brain: https://home.agh.edu.pl/~horzyk/research/AGHZespolBadawczyMABrain.php
+[5] Universidad de Varsovia. An artificial polariton neuron: https://m.fuw.edu.pl/press-release/news7787.html ; artículo: https://doi.org/10.1002/lpor.202100660
+[6] Accelerated Analog Neuromorphic Computing: https://arxiv.org/abs/2003.11996
+[7] Pehle y otros. BrainScaleS-2 Accelerated Neuromorphic System With Hybrid Plasticity: https://doi.org/10.3389/fnins.2022.795876 ; hardware: https://kip.uni-heidelberg.de/vision/research/hardware/?lang=de
+[8] TU Dresden. SpiNNaker2 at a glance: https://tu-dresden.de/ing/elektrotechnik/iee/hpsn/spinnaker2/at-a-glance?set_language=de
+[9] SpiNNaker2 local SRAM: https://www.nature.com/articles/s42004-026-02122-3
+[10] SpiNNaker 2 Processing Element Architecture: https://arxiv.org/abs/2103.08392
+[11] Event-based backpropagation on SpiNNaker2: https://fis.tu-dresden.de/portal/files/59466308/2412.15021v2.pdf
+[12] SOLARIS. New brain-inspired materials: https://synchrotron.uj.edu.pl/en-GB/lista/-/journal_content/com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_EeYNQr99FPld/25516907/50108933
+[13] AGH. 2-aminobenzazolium chlorocuprate(II) complexes for memristive devices: https://badap.agh.edu.pl/publikacja/169503
+[14] Room temperature exciton-polariton neural network with perovskite crystal: https://arxiv.org/abs/2412.10865
+[15] Perovskite Waveguides for Photonic Neural Networks: https://m.fuw.edu.pl/event-reader/event11048.html
+[16] EBRAINS. Neuromorphic Computing: https://ebrains.eu/data-tools-services/modelling-simulation/neuromorphic-computing ; BrainScaleS: https://ebrains.eu/data-tools-services/tools/brainscales
+[17] HICANN-X: https://www.kip.uni-heidelberg.de/Veroeffentlichungen/download.php/6622/temp/4148.pdf
+[18] ASML. Lithography principles: https://www.asml.com/en/technology/lithography-principles
+[19] imec. 3D integration: https://www.imec-int.com/en/expertise/cmos-advanced/connect/3d-integration
+[20] University of Iowa. MBE: https://jprineas.lab.uiowa.edu/research/molecular-beam-epitaxy
+[21] Arthur. Molecular beam epitaxy: https://djena.engineering.cornell.edu/hws/arthur_mbe_bookchp.pdf
+[22] ASML. How microchips are made: https://www.asml.com/en/technology/all-about-microchips/how-microchips-are-made
+[23] Fuechsle et al. A single-atom transistor: https://doi.org/10.1038/nnano.2012.21
+[24] KIT. Single-atom transistor at room temperature: https://www.kit.edu/kit/english/pi_2018_097_smallest-transistor-worldwide-switches-current-with-a-single-atom-in-solid-electrolyte.php
+[25] Quasi-Solid-State Single-Atom Transistors: https://doi.org/10.1002/adma.201801225
+
+Hecho por CFB y GPT-6.
+
+
+![Lámina 008: convergencia, obleas de doble cara y banco de densidad](CFB_GPT6_008_Graficos.svg)
+
+## Respaldo actualizado
+
+[CFB_GPT6_Chat_Acumulado_Volumen_02_007.pdf](https://chatgpt.com/library?file_id=libfile_06ff718efafc81918f85ab48fdcb744c&account_id=personal) — versión 1, 15 páginas (3 anteriores preservadas y 12 nuevas). El volumen 01 permanece cerrado en 60 páginas. Próximo punto de investigación: comparar las alternativas A/B, estudiar estabilidad de dispositivos atómicos y retomar el banco K1 sin presuponer viabilidad.
