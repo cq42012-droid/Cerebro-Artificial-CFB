@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="510" height="659" preserveAspectRatio="xMinYMin meet" viewBox="0 0 510 659" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="510" height="659"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-659)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="10" y="649" style="font-family: DB; font-size: 11px;fill: rgb(13%,20%,26%); stroke:none;" transform="translate(0,1298) scale(1,-1)">Convergencia conceptual</text>
+			<g transform=" matrix(1,0,0,1,12,407)">
+				<rect x="4" y="182" width="152" height="36" rx="6" ry="6" style="stroke: rgb(14%,38%,92%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(92%,95%,97%); fill-rule: evenodd;"/>
+				<text x="45.912353515625" y="204" style="font-family: DB; font-size: 11px;fill: rgb(13%,20%,26%); stroke:none;" transform="translate(0,408) scale(1,-1)">Heidelberg</text>
+				<text x="37.66088867187499" y="189" style="font-family: D; font-size: 9px;fill: rgb(13%,20%,26%); stroke:none;" transform="translate(0,378) scale(1,-1)">Neurona analógica</text>
+				<path d="M 80,182 L 200,151 Z" style="stroke: rgb(14%,38%,92%); stroke-linecap: butt; stroke-width: 1.8;"/>
+				<rect x="329" y="182" width="152" height="36" rx="6" ry="6" style="stroke: rgb(3%,56%,69%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(92%,95%,97%); fill-rule: evenodd;"/>
+				<text x="383.051025390625" y="204" style="font-family: DB; font-size: 11px;fill: rgb(13%,20%,26%); stroke:none;" transform="translate(0,408) scale(1,-1)">Dresde</text>
+				<text x="352.496337890625" y="189" style="font-family: D; font-size: 9px;fill: rgb(13%,20%,26%); stroke:none;" transform="translate(0,378) scale(1,-1)">Distribución energética</text>
+				<path d="M 405,182 L 285,151 Z" style="stroke: rgb(3%,56%,69%); stroke-linecap: butt; stroke-width: 1.8;"/>
+				<rect x="4" y="9" width="152" height="36" rx="6" ry="6" style="stroke: rgb(8%,63%,29%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(92%,95%,97%); fill-rule: evenodd;"/>
+				<text x="53.319091796875" y="31" style="font-family: DB; font-size: 11px;fill: rgb(13%,20%,26%); stroke:none;" transform="translate(0,62) scale(1,-1)">Cracovia</text>
+				<text x="39.93066406249999" y="16" style="font-family: D; font-size: 9px;fill: rgb(13%,20%,26%); stroke:none;" transform="translate(0,32) scale(1,-1)">Memoria resistiva</text>
+				<path d="M 80,45 L 200,75 Z" style="stroke: rgb(8%,63%,29%); stroke-linecap: butt; stroke-width: 1.8;"/>
+				<rect x="329" y="9" width="152" height="36" rx="6" ry="6" style="stroke: rgb(57%,20%,91%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(92%,95%,97%); fill-rule: evenodd;"/>
+				<text x="378.08544921875" y="31" style="font-family: DB; font-size: 11px;fill: rgb(13%,20%,26%); stroke:none;" transform="translate(0,62) scale(1,-1)">Varsovia</text>
+				<text x="357.919189453125" y="16" style="font-family: D; font-size: 9px;fill: rgb(13%,20%,26%); stroke:none;" transform="translate(0,32) scale(1,-1)">Comunicación óptica</text>
+				<path d="M 405,45 L 285,75 Z" style="stroke: rgb(57%,20%,91%); stroke-linecap: butt; stroke-width: 1.8;"/>
+				<rect x="168" y="64" width="149" height="103" rx="14" ry="14" style="stroke: rgb(39%,45%,54%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(89%,90%,92%); fill-rule: evenodd;"/>
+				<circle cx="242" cy="113" r="38" style="stroke: rgb(21%,74%,97%); stroke-linecap: butt; stroke-width: 1; fill: rgb(87%,96%,100%); fill-rule: evenodd;"/>
+				<rect x="217.0" y="85" width="50.0" height="6" rx="2" ry="2" style="stroke: none; stroke-linecap: butt; stroke-width: 0.7; fill: rgb(39%,45%,54%); fill-rule: evenodd;"/>
+				<path d="M 217,92 L 267,92 Z" style="stroke: rgb(91%,70%,3%); stroke-linecap: butt; stroke-width: 1.7;"/>
+				<rect x="207.5" y="98" width="69.0" height="6" rx="2" ry="2" style="stroke: none; stroke-linecap: butt; stroke-width: 0.7; fill: rgb(39%,45%,54%); fill-rule: evenodd;"/>
+				<path d="M 207.5,105 L 276.5,105 Z" style="stroke: rgb(91%,70%,3%); stroke-linecap: butt; stroke-width: 1.7;"/>
+				<rect x="204.5" y="110" width="75.0" height="6" rx="2" ry="2" style="stroke: none; stroke-linecap: butt; stroke-width: 0.7; fill: rgb(39%,45%,54%); fill-rule: evenodd;"/>
+				<path d="M 204.5,117 L 279.5,117 Z" style="stroke: rgb(91%,70%,3%); stroke-linecap: butt; stroke-width: 1.7;"/>
+				<rect x="207.5" y="122" width="69.0" height="6" rx="2" ry="2" style="stroke: none; stroke-linecap: butt; stroke-width: 0.7; fill: rgb(39%,45%,54%); fill-rule: evenodd;"/>
+				<path d="M 207.5,129 L 276.5,129 Z" style="stroke: rgb(91%,70%,3%); stroke-linecap: butt; stroke-width: 1.7;"/>
+				<rect x="217.0" y="135" width="50.0" height="6" rx="2" ry="2" style="stroke: none; stroke-linecap: butt; stroke-width: 0.7; fill: rgb(39%,45%,54%); fill-rule: evenodd;"/>
+				<path d="M 217,142 L 267,142 Z" style="stroke: rgb(91%,70%,3%); stroke-linecap: butt; stroke-width: 1.7;"/>
+				<text x="204.1875" y="155" style="font-family: DB; font-size: 11px;fill: rgb(13%,20%,26%); stroke:none;" transform="translate(0,310) scale(1,-1)">MOSFET A/V</text>
+				<text x="216.30419921875" y="70" style="font-family: DB; font-size: 10px;fill: rgb(13%,20%,26%); stroke:none;" transform="translate(0,140) scale(1,-1)">Cuerpo X</text>
+			</g>
+			<text x="10" y="387" style="font-family: DB; font-size: 11px;fill: rgb(13%,20%,26%); stroke:none;" transform="translate(0,774) scale(1,-1)">Dos superficies activas</text>
+			<g transform=" matrix(1,0,0,1,12,222)">
+				<polygon points="46 87, 137 117, 194 87, 103 57" style="stroke: rgb(60%,46%,10%); stroke-linecap: butt; stroke-width: 1; fill: rgb(82%,70%,40%); fill-rule: evenodd;"/>
+				<polygon points="46 87, 103 57, 103 43, 46 73" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(39%,45%,54%); fill-rule: evenodd;"/>
+				<polygon points="103 57, 194 87, 194 73, 103 43" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,39%,46%); fill-rule: evenodd;"/>
+				<path d="M 59,91.285714 L 116,61.285714 Z" style="stroke: rgb(45%,34%,7%); stroke-linecap: butt; stroke-width: 1;"/>
+				<path d="M 54.142857,82.714286 L 145.142857,112.714286 Z" style="stroke: rgb(45%,34%,7%); stroke-linecap: butt; stroke-width: 1;"/>
+				<path d="M 72,95.571429 L 129,65.571429 Z" style="stroke: rgb(45%,34%,7%); stroke-linecap: butt; stroke-width: 1;"/>
+				<path d="M 62.285714,78.428571 L 153.285714,108.428571 Z" style="stroke: rgb(45%,34%,7%); stroke-linecap: butt; stroke-width: 1;"/>
+				<path d="M 85,99.857143 L 142,69.857143 Z" style="stroke: rgb(45%,34%,7%); stroke-linecap: butt; stroke-width: 1;"/>
+				<path d="M 70.428571,74.142857 L 161.428571,104.142857 Z" style="stroke: rgb(45%,34%,7%); stroke-linecap: butt; stroke-width: 1;"/>
+				<path d="M 98,104.142857 L 155,74.142857 Z" style="stroke: rgb(45%,34%,7%); stroke-linecap: butt; stroke-width: 1;"/>
+				<path d="M 78.571429,69.857143 L 169.571429,99.857143 Z" style="stroke: rgb(45%,34%,7%); stroke-linecap: butt; stroke-width: 1;"/>
+				<path d="M 111,108.428571 L 168,78.428571 Z" style="stroke: rgb(45%,34%,7%); stroke-linecap: butt; stroke-width: 1;"/>
+				<path d="M 86.714286,65.571429 L 177.714286,95.571429 Z" style="stroke: rgb(45%,34%,7%); stroke-linecap: butt; stroke-width: 1;"/>
+				<path d="M 124,112.714286 L 181,82.714286 Z" style="stroke: rgb(45%,34%,7%); stroke-linecap: butt; stroke-width: 1;"/>
+				<path d="M 94.857143,61.285714 L 185.857143,91.285714 Z" style="stroke: rgb(45%,34%,7%); stroke-linecap: butt; stroke-width: 1;"/>
+				<text x="74.4462890625" y="20" style="font-family: DB; font-size: 12px;fill: rgb(7%,21%,29%); stroke:none;" transform="translate(0,40) scale(1,-1)">Una cara · 1×</text>
+				<polygon points="291 87, 382 117, 439 87, 348 57" style="stroke: rgb(60%,46%,10%); stroke-linecap: butt; stroke-width: 1; fill: rgb(82%,70%,40%); fill-rule: evenodd;"/>
+				<polygon points="291 87, 348 57, 348 43, 291 73" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(39%,45%,54%); fill-rule: evenodd;"/>
+				<polygon points="348 57, 439 87, 439 73, 348 43" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(32%,39%,46%); fill-rule: evenodd;"/>
+				<path d="M 304,91.285714 L 361,61.285714 Z" style="stroke: rgb(45%,34%,7%); stroke-linecap: butt; stroke-width: 1;"/>
+				<path d="M 299.142857,82.714286 L 390.142857,112.714286 Z" style="stroke: rgb(45%,34%,7%); stroke-linecap: butt; stroke-width: 1;"/>
+				<path d="M 317,95.571429 L 374,65.571429 Z" style="stroke: rgb(45%,34%,7%); stroke-linecap: butt; stroke-width: 1;"/>
+				<path d="M 307.285714,78.428571 L 398.285714,108.428571 Z" style="stroke: rgb(45%,34%,7%); stroke-linecap: butt; stroke-width: 1;"/>
+				<path d="M 330,99.857143 L 387,69.857143 Z" style="stroke: rgb(45%,34%,7%); stroke-linecap: butt; stroke-width: 1;"/>
+				<path d="M 315.428571,74.142857 L 406.428571,104.142857 Z" style="stroke: rgb(45%,34%,7%); stroke-linecap: butt; stroke-width: 1;"/>
+				<path d="M 343,104.142857 L 400,74.142857 Z" style="stroke: rgb(45%,34%,7%); stroke-linecap: butt; stroke-width: 1;"/>
+				<path d="M 323.571429,69.857143 L 414.571429,99.857143 Z" style="stroke: rgb(45%,34%,7%); stroke-linecap: butt; stroke-width: 1;"/>
+				<path d="M 356,108.428571 L 413,78.428571 Z" style="stroke: rgb(45%,34%,7%); stroke-linecap: butt; stroke-width: 1;"/>
+				<path d="M 331.714286,65.571429 L 422.714286,95.571429 Z" style="stroke: rgb(45%,34%,7%); stroke-linecap: butt; stroke-width: 1;"/>
+				<path d="M 369,112.714286 L 426,82.714286 Z" style="stroke: rgb(45%,34%,7%); stroke-linecap: butt; stroke-width: 1;"/>
+				<path d="M 339.857143,61.285714 L 430.857143,91.285714 Z" style="stroke: rgb(45%,34%,7%); stroke-linecap: butt; stroke-width: 1;"/>
+				<polygon points="291 72, 348 42, 439 72, 439 68, 348 38, 291 68" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(91%,70%,3%); fill-rule: evenodd;"/>
+				<text x="313.115234375" y="20" style="font-family: DB; font-size: 12px;fill: rgb(8%,63%,29%); stroke:none;" transform="translate(0,40) scale(1,-1)">Doble cara · 2×</text>
+				<text x="131.30615234375" y="3" style="font-family: D; font-size: 9px;fill: rgb(13%,20%,26%); stroke:none;" transform="translate(0,6) scale(1,-1)">Superficie activa ideal (no densidad garantizada)</text>
+			</g>
+			<text x="10" y="202" style="font-family: DB; font-size: 11px;fill: rgb(13%,20%,26%); stroke:none;" transform="translate(0,404) scale(1,-1)">Modelo geométrico: fragmento de cabello</text>
+			<g transform=" matrix(1,0,0,1,12,22)">
+				<text x="0" y="151" style="font-family: DB; font-size: 10px;fill: rgb(13%,20%,26%); stroke:none;" transform="translate(0,302) scale(1,-1)">Ejemplos estáticos · 70 µm de diámetro · 100 transistores/µm²/cara</text>
+				<text x="0" y="123" style="font-family: DB; font-size: 10px;fill: rgb(13%,20%,26%); stroke:none;" transform="translate(0,246) scale(1,-1)">5 µm</text>
+				<rect x="60" y="120" width="5.899999999233458" height="14" rx="3" ry="3" style="stroke: none; stroke-linecap: butt; stroke-width: 0.7; fill: rgb(21%,74%,97%); fill-rule: evenodd;"/>
+				<text x="365" y="123" style="font-family: D; font-size: 9px;fill: rgb(13%,20%,26%); stroke:none;" transform="translate(0,246) scale(1,-1)">153.938.040</text>
+				<text x="0" y="99" style="font-family: DB; font-size: 10px;fill: rgb(13%,20%,26%); stroke:none;" transform="translate(0,198) scale(1,-1)">2 µm</text>
+				<rect x="60" y="96" width="14.749999998083638" height="14" rx="3" ry="3" style="stroke: none; stroke-linecap: butt; stroke-width: 0.7; fill: rgb(21%,74%,97%); fill-rule: evenodd;"/>
+				<text x="365" y="99" style="font-family: D; font-size: 9px;fill: rgb(13%,20%,26%); stroke:none;" transform="translate(0,198) scale(1,-1)">384.845.100</text>
+				<text x="0" y="75" style="font-family: DB; font-size: 10px;fill: rgb(13%,20%,26%); stroke:none;" transform="translate(0,150) scale(1,-1)">1 µm</text>
+				<rect x="60" y="72" width="29.49999999616729" height="14" rx="3" ry="3" style="stroke: none; stroke-linecap: butt; stroke-width: 0.7; fill: rgb(8%,63%,29%); fill-rule: evenodd;"/>
+				<text x="365" y="75" style="font-family: D; font-size: 9px;fill: rgb(13%,20%,26%); stroke:none;" transform="translate(0,150) scale(1,-1)">769.690.200</text>
+				<text x="0" y="51" style="font-family: DB; font-size: 10px;fill: rgb(13%,20%,26%); stroke:none;" transform="translate(0,102) scale(1,-1)">0,5 µm</text>
+				<rect x="60" y="48" width="58.99999999233458" height="14" rx="3" ry="3" style="stroke: none; stroke-linecap: butt; stroke-width: 0.7; fill: rgb(21%,74%,97%); fill-rule: evenodd;"/>
+				<text x="365" y="51" style="font-family: D; font-size: 9px;fill: rgb(13%,20%,26%); stroke:none;" transform="translate(0,102) scale(1,-1)">1.539.380.400</text>
+				<text x="0" y="27" style="font-family: DB; font-size: 10px;fill: rgb(13%,20%,26%); stroke:none;" transform="translate(0,54) scale(1,-1)">0,1 µm</text>
+				<rect x="60" y="24" width="295.0" height="14" rx="3" ry="3" style="stroke: none; stroke-linecap: butt; stroke-width: 0.7; fill: rgb(21%,74%,97%); fill-rule: evenodd;"/>
+				<text x="365" y="27" style="font-family: D; font-size: 9px;fill: rgb(13%,20%,26%); stroke:none;" transform="translate(0,54) scale(1,-1)">7.696.902.001</text>
+			</g>
+		</g>
+	</g>
+</svg>
