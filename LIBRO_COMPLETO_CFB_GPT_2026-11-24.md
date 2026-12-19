@@ -11816,3 +11816,33 @@ Las dimensiones y cifras impresas en estas ilustraciones no son requisitos técn
 Conservar tanto originales como reconstrucciones identificadas, sin sustituir o borrar los antecedentes. Mantener la distinción entre hipótesis, ilustraciones y resultados. No modificar la visibilidad del repositorio.
 
 **CFB – GPT-5 / GPT-6.**
+
+
+---
+
+# ANEXO 002 — NEURONA COMPACTA SUP/SUP Y CONTINUIDAD DOCUMENTAL
+
+**19/12/2026 · Hecho por CFB y GPT-6 · Archivo privado.**
+
+Se incorporan los siguientes PDF como anexos, sin eliminar ni sustituir las versiones históricas:
+
+- [CFB_GPT6_Neurona_Artificial_Pruebas_002_SUP_SUP.pdf](05_SIMULADORES/CFB_GPT6_Neurona_Artificial_Pruebas_002_SUP_SUP.pdf) — 7 páginas: modelo compacto 03, contacto por ranuras SUP/SUP, capas y sectores, simulación numérica de alimentación, filtrado, límites y preguntas abiertas.
+- [CFB_GPT6_Chat_Original_002_Respaldo_Parcial.pdf](00_ORIGEN/CFB_GPT6_Chat_Original_002_Respaldo_Parcial.pdf) — 3 páginas: 16 intervenciones literales de CFB, incluidas bromas y correcciones; las respuestas del asistente no recuperadas íntegramente se identifican como síntesis.
+
+Los dos PDF se conservan también en la carpeta «cerebro artificial» de la Biblioteca personal, junto a los respaldos de conversaciones e imágenes anteriores.
+
+## Respaldo anterior localizado
+
+- [CFB_cuatro_chats_respaldo_parcial.pdf](https://chatgpt.com/library?file_id=libfile_52289289fa6081918f44ef2f1b57ed05&account_id=personal).
+- [Conversaciones_CFB_GPT_respaldo_parcial.pdf](https://chatgpt.com/library?file_id=libfile_b625387929fc8191a87229564ebe09d0&account_id=personal).
+- [CFB_Respaldo_Imagenes_2026-11-28.zip](https://chatgpt.com/library?file_id=libfile_a4333c2476c4819187c63dd1cf89473f&account_id=personal).
+
+## CFB — intervenciones literales
+
+> recuerda deves gusrdar el chat tambien con chistes y demas anexos que tus errores son asierto en una paradoja de conectividad cuantica ya que estas proponiendo materia que se deven estudiar analizar y comparar
+
+> ademas ya emos perdido chats que eran mediana mente importantes y podrian ser o podrian aver sido un comienzo de esta estructura de analices incompletas ok pon el pdf en el libro maestro creo que tenemos un backaup alli de los chatsanteriores
+
+**Regla de continuidad:** conservar los diálogos, bromas, errores, rectificaciones, gráficos, alternativas y análisis incompletos; identificar los fragmentos perdidos y no inventar transcripciones. La expresión «paradoja de conectividad cuantica» se conserva como planteamiento de investigación de CFB, no como fenómeno demostrado. Las simulaciones de circuitos equivalentes no validan el dispositivo físico.
+
+**Hecho por CFB y GPT-6.**
