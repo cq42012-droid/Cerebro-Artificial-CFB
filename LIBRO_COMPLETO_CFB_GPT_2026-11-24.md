@@ -12222,3 +12222,45 @@ Pendientes: ensayar materiales Si, Si:P y Si:Pd con DFT; estudiar la estabilidad
 - Cuatro chats anteriores (respaldo parcial) | https://chatgpt.com/library?file_id=libfile_52289289fa6081918f44ef2f1b57ed05&account_id=personal
 
 **Hecho por CFB y GPT-6.**
+
+
+---
+
+# ANEXO 004 — ENSAYOS SUBVOLTAICOS DE OBLEA DOBLE CARA Y EMULADOR A/V
+
+19/12/2026 · Hecho por CFB y GPT-6 · Investigación privada.
+
+## CFB — intervención literal
+
+> seguimos decias que as repetido el mosfet y me he ido por las ramas as las pruevas y deja eso en el libro maestro cuando termines usa mi pequenia laptop de 32 y pon el emulador que sea necesario asi tenemos una imagen clara de lo que nuestro yo del futuro deveria investigar ademas de un gas que tenemos en el cerebro y que no lo hemos analisado
+
+## Archivos de la etapa
+
+- [Informe de pruebas 004 (PDF, 4 páginas)](05_SIMULADORES/CFB_GPT6_ATOMOARKITECTURA_Pruebas_004.pdf).
+- [Emulador HTML autónomo, sin red](05_SIMULADORES/CFB_GPT6_Emulador_ATOMOARKITECTURA_004.html).
+- [Datos completos de los 20 ensayos (CSV)](05_SIMULADORES/CFB_GPT6_ATOMOARKITECTURA_004_Resultados.csv).
+
+Copias en Biblioteca personal, carpeta «cerebro artificial»: [PDF](https://chatgpt.com/library?file_id=libfile_aaadae4eaa6c8191947f15ec1a37068c&account_id=personal), [HTML](https://chatgpt.com/library?file_id=libfile_b40f4e5a5ca48191b4fc212da564296f&account_id=personal), [CSV](https://chatgpt.com/library?file_id=libfile_0639a447fdc481919f3a1f3b3dfb9bf6&account_id=personal).
+
+## Resultados ejecutados
+
+Circuito equivalente de una oblea de doble cara con dos nodos RC, resistencia de contacto SUP/SUP y aislamiento entre caras. No se ha fabricado ni simulado un MOSFET físico o un dispositivo atómico. Pulso 2–6 ms, paso 10 µs, integración Euler implícito, ruido gaussiano discreto 3 mV RMS nominal, semilla 20261219; detección a 25 mV durante 0,30 ms consecutivos. C de cada cara 10 nF, Rs 10 kΩ, terminación B 20 kΩ, fugas individuales 1 MΩ, Rc referencia 10 kΩ y Riso 1 MΩ. Todos los parámetros son hipótesis.
+
+| Escenario a 100 mV | A media 5–6 ms | B media 5–6 ms |
+|---|---:|---:|
+| Referencia | 96,637 mV | 1,856 mV |
+| Contacto degradado (Rc 200 kΩ) | 63,905 mV | 1,209 mV |
+| Fuga (Riso 50 kΩ) | 76,864 mV | 21,629 mV |
+| Casi abierto (Rc 1 GΩ) | 0,025 mV | 0,000 mV |
+
+Se ejecutaron cinco amplitudes (10, 25, 50, 100 y 200 mV) en los cuatro escenarios. Las dos menores no satisfacen el umbral ilustrativo en referencia. A 200 mV con fuga, B media = 43,176 mV, por encima de 25 mV, aunque no se modeló un detector B. Nueve comprobaciones automáticas aprobadas: monotonía, atenuación al abrir, fuga, contacto degradado, convergencia sin ruido, comparación DC, retención RC, semilla, cobertura de 20 casos. La muestra RC ideal a 100 mV de entrada cae de 97,03 mV a 79,44 mV a 20 ms y 35,69 mV a 100 ms. Se trata de retención ideal capacitiva, no memoria integrada.
+
+**Laptop de CFB (32 GB):** HTML local autónomo para Edge o Chrome. Motor ejecutado en el entorno de trabajo con Node.js, no en el ordenador personal de CFB; interfaz comprobada con DOM simulado y exportación CSV. El Chromium del entorno no arrancó; se requiere prueba visual en la laptop. No se instaló software ni se modificó el ordenador personal.
+
+## Gas cerebral: pregunta pendiente
+
+CFB menciona un gas no analizado, sin identificarlo. Investigar cuál quiso indicar antes de proponer cambios. Antecedentes: [óxido nítrico NO y plasticidad](https://www.nature.com/articles/nrn2214), [gasotransmisores NO, CO y H₂S](https://pmc.ncbi.nlm.nih.gov/articles/PMC5960547/) y [regulación vascular por O₂/CO₂](https://www.ncbi.nlm.nih.gov/books/NBK53082/). No se presupone que esos gases deban introducirse en el prototipo ni manipularse. La siguiente etapa requiere definición de función, no experimentación con gases.
+
+**Continuidad:** conservar errores, datos, controles, incertidumbres y resultados. Estudiar impedancia real, ruido, contactos y aislamiento, diseñar modelo transistor A/V, luego memoria integrada y red de obleas. La DFT del paladio sigue pendiente.
+
+**Hecho por CFB y GPT-6.**

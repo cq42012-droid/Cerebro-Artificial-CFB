@@ -1,0 +1,82 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CFB–GPT-6 | AtomOarkitectura 004</title><style>
+:root{color-scheme:light;--ink:#142b42;--muted:#53697d;--blue:#236a8b;--line:#d9e3e9;--pale:#eaf4f6;--gold:#b88324}*{box-sizing:border-box}body{margin:0;background:#f1f5f7;color:var(--ink);font:17px/1.45 system-ui,Segoe UI,sans-serif}header{background:#142b42;color:white;padding:23px max(24px,calc((100vw - 1220px)/2));}h1{font-size:clamp(25px,3vw,36px);margin:0 0 2px}header p{margin:0;color:#d0e5ed}main{max-width:1250px;margin:auto;padding:24px;display:grid;grid-template-columns:330px minmax(0,1fr);gap:20px}section,aside{background:white;border:1px solid var(--line);border-radius:13px;padding:20px}aside{align-self:start}h2{font-size:21px;margin:0 0 14px}h3{font-size:18px;margin:13px 0 6px}label{display:block;font-weight:650;margin:12px 0 3px}input,select,button{font:inherit}input[type=number],select{width:100%;padding:9px;border:1px solid #a9bcc8;border-radius:7px;background:white}button{border:0;border-radius:8px;padding:12px 16px;cursor:pointer;font-weight:700;background:#236a8b;color:white}button.secondary{background:#e5eff4;color:var(--ink)}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #c99231;outline-offset:2px}button:hover{filter:brightness(.94)}.actions{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}.small{font-size:14px;color:var(--muted)}.warning{background:#f7f1dd;padding:12px;border-radius:8px;color:#674f21;margin:10px 0}.panel{min-width:0}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:14px 0}.stat{background:var(--pale);padding:12px;border-radius:8px;font-size:14px}.stat strong{font-size:25px;display:block;line-height:1.2;font-variant-numeric:tabular-nums}.chart{width:100%;height:300px;display:block;border:1px solid var(--line);border-radius:8px}.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;margin:8px 0}.key{border-left:4px solid;padding-left:6px}.scroller{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:right;padding:8px 8px;border-bottom:1px solid var(--line);white-space:nowrap;font-variant-numeric:tabular-nums}th:first-child,td:first-child{text-align:left}th{background:#eaf1f5}tr:nth-child(even){background:#f6f9fa}.diagram{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:8px 0}.block{background:#eaf4f6;border:1px solid #9ec3d0;border-radius:8px;padding:10px;text-align:center}.block.x{grid-column:span 2;background:#e8eef3}.block.contact{grid-column:span 2;background:#ffedb4;border-color:#bc9339;font-weight:bold}.block.iso{grid-column:span 2;font-size:14px;background:#f4f6f8}.span{grid-column:1/-1}footer{max-width:1250px;margin:auto;padding:0 24px 24px;color:var(--muted)}@media(max-width:800px){main{grid-template-columns:1fr;padding:12px}.stats{grid-template-columns:repeat(2,1fr)}section,aside{padding:15px}.chart{height:270px}}
+</style></head><body><header><h1>ATOMOARKITECTURA · Emulador 004</h1><p>Oblea de doble cara + cuerpo X / A/V · CFB y GPT-6</p></header><main><aside><h2>Parámetros de ensayo</h2><label for="scenario">Estado del contacto</label><select id="scenario"><option value="normal">Referencia</option><option value="degradado">Contacto degradado</option><option value="fuga">Fuga entre caras</option><option value="abierto">Casi abierto</option><option value="custom">Personalizado</option></select>
+<label for="amp">Pulso de entrada (mV)</label><select id="amp"><option>10</option><option>25</option><option>50</option><option selected>100</option><option>200</option></select>
+<label for="rc">Resistencia SUP/SUP (Ω)</label><input type="number" id="rc" min="1" max="1000000000" step="any" value="10000">
+<label for="riso">Aislamiento entre A y B (Ω)</label><input type="number" id="riso" min="1" max="1000000000" step="any" value="1000000">
+<label for="noise">Ruido en entrada (mV RMS)</label><input type="number" id="noise" min="0" max="100" step=".5" value="3">
+<label for="threshold">Umbral de detección (mV)</label><input type="number" id="threshold" min="0.1" max="500" step=".5" value="25">
+<label for="tau">Constante de retención RC (ms)</label><input type="number" id="tau" min="1" max="100000" step="any" value="100">
+<div class="actions"><button id="run">Ejecutar</button><button class="secondary" id="reset">Restablecer</button></div><p class="small">Pulso: 2–6 ms. Paso: 10 µs. Carga de cada cara: 10 nF; resistencias de fuente 10 kΩ y terminación B 20 kΩ; fugas a referencia 1 MΩ. Semilla reproducible: 20261219.</p>
+<div class="warning">Modelo eléctrico equivalente, no circuito MOSFET real, ni simulación cuántica del paladio. Los valores son hipótesis de ensayo y no corresponden al núcleo de 20 µm fabricado.</div></aside>
+<div class="panel"><section><h2>Respuesta de las dos caras</h2><div class="diagram"><div class="block x">Cuerpo X / A/V · origen del pulso</div><div class="block contact">Contacto SUP/SUP (R contacto)</div><div class="block">Cara A · señal recibida</div><div class="block">Cara B · terminación silenciosa</div><div class="block iso">Acoplamiento resistivo R aislamiento entre ambas caras</div></div>
+<div class="stats" aria-live="polite"><div class="stat">Salida media A<strong id="meanA">—</strong></div><div class="stat">Fuga media B<strong id="meanB">—</strong></div><div class="stat">Detección de A<strong id="det">—</strong></div><div class="stat">Ruido RMS A<strong id="rms">—</strong></div><div class="stat">Memoria a 20 ms<strong id="m20">—</strong></div><div class="stat">Memoria a 100 ms<strong id="m100">—</strong></div></div>
+<canvas class="chart" id="chart" aria-label="Gráfica de tensión frente al tiempo"></canvas><div class="legend"><span class="key" style="border-color:#72828b">Entrada ideal</span><span class="key" style="border-color:#236a8b">Cara A</span><span class="key" style="border-color:#bd821e">Cara B</span><span class="key" style="border-color:#b65b52">Umbral</span></div><p id="note" class="small"></p><p class="small">Memoria: muestra del último instante del pulso, conservada por un condensador ideal aislado de la oblea, con fuga RC. No representa una memoria real integrada.</p></section>
+<section style="margin-top:20px"><h2>Matriz de 20 ensayos</h2><p class="small">Cinco amplitudes y cuatro escenarios. Utiliza la selección de ruido, umbral y retención; cada escenario fija su resistencia de contacto y aislamiento de referencia.</p><div class="actions"><button id="batch">Recalcular matriz</button><button class="secondary" id="export">Guardar resultados CSV</button></div><div class="scroller"><table><thead><tr><th>Escenario</th><th>Entrada mV</th><th>A mV</th><th>B mV</th><th>Ruido RMS mV</th><th>Detección</th><th>Latencia ms</th></tr></thead><tbody id="rows"></tbody></table></div><p id="status" class="small" role="status"></p></section></div></main><footer>Hecho por CFB y GPT-6 · 19/12/2026 · Sin red, sin dependencias externas, sin transferencia de datos.</footer><script>
+const DEFAULT={amp:100,rc:10000,riso:1e6,noise:3,threshold:25,cmem:100e-9,rmem:1e6,dt:10e-6,seed:20261219};
+const LEVELS=[10,25,50,100,200];
+const CASES={normal:{},degradado:{rc:200000},fuga:{riso:50000},abierto:{rc:1e9}};
+function rng(seed){let s=seed>>>0;return ()=>{s=(Math.imul(1664525,s)+1013904223)>>>0;return (s+0.5)/4294967296}}
+function sim(opts={}){
+ const p={...DEFAULT,...opts}, dt=p.dt, C=10e-9, rs=10000, rb=20000, rleak=1e6;
+ const ga=1/(rs+p.rc), gb=1/rb, gl=1/rleak, gi=1/p.riso, q=C/dt;
+ const aa=q+ga+gl+gi, bb=q+gb+gl+gi, det=aa*bb-gi*gi;
+ let a=0,b=0,ac=0,bc=0,sum=0,count=0,n2=0,bsum=0,peakB=0,hold=0,run=0,maxrun=0,detected=false,cross=null,mem0=null;
+ const rand=rng(p.seed), data=[];
+ const n=Math.round(.012/dt), dwell=Math.ceil(.0003/dt);
+ for(let i=1;i<=n;i++){
+  const t=i*dt, on=t>=.002-1e-12 && t<.006-1e-12;
+  const ideal=on?p.amp/1000:0, white=p.noise/1000*Math.sqrt(-2*Math.log(rand()))*Math.cos(2*Math.PI*rand());
+  const vin=ideal+white;
+  const v1=q*a+ga*vin, v2=q*b;
+  a=(bb*v1+gi*v2)/det;b=(gi*v1+aa*v2)/det;
+  const c1=q*ac+ga*ideal,c2=q*bc;
+  ac=(bb*c1+gi*c2)/det;bc=(gi*c1+aa*c2)/det;
+  if(t>=.005-1e-12&&t<.006-1e-12){sum+=a;bsum+=b;n2+=(a-ac)**2;count++}
+  if(t>=.002-1e-12&&t<.006-1e-12){peakB=Math.max(peakB,Math.abs(b));if(a>=p.threshold/1000){run++;maxrun=Math.max(maxrun,run);if(run>=dwell&&!detected){detected=true;cross=t-.002}}else run=0}
+  if(i===Math.round(.006/dt)-1)mem0=a;
+  data.push({t:t*1000,vin:vin*1000,ideal:ideal*1000,a:a*1000,b:b*1000,ac:ac*1000,bc:bc*1000});
+ }
+ const tau=p.cmem*p.rmem;
+ return {params:p,meanA:sum/count*1000,meanB:bsum/count*1000,noiseRms:Math.sqrt(n2/count)*1000,peakB:peakB*1000,gain:sum/count*1000/p.amp,detected,latency:cross===null?null:cross*1000,maxrun:maxrun*dt*1000,mem0:mem0*1000,mem20:mem0*Math.exp(-.02/tau)*1000,mem100:mem0*Math.exp(-.1/tau)*1000,tau:tau*1000,data};
+}
+function batch(opts={}){return Object.entries(CASES).flatMap(([scenario,c])=>LEVELS.map(amp=>{const {data,...r}=sim({...opts,...c,amp});return {scenario,amp,...r}}))}
+function checks(){
+ const r=batch(); const find=(s,a)=>r.find(x=>x.scenario===s&&x.amp===a);
+ const tests=[];
+ function test(name,pass,detail){tests.push({name,pass:!!pass,detail})}
+ test('Cinco amplitudes, cuatro escenarios',r.length===20,'20 casos');
+ test('Respuesta base monotónica',LEVELS.every((amp,i)=>!i||find('normal',amp).meanA>find('normal',LEVELS[i-1]).meanA),'Aumenta con entrada');
+ test('Contacto abierto atenúa la señal',find('abierto',200).meanA<1,find('abierto',200).meanA);
+ test('Fuga aumenta acoplamiento entre caras',find('fuga',100).meanB>find('normal',100).meanB,[find('normal',100).meanB,find('fuga',100).meanB]);
+ test('Contacto resistivo degrada respuesta',find('degradado',100).meanA<find('normal',100).meanA,[find('normal',100).meanA,find('degradado',100).meanA]);
+ const p={amp:100,noise:0}, x=sim(p), y=sim({...p,dt:5e-6});
+ test('Convergencia temporal sin ruido',Math.abs(x.meanA-y.meanA)<.1,Math.abs(x.meanA-y.meanA));
+ const g1=1/(10000+DEFAULT.rc),g2=1/20000,gL=1/1e6,gI=1/DEFAULT.riso;
+ const analytic=100*g1*(g2+gL+gI)/((g1+gL+gI)*(g2+gL+gI)-gI*gI);
+ test('Contraste con solución DC (100 mV, sin ruido)',Math.abs(x.meanA-analytic)<.01,{measured:x.meanA,analytic});
+ test('Retención RC ideal 100 ms',Math.abs(x.mem100/x.mem0-Math.exp(-1))<1e-12,x.mem100/x.mem0);
+ test('Repetibilidad con semilla',sim().meanA===sim().meanA,'Igualdad exacta en dos ejecuciones');
+ return {tests,results:r,default:sim()};
+}
+const $=id=>document.getElementById(id);
+const f=(x,n=2)=>x.toLocaleString('es-ES',{minimumFractionDigits:n,maximumFractionDigits:n});
+const names={normal:'Referencia',degradado:'Degradado',fuga:'Fuga',abierto:'Casi abierto'};
+let result=null,matrix=[],matrixOpts=null;
+function params(){const vals={amp:+$('amp').value,rc:+$('rc').value,riso:+$('riso').value,noise:+$('noise').value,threshold:+$('threshold').value,rmem:+$('tau').value/1000/DEFAULT.cmem};for(const k of ['rc','riso','noise','threshold','tau'])if(!$(k).checkValidity()||!$(k).value){$(k).reportValidity();return null}return vals}
+function plot(r){
+ const c=$('chart'),ratio=devicePixelRatio||1,w=c.clientWidth,h=c.clientHeight;c.width=Math.round(w*ratio);c.height=Math.round(h*ratio);const ctx=c.getContext('2d');ctx.scale(ratio,ratio);const L=61,T=15,R=18,B=39;const max=Math.max(r.params.amp,r.params.threshold,...r.data.map(x=>x.a))*1.10+2,min=Math.min(-4,...r.data.map(x=>x.a),...r.data.map(x=>x.b))-2;const X=t=>L+t/12*(w-L-R),Y=v=>T+(max-v)/(max-min)*(h-T-B);
+ ctx.font='13px system-ui';ctx.fillStyle='#53697d';ctx.strokeStyle='#e0e7eb';ctx.lineWidth=1;
+ for(let i=0;i<=5;i++){let v=min+(max-min)*i/5,y=Y(v);ctx.beginPath();ctx.moveTo(L,y);ctx.lineTo(w-R,y);ctx.stroke();ctx.textAlign='right';ctx.fillText(v.toFixed(0)+' mV',L-6,y+4)}
+ for(let i=0;i<=6;i++){const t=i*2,x=X(t);ctx.beginPath();ctx.moveTo(x,T);ctx.lineTo(x,h-B);ctx.stroke();ctx.textAlign='center';ctx.fillText(t+' ms',x,h-B+20)}
+ const line=(key,col)=>{ctx.beginPath();ctx.strokeStyle=col;ctx.lineWidth=key==='a'?2.5:1.6;for(let i=0;i<r.data.length;i++){const v=r.data[i];if(i===0)ctx.moveTo(X(v.t),Y(v[key]));else ctx.lineTo(X(v.t),Y(v[key]))}ctx.stroke()};line('ideal','#72828b');line('b','#bd821e');line('a','#236a8b');ctx.strokeStyle='#b65b52';ctx.setLineDash([6,4]);ctx.beginPath();ctx.moveTo(L,Y(r.params.threshold));ctx.lineTo(w-R,Y(r.params.threshold));ctx.stroke();ctx.setLineDash([]);
+}
+function run(){const p=params();if(!p)return;result=sim(p);for(const [id,key] of [['meanA','meanA'],['meanB','meanB'],['rms','noiseRms'],['m20','mem20'],['m100','mem100']])$(id).textContent=f(result[key])+' mV';$('det').textContent=result.detected?'Sí':'No';$('note').textContent='Ganancia media A: '+f(result.gain*100)+' %. '+(result.detected?'Latencia desde comienzo del pulso: '+f(result.latency)+' ms.':'Sin 0,30 ms consecutivos sobre el umbral durante el pulso.')+' La media y el ruido se calculan entre 5 y 6 ms.';plot(result)}
+function runBatch(){const p=params();if(!p)return;matrixOpts=p;matrix=batch({...p,rc:DEFAULT.rc,riso:DEFAULT.riso});$('rows').replaceChildren(...matrix.map(r=>{const tr=document.createElement('tr');for(const v of [names[r.scenario],r.amp,f(r.meanA,3),f(r.meanB,3),f(r.noiseRms,3),r.detected?'Sí':'No',r.latency===null?'—':f(r.latency)]){const td=document.createElement('td');td.textContent=v;tr.append(td)}return tr}));$('status').textContent=matrix.length+' ensayos calculados. Semilla '+DEFAULT.seed+'. No son resultados físicos.'}
+$('scenario').onchange=()=>{const k=$('scenario').value;if(k!=='custom'){const c={...DEFAULT,...CASES[k]};$('rc').value=c.rc;$('riso').value=c.riso;}run()};
+for(const id of ['rc','riso'])$(id).oninput=()=>$('scenario').value='custom';
+$('run').onclick=run;$('batch').onclick=runBatch;$('amp').onchange=run;
+$('reset').onclick=()=>{$('scenario').value='normal';$('amp').value=DEFAULT.amp;$('rc').value=DEFAULT.rc;$('riso').value=DEFAULT.riso;$('noise').value=DEFAULT.noise;$('threshold').value=DEFAULT.threshold;$('tau').value=100;run();runBatch()};
+$('export').onclick=()=>{if(!matrix.length)return;const columns=['escenario','entrada_mV','Rc_ohm','Riso_ohm','ruido_entrada_mV','umbral_mV','A_mV','B_mV','ruido_A_RMS_mV','detectado','latencia_ms','mem20_mV','mem100_mV','tau_ms','semilla','dt_s'];const data=matrix.map(r=>[r.scenario,r.amp,r.params.rc,r.params.riso,r.params.noise,r.params.threshold,r.meanA,r.meanB,r.noiseRms,r.detected,r.latency??'',r.mem20,r.mem100,r.tau,r.params.seed,r.params.dt].join(','));const blob=new Blob([columns.join(',')+'\n'+data.join('\n')+'\n'],{type:'text/csv;charset=utf-8'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='CFB_ATOMOARKITECTURA_004_ensayos.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+window.addEventListener('resize',()=>{if(result)plot(result)});run();runBatch();
+</script></body></html>
