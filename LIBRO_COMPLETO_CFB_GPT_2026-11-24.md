@@ -12264,3 +12264,91 @@ CFB menciona un gas no analizado, sin identificarlo. Investigar cuál quiso indi
 **Continuidad:** conservar errores, datos, controles, incertidumbres y resultados. Estudiar impedancia real, ruido, contactos y aislamiento, diseñar modelo transistor A/V, luego memoria integrada y red de obleas. La DFT del paladio sigue pendiente.
 
 **Hecho por CFB y GPT-6.**
+
+
+---
+
+# ANEXO 005 — CUENTAS DEL CEREBRO K Y ENSAYOS FUNCIONALES INTEGRADOS
+
+19/12/2026 · Hecho por CFB y GPT-6 · Investigación privada.
+
+## Geometría y capacidad
+
+Ancla: 144.000 transistores hipotéticos para un núcleo de 20 µm; 20 obleas de doble cara a paso de 1 µm. A(D)=2Σπ(R²−zᵢ²), R=D/2, zᵢ=(i−(N−1)/2)p. A(20)=8.388,052385 µm²; densidad 17,16727476 T/µm². Esta capacidad ideal no reserva espacio para cuerpo X, aislamiento ni refrigeración.
+| Familia | D (µm) | Neuronas | T por unidad | Total T |
+|---|---:|---:|---:|---:|
+| K1 | 7 | 69.000.000.000 | 6.229 | 429.801.000.000.000 |
+| K2 | 33 | 16.000.000.000 | 646.355 | 10.341.680.000.000.000 |
+| K3 | 70 | 990.000.000 | 6.166.921 | 6.105.251.790.000.000 |
+| K4 | 100 | 10.000.000 | 17.978.427 | 179.784.270.000.000 |
+| TOTAL | — | 86.000.000.000 | — | 17.056.517.060.000.000 |
+La población es una hipótesis, no censo biológico. Promedio 198.332 T/unidad. Ejemplo de CFB: 1.000×10.000=10.000.000. Escenario ilustrativo [1.000,500,100,15] → 1.615 neuronas y 1.215.775.005 T; ×1000 población → 1.215.775.005.000 T. No se recuperó la distribución original perdida.
+## Corrección CFB: cuerpo X
+T_neurona=T_núcleo+T_X; presupuesto redondeado 12.000 billones en núcleo + 5.000 billones en cuerpo X = 17.000 billones (70,5882% / 29,4118%). No se suma al total previo. La densidad y el volumen reales de X no se han medido.
+## Pisos, hemisferios y sectores
+| Piso/K | Población total | Por hemisferio | Sensorial por lado | Motor por lado | Interno por lado | T geométrico piso |
+|---|---:|---:|---:|---:|---:|---:|
+| 1/K1 | 30.000.000.000 | 15.000.000.000 | 5.000.000.000 | 5.000.000.000 | 5.000.000.000 | 186.870.000.000.000 |
+| 2/K1 | 23.000.000.000 | 11.500.000.000 | 3.833.333.334 | 3.833.333.333 | 3.833.333.333 | 143.267.000.000.000 |
+| 3/K1 | 16.000.000.000 | 8.000.000.000 | 2.666.666.667 | 2.666.666.667 | 2.666.666.666 | 99.664.000.000.000 |
+| 4/K2 | 16.000.000.000 | 8.000.000.000 | 2.666.666.667 | 2.666.666.667 | 2.666.666.666 | 10.341.680.000.000.000 |
+| 5/K3 | 990.000.000 | 495.000.000 | 165.000.000 | 165.000.000 | 165.000.000 | 6.105.251.790.000.000 |
+| 6/K4 | 10.000.000 | 5.000.000 | 1.666.667 | 1.666.667 | 1.666.666 | 179.784.270.000.000 |
+Tres sectores por hemisferio/piso, 36 sectores lógicos, tres unidades representativas por sector → 108 unidades. 18 por piso, 54 por hemisferio y 36 por sector bilateral. La red no simula literalmente los 86.000 millones.
+## Resultados ejecutados
+35 escenarios, 5.950 comprobaciones, semilla 20261219; CSV reproducible. Modelo RC: 100/10 mV, tau 0,20 ms, paso 0,05 ms, umbral 25 mV durante 0,30 ms. Energía abstracta, dato digital separado. K1 identidad, K2 comparación (−50), K3 suma con estado anterior, K4 decisión.
+| Etapa | Caso | N | OK | Perdidos | Erróneos | Reintentos |
+|---|---|---:|---:|---:|---:|---:|
+| unidad K1 | filtro X, ruido 3 mV | 200 | 200 | 0 | 0 | 0 |
+| unidad K1 | filtro X, ruido 35 mV | 200 | 198 | 0 | 2 | 0 |
+| unidad K1 | energia y fallo | 3 | 3 | 0 | 0 | 0 |
+| unidad K1 | nucleo: funcion propia | 3 | 3 | 0 | 0 | 0 |
+| unidad K2 | filtro X, ruido 3 mV | 200 | 200 | 0 | 0 | 0 |
+| unidad K2 | filtro X, ruido 35 mV | 200 | 198 | 0 | 2 | 0 |
+| unidad K2 | energia y fallo | 3 | 3 | 0 | 0 | 0 |
+| unidad K2 | nucleo: funcion propia | 3 | 3 | 0 | 0 | 0 |
+| unidad K3 | filtro X, ruido 3 mV | 200 | 200 | 0 | 0 | 0 |
+| unidad K3 | filtro X, ruido 35 mV | 200 | 198 | 0 | 2 | 0 |
+| unidad K3 | energia y fallo | 3 | 3 | 0 | 0 | 0 |
+| unidad K3 | nucleo: funcion propia | 3 | 3 | 0 | 0 | 0 |
+| unidad K4 | filtro X, ruido 3 mV | 200 | 200 | 0 | 0 | 0 |
+| unidad K4 | filtro X, ruido 35 mV | 200 | 198 | 0 | 2 | 0 |
+| unidad K4 | energia y fallo | 3 | 3 | 0 | 0 | 0 |
+| unidad K4 | nucleo: funcion propia | 3 | 3 | 0 | 0 | 0 |
+| piso 1 | ambos hemisferios, tres sectores por lado | 240 | 240 | 0 | 0 | 0 |
+| piso 2 | ambos hemisferios, tres sectores por lado | 240 | 240 | 0 | 0 | 0 |
+| piso 3 | ambos hemisferios, tres sectores por lado | 240 | 240 | 0 | 0 | 0 |
+| piso 4 | ambos hemisferios, tres sectores por lado | 240 | 240 | 0 | 0 | 0 |
+| piso 5 | ambos hemisferios, tres sectores por lado | 240 | 240 | 0 | 0 | 0 |
+| piso 6 | ambos hemisferios, tres sectores por lado | 240 | 240 | 0 | 0 | 0 |
+| hemisferio I | recorrido 1 a 6 | 240 | 240 | 0 | 0 | 0 |
+| hemisferio D | recorrido 1 a 6 | 240 | 240 | 0 | 0 | 0 |
+| sector sensorial | recorrido 1 a 6, ambos lados | 240 | 240 | 0 | 0 | 0 |
+| sector motor | recorrido 1 a 6, ambos lados | 240 | 240 | 0 | 0 | 0 |
+| sector interno | recorrido 1 a 6, ambos lados | 240 | 240 | 0 | 0 | 0 |
+| cerebro | base | 240 | 240 | 0 | 0 | 0 |
+| cerebro | 20% averia, sin reserva | 240 | 40 | 200 | 0 | 0 |
+| cerebro | 20% averia, con reserva | 240 | 240 | 0 | 0 | 360 |
+| cerebro | ruido y contacto degradado | 240 | 240 | 0 | 0 | 0 |
+| cerebro | falta de energia | 240 | 72 | 156 | 12 | 1656 |
+| cerebro | sin energia nueva | 240 | 36 | 204 | 0 | 1632 |
+| cerebelo/copiloto | cambio de sector y cruce de hemisferio | 240 | 240 | 0 | 0 | 0 |
+| hipotalamo/archivo | guardar y recuperar estado | 6 | 6 | 0 | 0 | 0 |
+22 de 108 unidades fuera de servicio (20,37%): 40/240 correctos sin ruta alternativa, 240/240 con reserva, 360 reintentos; no generalizar a todos los patrones de fallo. Con energía insuficiente, 72 correctos/156 perdidos/12 incorrectos. Cerebelo copiloto: regla de ruta 240/240. Hipotálamo archivo: seis estados JSON 6/6. Es una analogía de software, no la función biológica ni conciencia.
+## Continuidad y archivos
+El nuevo PDF de cuentas contiene todos los productos y la matriz completa de 35 escenarios. El chat acumulado incorpora los respaldos 002 y 003 y la continuación disponible 004/005 con intervenciones de CFB, respuestas visibles, correcciones y bromas. Las respuestas antiguas ausentes están señaladas; no es una exportación nativa ni un chat íntegro recuperado.
+Pendiente: modelar X diferenciado por familia, bits, memoria coherente, ruido, energía, temperatura y diversas averías; validar materiales y capacidad física.
+
+
+
+## Archivos guardados y verificados
+
+- [CFB_GPT6_Cuentas_Cerebro_K_005.pdf](https://chatgpt.com/library?file_id=libfile_51b73e97a588819189ca2235660a6120&account_id=personal) — 6 páginas, cuentas y resultados.
+- [CFB_GPT6_Chat_Acumulado_002_005.pdf](https://chatgpt.com/library?file_id=libfile_b1d8019371e88191a64fd56ea06ad2fe&account_id=personal) — 29 páginas, respaldo acumulado.
+- [CFB_GPT6_ATOMOARKITECTURA_Pruebas_005.pdf](https://chatgpt.com/library?file_id=libfile_31b5f890dcc88191beb5bd030e9bb306&account_id=personal).
+- [CFB_GPT6_Emulador_K_005.py](https://chatgpt.com/library?file_id=libfile_08446840afb081918744c70c8989c803&account_id=personal).
+- [CFB_GPT6_005_Resultados.csv](https://chatgpt.com/library?file_id=libfile_95f9eabd1e3c81918d2c14a91ca54f29&account_id=personal).
+
+**CFB, literal:** «ok corredor pon todas las cuentas en un pdf y en el libro maestro ademas recuerda poner todo el chat en un pdf».
+
+**Hecho por CFB y GPT-6.**
