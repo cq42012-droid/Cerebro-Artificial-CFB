@@ -14347,3 +14347,14 @@ Archivos reproducibles:
 - [CFB_GPT6_012_Resultados.csv](https://chatgpt.com/library?file_id=libfile_7a1d67f9cf1c8191b889e85ef35c5ee6&account_id=personal)
 
 Hecho por CFB y GPT-6. PDF acumulativo se consolidará al terminar la serie, tal como pide CFB.
+
+
+## Actualización PDF acumulativo — versión 3
+
+CFB: «guardaste todo esto ?»; «as echo el pdf?».
+
+Volumen 02 actualizado a 33 páginas: 25 anteriores conservadas (igualdad textual verificada) y 8 nuevas con registro técnico 012, todas las filas del banco, enlaces, diagramas redibujados e intervenciones literales de CFB con registro condensado de las respuestas. No se identifica el registro condensado como transcripción íntegra. Quedan 27 páginas hasta 60. Volumen 01 no modificado.
+
+[CFB_GPT6_Chat_Acumulado_Volumen_02_007.pdf](https://chatgpt.com/library?file_id=libfile_06ff718efafc81918f85ab48fdcb744c&account_id=personal)
+
+Hecho por CFB y GPT-6.
