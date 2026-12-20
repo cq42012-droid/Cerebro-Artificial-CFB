@@ -14380,3 +14380,37 @@ CFB: «devemos estar en el 10 % de error humano por la temperatura se eleva el c
 Interpretación reactor = inicio de fuente eléctrica del cerebro, no reactor nuclear. Meta provisional 10% de rizado como primera mejora (15% a 10% = 5 puntos y 33,33% reducción relativa). Error de datos, fallos térmicos y destrucción física se evalúan aparte. NIST a 300 K: aire 26,4, He 155,7, Ne 49,4, Ar 17,7 mW/(m K). Conductividad relativa a aire: He 589,77%, Ne 187,12%, Ar 67,05%. En modelo RC térmico 009, R=0,8+1,2*26,4/k K/W: He 1,00347, Ne 1,44130, aire 2, Ar 2,58983. Reducción de elevación térmica frente a aire: He 49,83%, Ne 27,94%, Ar -29,49%. Con ambiente 27 C, 3 W hipotéticos y equilibrio sin protección: He 30,01 C, Ne 31,32 C, aire 33 C, Ar 34,77 C (009 detuvo carga antes). No extrapolar a neurona ni cerebro real. Conteo supuesto 86.000 millones: 0,001% destrucción = 860.000; 0,01% = 8,6 millones; 0,1% = 86 millones; 1% = 860 millones; 10% = 8.600 millones. No es predicción de destrucción: falta distribución de potencia y temperatura de arranque, umbrales de daño, duración y materiales. Prueba 009 inhibió 644/1000 comandos en sobrecarga, no midió neuronas destruidas. Propuesta: arranque por grupos tras verificar refrigeración, alertas y paro térmico local según umbrales provisionales de 32 y 34,5 C; objetivo 35 C ambiente/módulo conceptual, no límite físico de semiconductor. Pendiente ensayo arranque y fallos correlacionados.
 
 Fuentes: https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=957066 ; https://www.ti.com/lit/eb/slyy168/slyy168.pdf . Pendiente incorporación PDF. Hecho por CFB y GPT-6.
+
+
+## Prueba 013-A — Arranque térmico progresivo (19-12-2026)
+
+CFB: «ok asemos esa prueva pero estamos dentro del 15 % de errores , no es malo la perfeccion solo trae destrucciones eso iso que al querer usar uranio mas de 1 humano muriera , y ademas recuperamos todo el abecedario en las pruebas anteriores so es perfecto el 15 % nos da margen».
+
+Se simularon 15 escenarios × 120 s, 6 grupos iguales abstractos, dt 0,1 s, modelo térmico 009 (C=8 J/K, R=0,8+1,2*26,4/k K/W). Potencia reposo 0,4 W, total régimen 3 W; pico adicional total 9 W distribuido entre grupos durante 10 s a partir de cada activación; intervalo mínimo 12 s y alerta 32 °C, paro enclavado 34,5 °C; objetivo 35 °C. Ambiente 27 °C salvo escenario de 36 °C. Estos parámetros son hipótesis, no mediciones ni modelo de los 86.000 millones de neuronas. Se probó rizado de 15% y 30% pico a pico, 0,5 V nominal y ventana 0,475–0,525; respaldo ideal de rizado 1% o fluctuación común; paquetes de letras UTF-8 con CRC32 y secuencia. Fuera de ventana no se transmite, sin retransmisión. El calor depende de grupos activos y carga, no de los errores de datos. Las transmisiones solo se cuentan cuando el grupo está activo. El paro no se interpreta como destrucción física. No hay reactor nuclear ni experimento con uranio.
+
+| caso | gas | modo | proteccion_termica | ambiente_C | rizado_pp_pct | respaldo_comun | grupos_autorizados | grupos_activos_final | t_todos_s | t_paro_s | T_max_C | T_final_C | segundos_sobre35 | segundos_alerta | segundos_todos_activos | grupos_pasos_activos | letras_intentadas | letras_correctas | letras_ausentes | letras_incorrectas | rescates |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Helio simultaneo sin paro | Helio | simultaneo | False | 27.0 | 15 | False | 6 | 6 | 0.0 |  | 35.5767 | 30.0104 | 2.1 | 13.9 | 120.0 | 7200 | 7200 | 7200 | 0 | 0 | 3780 |
+| Helio simultaneo protegido | Helio | simultaneo | True | 27.0 | 15 | False | 6 | 0 | 0.0 | 7.9 | 34.5407 | 27.4014 | 0.0 | 7.1 | 7.9 | 474 | 474 | 474 | 0 | 0 | 240 |
+| Helio progresivo protegido | Helio | progresivo | True | 27.0 | 15 | False | 6 | 6 | 60.0 |  | 31.231 | 30.0128 | 0.0 | 0.0 | 60.0 | 5400 | 5400 | 5400 | 0 | 0 | 2835 |
+| Neon simultaneo sin paro | Neon | simultaneo | False | 27.0 | 15 | False | 6 | 6 | 0.0 |  | 37.0298 | 31.3243 | 7.9 | 30.6 | 120.0 | 7200 | 7200 | 7200 | 0 | 0 | 3780 |
+| Neon simultaneo protegido | Neon | simultaneo | True | 27.0 | 15 | False | 6 | 0 | 0.0 | 6.6000000000000005 | 34.5379 | 27.5769 | 0.0 | 7.9 | 6.6 | 396 | 396 | 396 | 0 | 0 | 210 |
+| Neon progresivo protegido | Neon | progresivo | True | 27.0 | 15 | False | 6 | 6 | 60.0 |  | 32.8523 | 31.3439 | 0.0 | 24.5 | 60.0 | 5400 | 5400 | 5400 | 0 | 0 | 2835 |
+| Aire simultaneo sin paro | Aire | simultaneo | False | 27.0 | 15 | False | 6 | 6 | 0.0 |  | 38.1537 | 33.0053 | 18.7 | 116.3 | 120.0 | 7200 | 7200 | 7200 | 0 | 0 | 3780 |
+| Aire simultaneo protegido | Aire | simultaneo | True | 27.0 | 15 | False | 6 | 0 | 0.0 | 6.0 | 34.5051 | 27.8054 | 0.0 | 9.7 | 6.0 | 360 | 360 | 360 | 0 | 0 | 180 |
+| Aire progresivo protegido | Aire | progresivo | True | 27.0 | 15 | False | 5 | 5 |  |  | 33.4558 | 32.1872 | 0.0 | 82.0 | 0.0 | 4692 | 4692 | 4692 | 0 | 0 | 2462 |
+| Argon simultaneo sin paro | Argon | simultaneo | False | 27.0 | 15 | False | 6 | 6 | 0.0 |  | 38.8985 | 34.7899 | 63.6 | 116.4 | 120.0 | 7200 | 7200 | 7200 | 0 | 0 | 3780 |
+| Argon simultaneo protegido | Argon | simultaneo | True | 27.0 | 15 | False | 6 | 0 | 0.0 | 5.800000000000001 | 34.5884 | 28.0624 | 0.0 | 12.6 | 5.8 | 348 | 348 | 348 | 0 | 0 | 180 |
+| Argon progresivo protegido | Argon | progresivo | True | 27.0 | 15 | False | 4 | 4 |  |  | 33.6871 | 32.5892 | 0.0 | 90.8 | 0.0 | 3940 | 3940 | 3940 | 0 | 0 | 2069 |
+| Helio progresivo ambiente 36 C | Helio | progresivo | True | 36.0 | 15 | False | 0 | 0 |  | 0.0 | 36.4014 | 36.4014 | 120.0 | 120.0 | 0.0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Helio progresivo respaldo comun | Helio | progresivo | True | 27.0 | 15 | True | 6 | 6 | 60.0 |  | 31.231 | 30.0128 | 0.0 | 0.0 | 60.0 | 5400 | 5400 | 2565 | 2835 | 0 | 0 |
+| Helio progresivo 30% rizado | Helio | progresivo | True | 27.0 | 30 | False | 6 | 6 | 60.0 |  | 31.231 | 30.0128 | 0.0 | 0.0 | 60.0 | 5400 | 5400 | 5400 | 0 | 0 | 3974 |
+
+Helio simultáneo sin protección 35,5767 °C; paro protegido a 7,9 s y pico 34,5407 °C. Progresivo 31,231 °C, todos activos a 60 s, 5.400/5.400 letras, 2.835 rescates; 0 s por encima de 35 °C. Neón progresivo 32,8523 °C, seis grupos; aire 33,4558 °C cinco grupos; argón 33,6871 °C cuatro grupos. Temperatura ambiente 36 °C: no arrancó, aun así superó límite desde el inicio. Respaldo común: 2.565/5.400 correctas, 2.835 ausentes. En rizado 30% con respaldo ideal: 5.400 correctas, 3.974 rescates. Ninguna letra incorrecta aceptada en todos los escenarios. El modelo no predice daño, no mide hardware, no modela puntos calientes individuales, distribución real de energía, variación de parámetros, disipación espacial ni fallos inducidos por temperatura. El 15% es una condición de estrés, no margen seguro demostrado. Siguiente 013-B: SUP/SUP y acoplamiento RLC. 
+
+Archivos:
+- [CFB_GPT6_013A_Arranque_Termico.py](https://chatgpt.com/library?file_id=libfile_4ececa99787c8191828e16e89d8e296d&account_id=personal)
+- [CFB_GPT6_013A_Resultados.csv](https://chatgpt.com/library?file_id=libfile_53e29940a1a08191a7a4edda3037058b&account_id=personal)
+- [CFB_GPT6_013A_Trazas.csv](https://chatgpt.com/library?file_id=libfile_11d9a9c2a9008191ab8888f12caa2d0f&account_id=personal)
+
+Hecho por CFB y GPT-6. Pendiente incorporación al PDF acumulativo.
