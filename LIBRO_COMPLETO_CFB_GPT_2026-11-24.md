@@ -14151,3 +14151,36 @@ Archivos reproducibles guardados:
 - [CFB_GPT6_009_Trazas.csv](https://chatgpt.com/library?file_id=libfile_9ebb2f9470408191800bf9bee97ac872&account_id=personal)
 
 El PDF acumulativo del volumen 02 permanece en 15 páginas; pendiente de añadir la conversación completa y esta prueba.
+
+
+## Prueba 010 — Abecedario español, integridad de información y memoria (19-12-2026)
+
+**Hecho por CFB y GPT-6.**
+
+CFB: «acavas de , borrar el error humano ? ese 15 % desaparecio tenemos menos del 1% so la letra aeiou no se pierden , probemos con el abecedario»
+
+Se ejecutó una extensión lógica del emulador 009 (Python, biblioteca estándar): 27 letras × 100 repeticiones × 12 casos = 32.400 letras originales. Comparación exacta de cada posición, vocales y eñe. Tensión nominal 0,5 V; ventana supuesta 0,475–0,525 V; ondulación sinusoidal de 15% pico a pico (0,462628–0,537372 V muestreados). CRC32 para detectar corrupción, secuencia, respaldo ideal independiente, memoria duplicada y retransmisión tardía desde origen conservado. Todos los casos y aserciones se ejecutaron correctamente. No es una simulación SPICE ni física del MOSFET A/V, ni prueba de persistencia real. Se usaron minúsculas UTF-8.
+
+| Caso | Correctas | Incorrectas | Ausentes | Vocales correctas/500 | Ñ correctas/100 | Abecedarios/100 | Respaldo | Reenvío | Memoria recuperada |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 01 ideal | 2700 | 0 | 0 | 500 | 100 | 100 | 0 | 0 | 0 |
+| 02 15% sin respaldo | 1280 | 0 | 1420 | 237 | 48 | 0 | 0 | 0 | 0 |
+| 03 15% protegido | 2700 | 0 | 0 | 500 | 100 | 100 | 1420 | 0 | 0 |
+| 04 30% protegido | 2700 | 0 | 0 | 500 | 100 | 100 | 1988 | 0 | 0 |
+| 05 corrupcion sin proteccion | 2430 | 270 | 0 | 450 | 90 | 0 | 0 | 0 | 0 |
+| 06 15% y corrupcion primaria | 2700 | 0 | 0 | 500 | 100 | 100 | 1550 | 0 | 0 |
+| 07 interrupcion doble sin reenvio | 2500 | 0 | 200 | 463 | 93 | 92 | 1315 | 0 | 0 |
+| 08 interrupcion doble con reenvio | 2700 | 0 | 0 | 500 | 100 | 100 | 1315 | 200 | 0 |
+| 09 fallo memoria primaria | 2700 | 0 | 0 | 500 | 100 | 100 | 1420 | 0 | 135 |
+| 10 fallo ambas memorias | 2565 | 0 | 135 | 475 | 95 | 0 | 1420 | 0 | 0 |
+| 11 corrupcion doble y reenvio | 2700 | 0 | 0 | 500 | 100 | 100 | 1280 | 270 | 0 |
+| 12 fallo permanente doble | 0 | 0 | 2700 | 0 | 0 | 0 | 0 | 0 | 0 |
+
+Con 15% de fluctuación y respaldo, 2.700/2.700 letras y 100/100 abecedarios completos, incluyendo 500/500 vocales y 100/100 eñes; 1.420 usos del respaldo. Sin respaldo, 1.420 ausentes (52,59% en este modelo por la ventana elegida, no una predicción física). Con 30%, 1.988 rescates. La doble interrupción perdió temporalmente 200 letras y las recuperó al reabrir el canal ideal con origen intacto. Doble corrupción de memoria: pérdida 135/2700 (5%). Fallo permanente de ambos canales: pérdida total. El 15% eléctrico sigue presente; 0% observado de pérdida en algunos escenarios no significa eliminar el error humano, ni demostrar menos de 1% de pérdida física. El modelo presupone respaldo independiente capaz de funcionar fuera de la ventana primaria, fuente de retransmisión intacta y memoria ideal salvo fallos inyectados; no simula tiempo, energía ni escalabilidad real. Pendiente: datos aleatorios, secuencias distintas, ruido común, fallos de alimentación compartida y conservación real de memoria.
+
+Archivos guardados:
+- [CFB_GPT6_010_Emulador_Abecedario.py](https://chatgpt.com/library?file_id=libfile_37a58c3837848191afe1fe3f818646eb&account_id=personal)
+- [CFB_GPT6_010_Resultados.csv](https://chatgpt.com/library?file_id=libfile_18dd61d543308191b207474f46b1a3e7&account_id=personal)
+- [CFB_GPT6_010_Detalle.csv](https://chatgpt.com/library?file_id=libfile_e618767966ac8191ac7c2a067f3041f9&account_id=personal)
+
+PDF acumulativo del volumen 02: pendiente de incorporar esta prueba y conversación completa; no se modificó en esta operación.
