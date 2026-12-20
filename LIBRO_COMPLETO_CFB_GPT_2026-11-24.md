@@ -14414,3 +14414,10 @@ Archivos:
 - [CFB_GPT6_013A_Trazas.csv](https://chatgpt.com/library?file_id=libfile_11d9a9c2a9008191ab8888f12caa2d0f&account_id=personal)
 
 Hecho por CFB y GPT-6. Pendiente incorporación al PDF acumulativo.
+
+
+## Inductancia integrada en capas — antecedente español para 013-B
+
+CFB: «nos falta inductancia ya me avia olvidado eso creo que lo isieron en capas en un chip , lo creo un espaniol creo no me recuerdo».
+
+Se identificó un antecedente concreto: A. Goñi Iturri, F. J. del Pino, S. L. Khemchandani, J. García, B. González y A. Hernández (Universidad de Las Palmas de Gran Canaria), A study of stacked and miniature 3-D inductor performance for radio frequency integrated circuit design (SPIE 2007). Nueve estructuras fabricadas en SiGe 0,35 µm con cuatro niveles de metal; algunos apilamientos ocupan 48% de superficie del planar equivalente, miniaturas 3D hasta 22% en ciertos casos; calidad Q degradada por proximidad al sustrato. No se confirma identidad exacta del inventor que CFB recuerda, ni generaliza al tamaño K1. Fuente: https://accedacris.ulpgc.es/bitstream/10553/46919/1/SPIE2007-Stacked.pdf . Antecedente complementario Universidad Politécnica de Madrid, Jesús Ángel Oliver, modelado de inductores en chip: https://cei.upm.es/media/TFG/2015_16_Oferta_TFG_CEI_DIE.pdf . Propuesta: comparar inductancia espiral plana, multicapa y parásita de contactos SUP/SUP en 013-B, sin ferrita ni filamentos de unión externos como requisito conceptual. Evaluar pérdidas R, L, C, acoplamiento magnético, resonancia y calentamiento; no presuponer que la inductancia elimina ruido ni que el dispositivo completo mida un átomo. Ejemplo ilustrativo: a 100 MHz, 1 nH tiene reactancia 0,628 Ω; con 138 fF, resonancia ideal LC ~13,55 GHz. Para 100 MHz, C=138 fF exige L~18,36 µH en LC ideal, no un valor realizable demostrado en K1. No se ejecutó 013-B aún. Pendiente PDF acumulativo. Hecho por CFB y GPT-6.
