@@ -14592,3 +14592,52 @@ El hallazgo relevante no es una batería perpetua: es la combinación física de
 Alcance: selección amplia de referencias pertinentes y perfiles públicos comprobables, no bibliografías completas de toda la carrera, no recuperación de documentos perdidos ni investigación experimental propia. Se mantiene pendiente la confirmación por CFB de la identidad exacta de los investigadores que recordó. No se contactó a nadie.
 
 Archivo complementario en carpeta Investigadores y referencias K: [CFB_GPT6_Investigadores_Bioenergia_K.md](https://chatgpt.com/library?file_id=libfile_924b126747448191b251a834cceed54c&account_id=personal). [Carpeta](https://chatgpt.com/library/d/6b274f2c91148191aaa8da79338cddc1).
+
+
+## 013-B6 revisión y 013-B7: filtrado de energía e información (20/12/2026)
+Hecho por CFB y GPT-6. CFB: «no como ladrillos pero ese pintor lo mira con ganas de decorar algun muro de dorado , si  no tenemos las partes del cuerpo todavia solo consentremos que el cuerpo x funcione sin el nada se podra aser cuerpo x , piso 1 k1 , piso 2 k1, piso 3 k1 y no tenemos energia combencional ni seniales fiables recolectadas correctamente». CFB: «opa si ese era la idea primaria solo que no savemos sacar el ruido de la corriente». CFB: «ok veamos 13-b6 y 13-b7». Prioridad cuerpo X y K1, sin desarrollo corporal. B6: 59 casos previos, 20 agregados de 50 neuronas, 500/300/200 por piso; corte permanente doble 21/27 sin malla y 27/27 con malla; fallo interno 950 activas; apagón total con memoria volátil 10/27; malla caliente con fuente A caída 1000 activas por conmutación ideal. No se repitió B6 ni se midió ruido allí.
+B7 ejecutado: 600 ensayos de una neurona funcional, 20 semillas emparejadas, 0/5/10/15/20% RMS respecto a 500mV, 3 perfiles (blanco, baja frecuencia, interferencia BPSK alineada), 2 modos (directo/separado). 650mV DC, BPSK 100MHz ±20mV, 100ns/bit, Fs 2GHz, 216 bits (27 letras), filtro digital causal LP 5MHz orden 2 y BP 75–125MHz orden 2 prototipo; regulador ideal Vout=clip(Vpre-50mV,0,500mV), detector coherente ideal. Letra válida si bits correctos y tensión ±1mV en ventana de lectura. Sin corrección/reintentos. Con 15% blanco rizado pre-regulador 76,3359→5,6089 mV RMS, 500mV salida ideal, 504/540 letras y 96/100 vocales válidas, 5/20 alfabetos íntegros; BER 0,8565%. Baja frecuencia 15%: 540 decodificadas pero 404 válidas y 80 vocales, mínimo 492,566mV. Interferencia alineada: 0/540 letras completas en cada nivel no nulo aun con 500mV, caso adverso específico. 1µA constante ensayo 21,6µs ideal sin ruido: Ein 14,04pJ, Eout 10,80pJ, pérdida regulador 3,24pJ (23,08%), no pérdidas totales. No se extrapola a material físico, 138fF, RLC, calor ni cerebro completo. B7-2 pendiente: filtros RLC e impedancias reales, regulador no ideal, CRC, reintentos, rechazo de interferencia y rutas B6. Simulación en entorno de trabajo, no laptop de CFB. Se conservan los fallos.
+
+Resultados completos CSV:
+```csv
+perfil,ruido_pct,modo,ensayos,rizado_pre_RMS_mV,error_salida_RMS_mV,peor_min_mV,tiempo_en_margen_pct,BER_pct,letras_decodificadas,vocales_decodificadas,letras_validas,vocales_validas,alfabetos_validos,perdida_reg_pJ
+banda_ancha,0,directo,20,14.1421,0.0,500.0,100.0,0.0,540,100,540,100,20,3.24
+banda_ancha,0,separado,20,0.0952,0.0,500.0,100.0,0.0,540,100,540,100,20,3.24
+banda_ancha,5,directo,20,28.7354,0.0894,467.086,99.987,0.0,540,100,468,84,0,3.2401
+banda_ancha,5,separado,20,1.8706,0.0,500.0,100.0,0.0,540,100,540,100,20,3.2401
+banda_ancha,10,directo,20,51.9754,4.3592,354.172,97.3988,0.0,540,100,0,0,0,3.2518
+banda_ancha,10,separado,20,3.7394,0.0,500.0,100.0,0.0,540,100,540,100,20,3.2402
+banda_ancha,15,directo,20,76.3359,14.6086,241.259,90.6971,1.3657,484,94,0,0,0,3.3138
+banda_ancha,15,separado,20,5.6089,0.0,500.0,100.0,0.8565,504,96,504,96,5,3.2402
+banda_ancha,20,directo,20,101.0094,28.0321,128.345,84.114,4.4444,379,75,0,0,0,3.4259
+banda_ancha,20,separado,20,7.4787,0.0,500.0,100.0,4.0972,381,70,381,70,0,3.2403
+baja_frecuencia,0,directo,20,14.1421,0.0,500.0,100.0,0.0,540,100,540,100,20,3.24
+baja_frecuencia,0,separado,20,0.0952,0.0,500.0,100.0,0.0,540,100,540,100,20,3.24
+baja_frecuencia,5,directo,20,28.727,0.0,500.0,100.0,0.0,540,100,540,100,20,3.2403
+baja_frecuencia,5,separado,20,23.5294,0.0,500.0,100.0,0.0,540,100,540,100,20,3.2404
+baja_frecuencia,10,directo,20,51.9662,1.013,448.237,99.1615,0.0,540,100,19,2,0,3.2423
+baja_frecuencia,10,separado,20,47.0584,0.0,500.0,100.0,0.0,540,100,540,100,20,3.2409
+baja_frecuencia,15,directo,20,76.3264,8.1248,378.233,90.1112,0.0,540,100,0,0,0,3.285
+baja_frecuencia,15,separado,20,70.5876,0.2536,492.566,98.8407,0.0,540,100,404,80,0,3.2419
+baja_frecuencia,20,directo,20,100.9998,20.4181,308.229,79.4069,0.0,540,100,0,0,0,3.405
+baja_frecuencia,20,separado,20,94.1167,11.5936,456.72,77.4596,0.0,540,100,1,1,0,3.3507
+misma_banda,0,directo,20,14.1421,0.0,500.0,100.0,0.0,540,100,540,100,20,3.24
+misma_banda,0,separado,20,0.0952,0.0,500.0,100.0,0.0,540,100,540,100,20,3.24
+misma_banda,5,directo,20,28.7397,0.0,500.0,100.0,49.8843,0,0,0,0,0,3.24
+misma_banda,5,separado,20,0.6437,0.0,500.0,100.0,49.8843,0,0,0,0,0,3.24
+misma_banda,10,directo,20,51.986,1.3527,438.366,98.6921,49.8843,0,0,0,0,0,3.2427
+misma_banda,10,separado,20,1.2784,0.0,500.0,100.0,49.8843,0,0,0,0,0,3.24
+misma_banda,15,directo,20,76.3495,8.8743,367.55,90.0166,49.8843,0,0,0,0,0,3.2887
+misma_banda,15,separado,20,1.9154,0.0,500.0,100.0,49.8843,0,0,0,0,0,3.2401
+misma_banda,20,directo,20,101.0246,20.9546,296.733,79.7925,49.8843,0,0,0,0,0,3.4058
+misma_banda,20,separado,20,2.5531,0.0,500.0,100.0,49.8843,0,0,0,0,0,3.2401
+```
+
+Archivos guardados:
+- [CFB_GPT6_013B7_Informe_Filtrado.pdf](https://chatgpt.com/library?file_id=libfile_014ce2a31d648191826c35df811fb369&account_id=personal)
+- [CFB_GPT6_013B7_Filtrado.py](https://chatgpt.com/library?file_id=libfile_b476c942ec1881919b8bc57ba2f7611d&account_id=personal)
+- [CFB_GPT6_013B7_Resultados.csv](https://chatgpt.com/library?file_id=libfile_5cad4042ff6c8191911601e5fcbdb116&account_id=personal)
+- [CFB_GPT6_013B7_Ensayos.csv](https://chatgpt.com/library?file_id=libfile_1241abcda1e88191a5aacd6b8d7cf7b9&account_id=personal)
+- [CFB_GPT6_013B7_Traza.csv](https://chatgpt.com/library?file_id=libfile_f5018f2745608191b07407d53f48648a&account_id=personal)
+- [CFB_GPT6_Chat_Acumulado_Volumen_03_001.pdf](https://chatgpt.com/library?file_id=libfile_5b58f6e30c8c8191827b5dcbb95960ac&account_id=personal)
+Vol. 03 actualizado a 13 páginas, 9 previas preservadas. Se incorporan intervenciones literales disponibles y registro técnico condensado de respuestas, no transcripción literal completa de todas las respuestas.
