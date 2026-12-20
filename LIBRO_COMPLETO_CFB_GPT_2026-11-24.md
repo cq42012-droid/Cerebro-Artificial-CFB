@@ -14545,3 +14545,50 @@ CFB: «si esa colonia me esta costando trabajo , so si se va del planeta la corr
 CFB: «se que tienes razon pero quiero una autonomia estilo humana sin coecciones a un cargador la pila atomica de tamanio 2205 so ne izo y podria ser peligoras para los humanos si se estropea».
 CFB: «si el conteiner estaria en el estomago pero una relasion sexual daria una precencia algo peligrosa la aotomica es de caracteristicas diminutas y necesitas aproximadamente 12,5 a 24 ,7 v refrigerante camra de plomo agua pesada sirculante no es viable».
 Registro: 013-B6 prueba distribución, no generación/autonomía. Propuesta fuente A principal, reserva B funcional y C supervisión/estado persistente; reinicio gradual. Autonomía sin conexión a cargador no significa ausencia de aportes energéticos. Recuperar piel fotovoltaica, combustible no radiactivo (investigación), almacenamiento distribuido y recuperación parcial de energía. BV100 anunciada 15×15×5mm, 100µW, 3V; modelo 2205 no identificado. Contacto humano estrecho exige seguridad incluso ante fallo; se propone excluir fuentes radiactivas del diseño operativo, no cámara de plomo ni agua pesada. Ubicación abdominal de contenedor como propuesta sujeta a impactos, aislamiento, calor y fugas; sistemas no radiactivos certificados y desconexión segura, no diseño final. Candidatos de distribución corporal 12,5–24,7V DC; entrada local K1 650mV y regulación 500mV. 25 W hipotéticos corresponden a 600 Wh/día solo cerebro; I=P/V a 12,5V 2A, a 24,7V 1,012A, ideal y sin pérdidas. No son consumos/seguridad validados del androide. Próxima prueba 013-B7: presupuesto, autonomía y reserva ante fallo total, pérdida/recuperación de memoria, sin ejecutar aún. Fuentes: https://www.iaea.org/sites/default/files/radiation0204.pdf#page=71 ; https://www.iaea.org/sites/default/files/iaeasafeguards_glossary.pdf#page=51 ; https://www.energy.gov/cmei/fuels/fuel-cells ; https://www.world-nuclear-news.org/articles/nuclear-battery-chinese-firm-aiming-for-mass-mark . PDF volumen 03 versión 2: 7 páginas, 6 anteriores intactas, nueva página con los tres mensajes literales y registros técnicos condensados. [CFB_GPT6_Chat_Acumulado_Volumen_03_001.pdf](https://chatgpt.com/library?file_id=libfile_5b58f6e30c8c8191827b5dcbb95960ac&account_id=personal). Hecho por CFB y GPT-6.
+
+
+## Anexo de investigación — bioenergía y biosupercapacitores (20/12/2026)
+
+# Bioenergía y biosupercapacitores — dossier complementario de investigadores K
+20/12/2026 · Hecho por CFB y GPT-6 · PRIVADO
+
+Registro literal:
+- CFB: «una ruso iso una investigasion y un chino la termino sobre energia biologica».
+- CFB: «pon sus estudios y toda la info de estos investigadores en el libro recuerda donde ? encontramos oro».
+
+## 1. Dmitry (Dmitrii) Pankratov — bioelectroquímica
+Afiliaciones documentadas en 2013: Malmö University (Suecia), A. N. Bach Institute of Biochemistry y Kurchatov Institute (Moscú). Doctorado de 2016 en Malmö sobre biosupercapacitores autorrecargables. En 2017–2018 consta actividad en DTU (Dinamarca). En 2019 colaboró con Shen, desde el entorno académico de Lund. No se presume nacionalidad por el nombre.
+- [Perfil bibliográfico y tesis de 2016, 62 páginas](https://mau.diva-portal.org/smash/person.jsf?faces-redirect=true&language=en&pid=authority-person%3A76707&searchType=SIMPLE). Electrodos con enzimas redox, nanotubos de carbono, polímeros conductores, hidrogeles redox y nanopartículas de oro; caracterización de potencia, tensión, carga y estabilidad.
+- [2013 — Self-Charging Electrochemical Biocapacitor](https://doi.org/10.1002/celc.201300142). Comunicación publicada en línea en diciembre de 2013; volumen impreso 1(2), pp. 343–346. Combina conversión electroquímica enzimática con almacenamiento. Nanopartículas de oro en los electrodos, no una fuente de energía de oro.
+- [2014 — Hybrid Electric Power Biodevices](https://doi.org/10.1002/celc.201402158). Revisión de electrodos con dos funciones: generación y almacenamiento de carga.
+- [2017 — Bioenergy conversion and storage systems](https://orbit.dtu.dk/en/publications/bioenergy-conversion-and-storage-systems-from-conventional-electr/). Pankratov y Qijin Chi; conferencia DTU Sustain, sobre alternativas enzimáticas y fotoelectroquímicas para fuentes miniaturizadas.
+
+## 2. Fei Shen — bioelectroquímica y almacenamiento
+Doctorado DTU Chemistry (2019), supervisores Jingdong Zhang y Jens Ulstrup; proyecto 2015–2019. En 2025 consta afiliación a Suzhou City University, China. No se ha verificado ciudadanía ni que terminara definitivamente el trabajo de Pankratov; sí se verificaron publicaciones conjuntas y continuidad temática.
+- [Tesis doctoral abierta — Enzymatic Biofuel Cells and Biosupercapacitors, 105 páginas](https://orbit.dtu.dk/en/publications/enzymatic-biofuel-cells-and-biosupercapacitors/). Electrodos de papel de grafeno y dispositivos híbridos, conversión energética y almacenamiento.
+- [Proyecto DTU](https://orbit.dtu.dk/en/projects/nanoscale-bioelectrochemistry-for-development-of-enzymatic-fuel-c/).
+- [2025 — Combining enzymatic biofuel cells with supercapacitors to self-charging hybrid devices](https://doi.org/10.1002/tcr.202400248). Revisión científica con Xinxin Xiao, Qiming Dai, Hailin Li, Xinyang Zhang, Kang Huang, Yuanbo Zhou, Songlin Xue y Xiaohui Zhao. Afiliaciones y autoría en [PubMed](https://pubmed.ncbi.nlm.nih.gov/40200663/). No equivale a prueba de autonomía humanoide.
+
+## 3. Publicaciones conjuntas
+- [2018 — Fuel-independent and membrane-less self-charging biosupercapacitor](https://doi.org/10.1039/c8cc06688d). Pankratov, Shen, Roberto Ortiz, Miguel Duarte Toscano, Esben Thormann, Jingdong Zhang, Lo Gorton y Qijin Chi. Aprovecha propiedades de almacenamiento de proteínas inmovilizadas y una biocátodo reductor de oxígeno. Incluye material suplementario. La denominación fuel-independent no demuestra energía infinita.
+- [2019 — Supercapacitor/biofuel cell hybrid device employing biomolecules for energy conversion and charge storage](https://doi.org/10.1016/j.bioelechem.2019.03.009). Shen, Pankratov, Galina Pankratova, Miguel D. Toscano, Jingdong Zhang, Jens Ulstrup, Qijin Chi y Lo Gorton. Bioelectrochemistry 128:94–99. [PubMed](https://pubmed.ncbi.nlm.nih.gov/30959399/). Densidad de potencia continua 0,3 µW/cm²; pulsada 4,5 µW/cm²; 80% de actividad residual tras 50 pulsos, según tesis de Shen. La potencia de pulso es 15 veces la continua; no significa multiplicar energía neta por 15.
+
+## 4. Línea complementaria — Vladimir P. Skulachev
+Bioquímico ruso, Instituto Belozersky de la Universidad Estatal de Moscú, académico de la Academia Rusa de Ciencias. [Perfil institucional y bibliografía](https://www.belozersky.msu.ru/en/structure/staff?id=12395). Investigación de conversión energética en membranas, transporte electrónico, gradientes iónicos y regulación térmica. No se verificó vínculo de continuación directa con el equipo chino descrito abajo.
+
+## 5. Yuting Wang, Huaxiang Chen, Xiaoda Yang, Xungang Diao y Jin Zhai
+[2024 — Biological electricity generation system based on mitochondria-nanochannel-red blood cells](https://doi.org/10.1039/d3nr05879d). Nanoscale 16, 7559–7565. [Ficha PubMed y afiliaciones](https://pubmed.ncbi.nlm.nih.gov/38501607/): Beihang University, China University of Petroleum (Beijing), Peking University Health Science Center. Estudio inspirado en respiración celular mediante mitocondrias, glóbulos rojos y nanocanales de transporte protónico. Densidad de corriente 6,42 mA/cm² y potencia máxima 1,21 mW/cm², con más del 50% de reactividad tras ocho días (condiciones del ensayo, no potencia continua corporal). En el artículo figuran identificadores ORCID de autores; consultar ficha para asignarlos correctamente. No se atribuye a una sola persona ni se afirma que finalizaron los trabajos de Skulachev.
+
+## 6. El «oro» para la ATOMOARKITECTURA K — aplicación hipotética
+El hallazgo relevante no es una batería perpetua: es la combinación física de un convertidor electroquímico y una reserva de carga. Puede inspirar la separación de generación corporal (módulo no radiactivo), almacenamiento distribuido en cuerpo X, y regulación local K1. La generación no debe confundirse con distribución; 013-B6 fue una simulación de continuidad, no una prueba de generación.
+- Entrada: combustible renovable + oxidante o fuente ambiental.
+- Conversión: unidad energética inspirada en metabolismo, no validada.
+- Almacenamiento: reserva de largo plazo y biosupercapacitor conceptual para picos.
+- Distribución: bus corporal, regulación K1 a 500 mV nominales, arranque progresivo, redundancia y memoria persistente.
+- Límites: potencia continua 2019 equivale a 0,003 W/m² de área activa. Para 25 W harían falta idealmente 8.333 m² activos a esa densidad (sin pérdidas). 2024 equivale a 12,1 W/m² en el punto máximo; no se puede extrapolar a funcionamiento sostenido en volumen corporal. 25 W es solo referencia hipotética del cerebro, no demanda validada.
+- Respetar canon: no tejidos humanos ni animales; estudiar equivalentes sintéticos, no adoptar literalmente componentes biológicos del experimento. No fuentes radiactivas ni afirmaciones de autonomía sin entradas energéticas.
+- Banco 013-B7 (pendiente): evaluar potencia sostenida, energía diaria, almacenamiento útil, pérdidas/temperatura, reserva de continuidad, recarga, fuente química y producto residual. No se ejecutó nuevo ensayo en esta investigación.
+
+Alcance: selección amplia de referencias pertinentes y perfiles públicos comprobables, no bibliografías completas de toda la carrera, no recuperación de documentos perdidos ni investigación experimental propia. Se mantiene pendiente la confirmación por CFB de la identidad exacta de los investigadores que recordó. No se contactó a nadie.
+
+Archivo complementario en carpeta Investigadores y referencias K: [CFB_GPT6_Investigadores_Bioenergia_K.md](https://chatgpt.com/library?file_id=libfile_924b126747448191b251a834cceed54c&account_id=personal). [Carpeta](https://chatgpt.com/library/d/6b274f2c91148191aaa8da79338cddc1).
