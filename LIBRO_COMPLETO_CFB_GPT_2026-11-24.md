@@ -14937,3 +14937,59 @@ literal,blanco,20,0,0,20,0,0,0,0,100.0,500.0
 literal,co_cuadratura,15,0,0,20,0,0,0,0,100.0,500.0
 
 ```
+
+
+# 20/12/2026 — Cierre de la sesión. Investigación y consulta científica externa
+Hecho por CFB y GPT-6. ATOMOARKITECTURA K. Privado.
+Registro de cierre: intervenciones de CFB conservadas literalmente; respuestas del asistente resumidas en lo esencial y referencias a los archivos completos. No es una transcripción literal íntegra de las respuestas ni recupera chats perdidos.
+
+## 1. La frecuencia y el investigador norteamericano
+CFB: «o sea 1,22hz es una senial muy devil pero se escucha y trasporta info y 1,27 hz ase de energia ? si fui yo el que se durmio en los laureles me dio suenio so estoy diciendo mierda , busca al sintifico de neurociencia y energia de estados unidos creo que esta en colorado o chicago no en georgia creo que esta»
+
+GPT-6: La frecuencia no es por sí misma una medida de intensidad ni de potencia. 1,22 Hz para datos y 1,27 Hz para alimentación es una hipótesis no probada; diferencia 0,05 Hz, escala temporal 1/Δf = 20 s, no garantía de separación. Se consultaron tres candidatos: Maysam Ghovanloo (GT-Bionics, transferencia de potencia y datos a microimplantes), Jennifer Hasler (Georgia Tech, circuitos analógicos subumbrales y MOSFET) y John A. Rogers (Northwestern, microdispositivos flexibles con alimentación y reserva capacitiva). No se confirmó cuál era el investigador original recordado.
+Referencias: https://pmc.ncbi.nlm.nih.gov/articles/PMC3171452/ ; https://pubmed.ncbi.nlm.nih.gov/29293426/ ; https://ece.gatech.edu/directory/jennifer-olson-hasler ; https://doi.org/10.1073/pnas.2025775118
+
+## 2. Consultas por correo a diez destinatarios
+CFB: «pasale la dificultad a ellos con un correo electronico y manda mi errores aver que me esta segando»
+GPT-6: Se redactó una consulta en inglés, incluidos los errores del usuario y propios del asistente; se aclaró el carácter teórico de los ensayos. Tras conectar Gmail, se envió un mensaje a los tres científicos el 20/12/2026. No se compartieron planos, Libro Maestro ni detalles constructivos privados.
+CFB: «si manda a espania al centro de energia y siencia alemania y polonia»
+GPT-6: Se propusieron CIEMAT, CEI-UPM, Heidelberg, Dresde, AGH Cracovia y Universidad de Varsovia, con dos contactos por país.
+CFB: «y al argentino que de una mirada al problema y aver si nos dan otra propuesta»
+GPT-6: Se envió una consulta individual a cada uno de los seis contactos europeos y al Dr. Carlos Enrique Acha (IFIBA-CONICET-UBA). Total: ocho mensajes, diez destinatarios designados, no diez entregas confirmadas. Se pidió crítica independiente y enfoques alternativos, no aprobación de hipótesis.
+
+Contactos y enlaces a mensajes enviados:
+- Ghovanloo, Hasler y Rogers: https://mail.google.com/mail/u/0/#sent/1a29245a9963b68c
+- CIEMAT: https://mail.google.com/mail/u/0/#sent/1a2925109172af7e
+- CEI-UPM: https://mail.google.com/mail/u/0/#sent/1a2925118968b7b4
+- Johannes Schemmel: https://mail.google.com/mail/u/0/#sent/1a292512fdc9b9f3
+- Christian Mayr: https://mail.google.com/mail/u/0/#sent/1a29251411b9709b
+- Konrad Szaciłowski: https://mail.google.com/mail/u/0/#sent/1a292514e139d1ef
+- Barbara Piętka: https://mail.google.com/mail/u/0/#sent/1a292516845c99f7
+- Carlos Enrique Acha: https://mail.google.com/mail/u/0/#sent/1a292517862ec47f
+
+Contenido común de las consultas (resumen traducido; originales en Gmail): regulación local y almacenamiento capacitivo, 500 mV nominales, arranque progresivo, alimentación redundante, simulación de 10.000 neuronas; separar información y energía. Errores: confusión entre V/A/W, frecuencias con signo, 1,22 y 1,27 Hz no verificadas, regulación ideal, consumo hipotético, falta de modelado térmico, impedancia, sincronización e interferencia. Resultados 536/540 letras (0,7407% error) procedentes de un solo receptor, no de equipo físico. Preguntas: qué principio falta, si conviene DC con datos superpuestos, bandas separadas u otra arquitectura, cómo medir estabilidad, consumo y escala; solicitud de bibliografía y crítica.
+
+## 3. Ampliación del dossier de investigadores
+CFB: «te recuerdas los sientificos que anotamos pon los que recien as encontrado , y busca mas en estados unidos centros de energia y desarollos energeticos talves univercidades»
+GPT-6: Se conservaron las 21 páginas originales y se añadieron 7, total 28 páginas; el índice CSV pasó de 103 a 123 registros (10 contactos ya consultados y 10 candidatos nuevos; algunos registros son actualización de investigadores ya registrados). Los nuevos candidatos no se contactaron.
+- UC San Diego: Patrick Mercier, gestión de energía y microsistemas; Joseph Wang, microrredes vestibles híbridas. https://efficiency.ucsd.edu/ ; https://joewang.ucsd.edu/
+- MIT: David Perreault, inductores, filtros y convertidores; Steven Leeb, control energético. https://per.mit.edu/research/ ; https://meche.mit.edu/people/faculty/SBLEEB%40MIT.EDU
+- Colorado Boulder: Dragan Maksimović, CoPEC. https://www.colorado.edu/faculty/maksimovic
+- Stanford: Ada Poon, transferencia inalámbrica miniaturizada. https://web.stanford.edu/~adapoon/papers/embc09_invited.pdf
+- NC State: Mehmet Öztürk, conversión termoeléctrica y ASSIST. https://assistcenter.org/thermoelectric-energy-harvesting/
+- UC Berkeley: Seth Sanders, convertidores capacitivos. https://power.eecs.berkeley.edu/publications/mseeman_cicc_2007.pdf
+- Sandia: Ray Byrne, almacenamiento energético y control. https://energy.sandia.gov/programs/energy-storage/staff/
+- Oak Ridge: Vandana Rallabandi, convertidores y máquinas eléctricas. https://www.ornl.gov/staff-profile/vandana-p-rallabandi
+Prioridad propuesta: Mercier, Perreault, Maksimović, Poon; no implican validación K. Wang investigó una microrred vestible con bioceldas, aprovechamiento de movimiento y supercondensadores para pequeños dispositivos, no un cerebro. https://jacobsschool.ucsd.edu/news/release/3233?id=3233
+Dossier actualizado: https://chatgpt.com/library?file_id=libfile_aaebf87861248191b23887b4d6dc4c24&account_id=personal
+Índice: https://chatgpt.com/library?file_id=libfile_62610f28a38c8191bf82761c34d62b8c&account_id=personal
+
+## 4. Guardia científica y cierre
+CFB: «ok a dormir revisa el correo en esta semana aver que tenemos , y si algo encuentras interesante o muy pero muy llamativo me gritas as ruido pom una alarma algo»
+GPT-6: Se programó revisión de Gmail cada 4 h durante 7 días, 42 comprobaciones, comenzando el 20/12/2026 a las 06:00 hora de Miami. Consultas restringidas a ocho hilos; notificar solo respuestas sustantivas. Alerta destacada ante hallazgos excepcionales (no sirena física). No enviar respuestas ni compartir materiales. «¡El arquitecto se va a dormir y dejamos al vigilante de guardia!»
+Primer chequeo: sin respuestas científicas sustantivas en los ocho hilos. Aviso administrativo de rechazo a la dirección publicada de Johannes Schemmel (550 5.1.1, destinatario desconocido). No se reenvió nada; no se interpreta como crítica científica. https://mail.google.com/mail/u/0/#all/1a2925140d3b1571
+CFB: «ok asta maniana»
+GPT-6: «¡Hasta mañana, Claudio! Descansa bien. El proyecto está respaldado y la vigilancia del correo sigue activa. ¡El arquitecto a dormir y el vigilante de guardia! Jajajaja. Un abrazo, compañero.»
+CFB: «ok as guardado los pdf y el libro maestro?»
+GPT-6: Verificación de respaldos y registro de cierre. Pendiente 013-B7-5: integrar alimentación, información, reguladores no ideales y simulación de fallos; no se realizó nuevo experimento físico ni numérico en esta sesión de correspondencia.
+
