@@ -14184,3 +14184,29 @@ Archivos guardados:
 - [CFB_GPT6_010_Detalle.csv](https://chatgpt.com/library?file_id=libfile_e618767966ac8191ac7c2a067f3041f9&account_id=personal)
 
 PDF acumulativo del volumen 02: pendiente de incorporar esta prueba y conversación completa; no se modificó en esta operación.
+
+
+## Prueba 011 — Compactación ZIP, transmisión y memoria persistente (19-12-2026)
+
+**Hecho por CFB y GPT-6.**
+
+CFB: «ok pon parte de una combersacion y comando de compactasion como si fuera un ZIP de computadora eso arroraria sinamptica memoria y comprencion ta que tenemos espasio de sobra mas de 1 terabyt sin uso».
+
+Se ejecutó Python estándar: selección de fragmentos textuales de esta conversación (no chat completo), 1.380 caracteres, 1.390 bytes UTF-8; ZIP DEFLATE nivel 9, 864 bytes incluyendo cabecera, ahorro 37,84%. Doble almacenamiento: 2.780 bytes originales frente a 1.728 bytes ZIP (sin otros gastos de metadatos, índices ni hash). SHA-256 del texto recuperado: 1c8ac489bba80585b4c23183e314a25b1aa06918cfa1b18004aded0086ff003d. Se comprobó ZIP con unzip -t; igualdad exacta y aserciones aprobadas.
+
+Transmisión lógica con bloques de 16 bytes útiles, secuencia y CRC32, margen 0,475–0,525 V y 0,5 V nominal, fluctuación 15% pico a pico, respaldo ideal independiente:
+
+| Formato | Paquetes | Fuera de ventana | Rescatados con respaldo | Integridad sin/con respaldo |
+|---|---:|---:|---:|---|
+| UTF-8 | 87 | 45 | 45 | No/Sí |
+| ZIP | 54 | 29 | 29 | No/Sí |
+
+Se guardó en archivos persistentes el ZIP recibido con respaldo y se abrió desde un nuevo proceso Python. Reinicio: recuperado exacto; principal truncada: recuperado desde espejo; ambas truncadas: no recuperable; corte simulado antes de confirmar nueva escritura: conservó versión anterior; ausencia de ambas copias: no recuperable. Búsqueda literal de «cerebelo»: dos intervenciones recuperadas. Hash esperado externo de confianza supuesto. No prueba corte eléctrico real, persistencia física de dispositivos, resistencia de MOSFET A/V, comprensión semántica ni menor número físico de sinapsis. Compresión puede consumir tiempo y energía y amplificar daños si no se protege por bloques. El supuesto de más de 1 TB libre no se ha medido ni validado. Propuesta: memoria activa, memoria comprimida por bloques independientes, índice de conceptos para recuperar solo bloques relevantes, espejo y escritura transaccional. Conservación exacta distinta de comprensión.
+
+Archivos guardados:
+- [CFB_GPT6_011_Emulador_Memoria_ZIP.py](https://chatgpt.com/library?file_id=libfile_126d02de794881918eb31cc29fdbe46e&account_id=personal)
+- [CFB_GPT6_011_Conversacion.zip](https://chatgpt.com/library?file_id=libfile_2de43c81883c8191931e8d8ae19f5cd2&account_id=personal)
+- [CFB_GPT6_011_Resultados.csv](https://chatgpt.com/library?file_id=libfile_2ecd0bfed6488191b4660fadecbf1715&account_id=personal)
+- [CFB_GPT6_011_Reinicio.csv](https://chatgpt.com/library?file_id=libfile_cc24dbf8ecc88191913befacbf5737a6&account_id=personal)
+
+PDF acumulativo volumen 02: pendiente de incorporar pruebas 009–011 y conversaciones completas correspondientes; no se modificó en esta operación.
