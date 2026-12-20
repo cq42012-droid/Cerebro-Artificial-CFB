@@ -14779,3 +14779,161 @@ CFB literal: «estudia ramificasion de energia , centrales electricas y ramifica
 - [CFB_GPT6_Investigacion_Ramificacion_Energetica_K.pdf](https://chatgpt.com/library?file_id=libfile_ff43c53d43f081918f91d0783fe192e7&account_id=personal)
 - [CFB_GPT6_Chat_Acumulado_Volumen_03_001.pdf](https://chatgpt.com/library?file_id=libfile_5b58f6e30c8c8191827b5dcbb95960ac&account_id=personal)
 Volumen 03: 22 páginas, 19 previas preservadas. Hecho por CFB y GPT-6.
+
+
+## 20 diciembre 2026 — Bancos 013-B7-4 y 013-B4-5 (CFB y GPT-6)
+
+CFB (literal): si pero usamos volt y no amperios , 1 amper soporta 1 volt y la unidad es millonaria ok provemos 13-b7-4 y el 13-b4-5 con una red de energi una frecuencia de 1,75hrz para la info y -1,75hz para la carga
+
+GPT-6: V mide tensión, A corriente; 1 V×1 A=1 W en continua. 1 µA=0,000001 A. Los dos signos de una misma frecuencia real no proporcionan canales independientes. Se conserva el identificador 013-B4-5 indicado por CFB.
+
+450 casos B7-4, 10.000 neuronas, diez ramales, 2 Ω común o 2 Ω por ramal, 500 mV regulador ideal; se conservan las señales B7-3 (CFB 0,5 Hz datos/10 Hz energía; GPT 10 Hz datos/DC) para aislar cambios de red. 15% ruido blanco 99,56156% letras válidas en las tres topologías. Pérdida troncal nominal 200,34464 a 20,03471 µW (90% en conductores, no consumo total). Caída máxima 20,6812 a 2,6532 mV. Fallo ramal abierto: común/independiente 97,7097%, doble 99,19119%. Corto: común 81,04304%, independiente/doble 97,7097%. Fuente A: común/independiente 81,04304%, doble 95,85785%. Dos fuentes caídas: 10.000 apagadas durante ventana de fallo. Supuesto transferencia 10 ms, no comprobación física. Vocales fuera de ventana de fallo, no prueba recuperación general.
+
+800 casos B4-5, 1 receptor: cos(+2πft)=cos(−2πft). Literal sin cancelación 0/540. Amplitud compensada, cuadratura 90° y bandas distintas 540/540 sin ruido, 536/540 al 15% blanco (error 0,7407%, no cumple objetivo 0,5%; vocales 100/100; abecedarios 16/20). Error fase 0,5° en cuadratura: 464/540; 1°: 128/540; 2°: 0. Deriva amplitud 1%: 419/540; 3%: 0. Interferencia co-cuadratura: 1/540 en cuadratura, 540/540 en bandas distintas y amplitud. Modelo ideal 650 mV RMS equivalente, 500 mV salida regulada, señal ±20 mV; no demuestra transferencia física de energía ni rectificación. Falta integrar 1,75 Hz con red de 10.000 neuronas y modelar regulador, almacenamiento, impedancia, fallos y temporización real. Próximo paso hipotético: comparar bandas distintas con cuadratura, CRC/reenvío y respaldo.
+
+### Archivos verificados en Library
+- [CFB_GPT6_013B74_Red.py](https://chatgpt.com/library?file_id=libfile_9eb56b1fc2508191b29d6cfaa9d3abd2&account_id=personal)
+- [CFB_GPT6_013B74_Resultados.csv](https://chatgpt.com/library?file_id=libfile_322ef6bfe87c8191958ed7f124f494a1&account_id=personal)
+- [CFB_GPT6_013B74_Ensayos.csv](https://chatgpt.com/library?file_id=libfile_2a219a85d8388191bc9a37346c3b7e42&account_id=personal)
+- [CFB_GPT6_013B45_Frecuencias.py](https://chatgpt.com/library?file_id=libfile_1629c0e3158c81918a994803604f166c&account_id=personal)
+- [CFB_GPT6_013B45_Resultados.csv](https://chatgpt.com/library?file_id=libfile_74e18203bf6c81918507a295387b45d3&account_id=personal)
+- [CFB_GPT6_013B45_Ensayos.csv](https://chatgpt.com/library?file_id=libfile_f2398e776ea88191a542ee767959e716&account_id=personal)
+- [CFB_GPT6_013B74_B45_Informe.pdf](https://chatgpt.com/library?file_id=libfile_5dd44d47f88081918256c54c69bffe10&account_id=personal)
+- [CFB_GPT6_Chat_Acumulado_Volumen_03_001.pdf](https://chatgpt.com/library?file_id=libfile_5b58f6e30c8c8191827b5dcbb95960ac&account_id=personal)
+
+### Resultados completos CSV
+```csv
+modo,perfil,ruido_pct,red,falla,ensayos,letras_validas,letras_validas_pct,vocales_validas_pct,alfabetos_completos_pct,neuronas_max_corte,min_mV,caida_max_mV,perdida_troncal_uW,corriente_mA
+CFB,blanco,0,doble_seccionada,ambas_fuentes,5,1100000,81.48148,100.0,0.0,10000,0.0,2.6532,20.03471,10.00861
+CFB,blanco,0,doble_seccionada,corto_aislado,5,1325000,98.14815,100.0,90.0,1000,0.0,2.6532,20.03471,10.00861
+CFB,blanco,0,doble_seccionada,fuente_A,5,1300000,96.2963,100.0,0.0,10000,0.0,2.6532,20.03471,10.00861
+CFB,blanco,0,doble_seccionada,normal,5,1350000,100.0,100.0,100.0,0,500.0,2.6532,20.03471,10.00861
+CFB,blanco,0,doble_seccionada,rama_abierta,5,1345000,99.62963,100.0,90.0,1000,0.0,2.6532,20.03471,10.00861
+CFB,blanco,0,radial_comun,ambas_fuentes,5,1100000,81.48148,100.0,0.0,10000,0.0,20.6812,200.34464,10.00861
+CFB,blanco,0,radial_comun,corto_aislado,5,1100000,81.48148,100.0,0.0,10000,0.0,20.6812,200.34464,10.00861
+CFB,blanco,0,radial_comun,fuente_A,5,1100000,81.48148,100.0,0.0,10000,0.0,20.6812,200.34464,10.00861
+CFB,blanco,0,radial_comun,normal,5,1350000,100.0,100.0,100.0,0,500.0,20.6812,200.34464,10.00861
+CFB,blanco,0,radial_comun,rama_abierta,5,1325000,98.14815,100.0,90.0,1000,0.0,20.6812,200.34464,10.00861
+CFB,blanco,0,ramales_independientes,ambas_fuentes,5,1100000,81.48148,100.0,0.0,10000,0.0,2.6532,20.03471,10.00861
+CFB,blanco,0,ramales_independientes,corto_aislado,5,1325000,98.14815,100.0,90.0,1000,0.0,2.6532,20.03471,10.00861
+CFB,blanco,0,ramales_independientes,fuente_A,5,1100000,81.48148,100.0,0.0,10000,0.0,2.6532,20.03471,10.00861
+CFB,blanco,0,ramales_independientes,normal,5,1350000,100.0,100.0,100.0,0,500.0,2.6532,20.03471,10.00861
+CFB,blanco,0,ramales_independientes,rama_abierta,5,1325000,98.14815,100.0,90.0,1000,0.0,2.6532,20.03471,10.00861
+CFB,blanco,15,doble_seccionada,ambas_fuentes,5,1094081,81.04304,100.0,0.0,10000,0.0,2.6532,20.03471,10.00861
+CFB,blanco,15,doble_seccionada,corto_aislado,5,1319081,97.7097,100.0,79.376,1000,0.0,2.6532,20.03471,10.00861
+CFB,blanco,15,doble_seccionada,fuente_A,5,1294081,95.85785,100.0,0.0,10000,0.0,2.6532,20.03471,10.00861
+CFB,blanco,15,doble_seccionada,normal,5,1344081,99.56156,100.0,88.162,0,500.0,2.6532,20.03471,10.00861
+CFB,blanco,15,doble_seccionada,rama_abierta,5,1339081,99.19119,100.0,79.376,1000,0.0,2.6532,20.03471,10.00861
+CFB,blanco,15,radial_comun,ambas_fuentes,5,1094081,81.04304,100.0,0.0,10000,0.0,20.6812,200.34464,10.00861
+CFB,blanco,15,radial_comun,corto_aislado,5,1094081,81.04304,100.0,0.0,10000,0.0,20.6812,200.34464,10.00861
+CFB,blanco,15,radial_comun,fuente_A,5,1094081,81.04304,100.0,0.0,10000,0.0,20.6812,200.34464,10.00861
+CFB,blanco,15,radial_comun,normal,5,1344081,99.56156,100.0,88.162,0,500.0,20.6812,200.34464,10.00861
+CFB,blanco,15,radial_comun,rama_abierta,5,1319081,97.7097,100.0,79.376,1000,0.0,20.6812,200.34464,10.00861
+CFB,blanco,15,ramales_independientes,ambas_fuentes,5,1094081,81.04304,100.0,0.0,10000,0.0,2.6532,20.03471,10.00861
+CFB,blanco,15,ramales_independientes,corto_aislado,5,1319081,97.7097,100.0,79.376,1000,0.0,2.6532,20.03471,10.00861
+CFB,blanco,15,ramales_independientes,fuente_A,5,1094081,81.04304,100.0,0.0,10000,0.0,2.6532,20.03471,10.00861
+CFB,blanco,15,ramales_independientes,normal,5,1344081,99.56156,100.0,88.162,0,500.0,2.6532,20.03471,10.00861
+CFB,blanco,15,ramales_independientes,rama_abierta,5,1319081,97.7097,100.0,79.376,1000,0.0,2.6532,20.03471,10.00861
+CFB,interferencia_10Hz,15,doble_seccionada,ambas_fuentes,5,1100000,81.48148,100.0,0.0,10000,0.0,2.6532,20.03471,10.00861
+CFB,interferencia_10Hz,15,doble_seccionada,corto_aislado,5,1325000,98.14815,100.0,90.0,1000,0.0,2.6532,20.03471,10.00861
+CFB,interferencia_10Hz,15,doble_seccionada,fuente_A,5,1300000,96.2963,100.0,0.0,10000,0.0,2.6532,20.03471,10.00861
+CFB,interferencia_10Hz,15,doble_seccionada,normal,5,1350000,100.0,100.0,100.0,0,500.0,2.6532,20.03471,10.00861
+CFB,interferencia_10Hz,15,doble_seccionada,rama_abierta,5,1345000,99.62963,100.0,90.0,1000,0.0,2.6532,20.03471,10.00861
+CFB,interferencia_10Hz,15,radial_comun,ambas_fuentes,5,999914,74.0677,99.9656,0.0,10000,0.0,20.6812,200.34464,10.00861
+CFB,interferencia_10Hz,15,radial_comun,corto_aislado,5,999914,74.0677,99.9656,0.0,10000,0.0,20.6812,200.34464,10.00861
+CFB,interferencia_10Hz,15,radial_comun,fuente_A,5,999914,74.0677,99.9656,0.0,10000,0.0,20.6812,200.34464,10.00861
+CFB,interferencia_10Hz,15,radial_comun,normal,5,1249914,92.58622,99.9656,0.0,0,497.3847,20.6812,200.34464,10.00861
+CFB,interferencia_10Hz,15,radial_comun,rama_abierta,5,1224914,90.73437,99.9656,0.0,1000,0.0,20.6812,200.34464,10.00861
+CFB,interferencia_10Hz,15,ramales_independientes,ambas_fuentes,5,1100000,81.48148,100.0,0.0,10000,0.0,2.6532,20.03471,10.00861
+CFB,interferencia_10Hz,15,ramales_independientes,corto_aislado,5,1325000,98.14815,100.0,90.0,1000,0.0,2.6532,20.03471,10.00861
+CFB,interferencia_10Hz,15,ramales_independientes,fuente_A,5,1100000,81.48148,100.0,0.0,10000,0.0,2.6532,20.03471,10.00861
+CFB,interferencia_10Hz,15,ramales_independientes,normal,5,1350000,100.0,100.0,100.0,0,500.0,2.6532,20.03471,10.00861
+CFB,interferencia_10Hz,15,ramales_independientes,rama_abierta,5,1325000,98.14815,100.0,90.0,1000,0.0,2.6532,20.03471,10.00861
+GPT,blanco,0,doble_seccionada,ambas_fuentes,5,1100000,81.48148,100.0,0.0,10000,0.0,2.6532,20.03471,10.00861
+GPT,blanco,0,doble_seccionada,corto_aislado,5,1325000,98.14815,100.0,90.0,1000,0.0,2.6532,20.03471,10.00861
+GPT,blanco,0,doble_seccionada,fuente_A,5,1300000,96.2963,100.0,0.0,10000,0.0,2.6532,20.03471,10.00861
+GPT,blanco,0,doble_seccionada,normal,5,1350000,100.0,100.0,100.0,0,500.0,2.6532,20.03471,10.00861
+GPT,blanco,0,doble_seccionada,rama_abierta,5,1345000,99.62963,100.0,90.0,1000,0.0,2.6532,20.03471,10.00861
+GPT,blanco,0,radial_comun,ambas_fuentes,5,1100000,81.48148,100.0,0.0,10000,0.0,20.6812,200.34464,10.00861
+GPT,blanco,0,radial_comun,corto_aislado,5,1100000,81.48148,100.0,0.0,10000,0.0,20.6812,200.34464,10.00861
+GPT,blanco,0,radial_comun,fuente_A,5,1100000,81.48148,100.0,0.0,10000,0.0,20.6812,200.34464,10.00861
+GPT,blanco,0,radial_comun,normal,5,1350000,100.0,100.0,100.0,0,500.0,20.6812,200.34464,10.00861
+GPT,blanco,0,radial_comun,rama_abierta,5,1325000,98.14815,100.0,90.0,1000,0.0,20.6812,200.34464,10.00861
+GPT,blanco,0,ramales_independientes,ambas_fuentes,5,1100000,81.48148,100.0,0.0,10000,0.0,2.6532,20.03471,10.00861
+GPT,blanco,0,ramales_independientes,corto_aislado,5,1325000,98.14815,100.0,90.0,1000,0.0,2.6532,20.03471,10.00861
+GPT,blanco,0,ramales_independientes,fuente_A,5,1100000,81.48148,100.0,0.0,10000,0.0,2.6532,20.03471,10.00861
+GPT,blanco,0,ramales_independientes,normal,5,1350000,100.0,100.0,100.0,0,500.0,2.6532,20.03471,10.00861
+GPT,blanco,0,ramales_independientes,rama_abierta,5,1325000,98.14815,100.0,90.0,1000,0.0,2.6532,20.03471,10.00861
+GPT,blanco,15,doble_seccionada,ambas_fuentes,5,1082785,80.2063,99.2904,0.0,10000,0.0,2.6532,20.03471,10.00861
+GPT,blanco,15,doble_seccionada,corto_aislado,5,1307785,96.87296,99.2904,61.052,1000,0.0,2.6532,20.03471,10.00861
+GPT,blanco,15,doble_seccionada,fuente_A,5,1282785,95.02111,99.2904,0.0,10000,0.0,2.6532,20.03471,10.00861
+GPT,blanco,15,doble_seccionada,normal,5,1332785,98.72481,99.2904,67.848,0,500.0,2.6532,20.03471,10.00861
+GPT,blanco,15,doble_seccionada,rama_abierta,5,1327785,98.35444,99.2904,61.052,1000,0.0,2.6532,20.03471,10.00861
+GPT,blanco,15,radial_comun,ambas_fuentes,5,1082785,80.2063,99.2904,0.0,10000,0.0,20.6812,200.34464,10.00861
+GPT,blanco,15,radial_comun,corto_aislado,5,1082785,80.2063,99.2904,0.0,10000,0.0,20.6812,200.34464,10.00861
+GPT,blanco,15,radial_comun,fuente_A,5,1082785,80.2063,99.2904,0.0,10000,0.0,20.6812,200.34464,10.00861
+GPT,blanco,15,radial_comun,normal,5,1332785,98.72481,99.2904,67.848,0,500.0,20.6812,200.34464,10.00861
+GPT,blanco,15,radial_comun,rama_abierta,5,1307785,96.87296,99.2904,61.052,1000,0.0,20.6812,200.34464,10.00861
+GPT,blanco,15,ramales_independientes,ambas_fuentes,5,1082785,80.2063,99.2904,0.0,10000,0.0,2.6532,20.03471,10.00861
+GPT,blanco,15,ramales_independientes,corto_aislado,5,1307785,96.87296,99.2904,61.052,1000,0.0,2.6532,20.03471,10.00861
+GPT,blanco,15,ramales_independientes,fuente_A,5,1082785,80.2063,99.2904,0.0,10000,0.0,2.6532,20.03471,10.00861
+GPT,blanco,15,ramales_independientes,normal,5,1332785,98.72481,99.2904,67.848,0,500.0,2.6532,20.03471,10.00861
+GPT,blanco,15,ramales_independientes,rama_abierta,5,1307785,96.87296,99.2904,61.052,1000,0.0,2.6532,20.03471,10.00861
+GPT,interferencia_10Hz,15,doble_seccionada,ambas_fuentes,5,10000,0.74074,0.0,0.0,10000,0.0,2.6532,20.03471,10.00861
+GPT,interferencia_10Hz,15,doble_seccionada,corto_aislado,5,10000,0.74074,0.0,0.0,1000,0.0,2.6532,20.03471,10.00861
+GPT,interferencia_10Hz,15,doble_seccionada,fuente_A,5,10000,0.74074,0.0,0.0,10000,0.0,2.6532,20.03471,10.00861
+GPT,interferencia_10Hz,15,doble_seccionada,normal,5,10000,0.74074,0.0,0.0,0,500.0,2.6532,20.03471,10.00861
+GPT,interferencia_10Hz,15,doble_seccionada,rama_abierta,5,10000,0.74074,0.0,0.0,1000,0.0,2.6532,20.03471,10.00861
+GPT,interferencia_10Hz,15,radial_comun,ambas_fuentes,5,10000,0.74074,0.0,0.0,10000,0.0,20.6812,200.34464,10.00861
+GPT,interferencia_10Hz,15,radial_comun,corto_aislado,5,10000,0.74074,0.0,0.0,10000,0.0,20.6812,200.34464,10.00861
+GPT,interferencia_10Hz,15,radial_comun,fuente_A,5,10000,0.74074,0.0,0.0,10000,0.0,20.6812,200.34464,10.00861
+GPT,interferencia_10Hz,15,radial_comun,normal,5,10000,0.74074,0.0,0.0,0,500.0,20.6812,200.34464,10.00861
+GPT,interferencia_10Hz,15,radial_comun,rama_abierta,5,10000,0.74074,0.0,0.0,1000,0.0,20.6812,200.34464,10.00861
+GPT,interferencia_10Hz,15,ramales_independientes,ambas_fuentes,5,10000,0.74074,0.0,0.0,10000,0.0,2.6532,20.03471,10.00861
+GPT,interferencia_10Hz,15,ramales_independientes,corto_aislado,5,10000,0.74074,0.0,0.0,1000,0.0,2.6532,20.03471,10.00861
+GPT,interferencia_10Hz,15,ramales_independientes,fuente_A,5,10000,0.74074,0.0,0.0,10000,0.0,2.6532,20.03471,10.00861
+GPT,interferencia_10Hz,15,ramales_independientes,normal,5,10000,0.74074,0.0,0.0,0,500.0,2.6532,20.03471,10.00861
+GPT,interferencia_10Hz,15,ramales_independientes,rama_abierta,5,10000,0.74074,0.0,0.0,1000,0.0,2.6532,20.03471,10.00861
+modo,perfil,ruido_pct,fase_grados,deriva_pct,ensayos,letras_validas,letras_decodificadas,vocales_validas,alfabetos,error_pct,min_mV
+amplitud_calibrada,blanco,0,0,0,20,540,540,100,20,0.0,500.0
+amplitud_calibrada,blanco,5,0,0,20,540,540,100,20,0.0,500.0
+amplitud_calibrada,blanco,15,0,0,20,536,536,100,16,0.7407,500.0
+amplitud_calibrada,blanco,15,0,1.0,20,419,419,74,0,22.4074,500.0
+amplitud_calibrada,blanco,15,0,3.0,20,0,0,0,0,100.0,500.0
+amplitud_calibrada,blanco,15,0.5,0,20,536,536,100,16,0.7407,500.0
+amplitud_calibrada,blanco,15,1,0,20,536,536,100,16,0.7407,500.0
+amplitud_calibrada,blanco,15,2,0,20,536,536,100,16,0.7407,500.0
+amplitud_calibrada,blanco,20,0,0,20,490,490,88,1,9.2593,500.0
+amplitud_calibrada,co_cuadratura,15,0,0,20,540,540,100,20,0.0,500.0
+bandas_distintas,blanco,0,0,0,20,540,540,100,20,0.0,500.0
+bandas_distintas,blanco,5,0,0,20,540,540,100,20,0.0,500.0
+bandas_distintas,blanco,15,0,0,20,536,536,100,16,0.7407,500.0
+bandas_distintas,blanco,15,0,1.0,20,536,536,100,16,0.7407,500.0
+bandas_distintas,blanco,15,0,3.0,20,536,536,100,16,0.7407,500.0
+bandas_distintas,blanco,15,0.5,0,20,536,536,100,16,0.7407,500.0
+bandas_distintas,blanco,15,1,0,20,536,536,100,16,0.7407,500.0
+bandas_distintas,blanco,15,2,0,20,536,536,100,16,0.7407,500.0
+bandas_distintas,blanco,20,0,0,20,490,490,88,1,9.2593,500.0
+bandas_distintas,co_cuadratura,15,0,0,20,540,540,100,20,0.0,500.0
+cuadratura,blanco,0,0,0,20,540,540,100,20,0.0,500.0
+cuadratura,blanco,5,0,0,20,540,540,100,20,0.0,500.0
+cuadratura,blanco,15,0,0,20,536,536,100,16,0.7407,500.0
+cuadratura,blanco,15,0,1.0,20,536,536,100,16,0.7407,500.0
+cuadratura,blanco,15,0,3.0,20,536,536,100,16,0.7407,500.0
+cuadratura,blanco,15,0.5,0,20,464,464,89,0,14.0741,500.0
+cuadratura,blanco,15,1,0,20,128,128,30,0,76.2963,500.0
+cuadratura,blanco,15,2,0,20,0,0,0,0,100.0,500.0
+cuadratura,blanco,20,0,0,20,493,493,94,3,8.7037,500.0
+cuadratura,co_cuadratura,15,0,0,20,1,1,0,0,99.8148,500.0
+literal,blanco,0,0,0,20,0,0,0,0,100.0,500.0
+literal,blanco,5,0,0,20,0,0,0,0,100.0,500.0
+literal,blanco,15,0,0,20,0,0,0,0,100.0,500.0
+literal,blanco,15,0,1.0,20,0,0,0,0,100.0,500.0
+literal,blanco,15,0,3.0,20,0,0,0,0,100.0,500.0
+literal,blanco,15,0.5,0,20,0,0,0,0,100.0,500.0
+literal,blanco,15,1,0,20,0,0,0,0,100.0,500.0
+literal,blanco,15,2,0,20,0,0,0,0,100.0,500.0
+literal,blanco,20,0,0,20,0,0,0,0,100.0,500.0
+literal,co_cuadratura,15,0,0,20,0,0,0,0,100.0,500.0
+
+```
