@@ -14110,3 +14110,44 @@ Hecho por CFB y GPT-6.
 ## Respaldo actualizado
 
 [CFB_GPT6_Chat_Acumulado_Volumen_02_007.pdf](https://chatgpt.com/library?file_id=libfile_06ff718efafc81918f85ab48fdcb744c&account_id=personal) — versión 1, 15 páginas (3 anteriores preservadas y 12 nuevas). El volumen 01 permanece cerrado en 60 páginas. Próximo punto de investigación: comparar las alternativas A/B, estudiar estabilidad de dispositivos atómicos y retomar el banco K1 sin presuponer viabilidad.
+
+
+---
+
+# ANEXO 009 — Primera prueba funcional prioritaria del cerebelo
+
+19/12/2026 · Hecho por CFB y GPT-6 · ATOMOARKITECTURA K
+
+CFB — intervención literal: «esta listo asemos una prueva espero que no buele por los aires».
+
+Ejecutada en el entorno de cálculo, no en la laptop ni en hardware. Nuevo emulador específico, no modificación del ensayo 005. 16 escenarios deterministas de 1.000 comandos abstractos cada uno (16.000 en total), duración simulada 100 s por escenario, pasos de 0,1 s. El cuerpo, la marcha y el equilibrio no se simulan todavía; inhibición de comandos es una salida lógica, no una parada física certificada. Se compara un canal primario sin validación con un canal redundante idealizado independiente y verificación CRC32, secuencia y ventana de tensión. CRC detecta corrupción accidental, no autentica mensajes maliciosos. El respaldo se supone disponible salvo fallos dobles explícitos. Alimentación nominal hipotética 0,5 V; ventana 0,475–0,525 V. Rizado centrado de 5/15/30 % pico a pico. Temperatura ambiente 27 °C salvo caso 36 °C; alerta 32 °C, inhibición térmica enclavada 34,5 °C, objetivo máximo 35 °C. Modelo RC térmico de un nodo: C=8 J/K, R=0,8+1,2·26,4/k K/W, potencia normal 3 W, reposo 0,4 W, sobrecarga 12 W desde 30 s. Conductividades k del gas a 300 K tomadas como referencia NIST (aire 26,4, He 155,7, Ne 49,4, Ar 17,7 mW/(m·K)); resistencias y potencias asumidas, no mediciones. No se modela plasma, flujo, presiones, geometría del cráneo ni puntos calientes.
+
+| caso | gas | ensayos | correctos | incorrectos | inhibidos | respaldo | V_max |
+|---|---|---|---|---|---|---|---|
+| 01 referencia | Helio | 1000 | 1000 | 0 | 0 | 0 | 0.5 |
+| 02 5% pico-pico | Helio | 1000 | 1000 | 0 | 0 | 0 | 0.512457 |
+| 03 15% sin respaldo | Helio | 1000 | 475 | 0 | 525 | 0 | 0.537372 |
+| 04 15% protegido | Helio | 1000 | 1000 | 0 | 0 | 525 | 0.537372 |
+| 05 30% protegido | Helio | 1000 | 1000 | 0 | 0 | 736 | 0.574744 |
+| 06 corrupcion sin proteccion | Helio | 1000 | 900 | 100 | 0 | 0 | 0.5 |
+| 07 corrupcion y respaldo | Helio | 1000 | 1000 | 0 | 0 | 100 | 0.5 |
+| 08 corrupcion doble | Helio | 1000 | 900 | 0 | 100 | 0 | 0.5 |
+| 09 repeticion de mensaje | Helio | 1000 | 1000 | 0 | 0 | 99 | 0.5 |
+| 10 perdida primaria | Helio | 1000 | 1000 | 0 | 0 | 200 | 0.5 |
+| 11 perdida doble | Helio | 1000 | 800 | 0 | 200 | 0 | 0.5 |
+| 12 sobrecarga termica | Helio | 1000 | 356 | 0 | 644 | 0 | 0.5 |
+| 13 ambiente 36 C | Helio | 1000 | 0 | 0 | 1000 | 0 | 0.5 |
+| 14 aire | Aire | 1000 | 1000 | 0 | 0 | 0 | 0.5 |
+| 15 neon | Neon | 1000 | 1000 | 0 | 0 | 0 | 0.5 |
+| 16 argon | Argon | 1000 | 697 | 0 | 303 | 0 | 0.5 |
+
+Todas las aserciones superadas. En escenarios protegidos no se ejecutaron comandos incorrectos; en corrupción sin protección, 100 de 1.000 fueron incorrectos. Fallo doble causó inhibición, no continuidad garantizada. Sobrecarga con helio: máximo 34,51 °C e inhibición durante 644 pasos. Ambiente 36 °C: 1.000 inhibiciones, temperatura máxima 36,40 °C incluso en reposo. Comparación gas hipotética: He 30,01 °C; Ne 31,32 °C; aire 32,99 °C; Ar 34,50 °C e inhibición 303 pasos. No implica rendimiento físico ni valida selección del gas. Pendiente: modelo dinámico de equilibrio y marcha, fallos correlacionados, escala, energía real y protección independiente.
+
+Fuente NIST: https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=926438
+
+Archivos reproducibles guardados:
+- [CFB_GPT6_009_Emulador_Cerebelo.py](https://chatgpt.com/library?file_id=libfile_7c58a2dc37cc81919d170dc77cc42129&account_id=personal)
+- [CFB_GPT6_009_Resultados.csv](https://chatgpt.com/library?file_id=libfile_3f0a5cee06e08191b9befd5e3226e0a2&account_id=personal)
+- [CFB_GPT6_009_Trazas.csv](https://chatgpt.com/library?file_id=libfile_9ebb2f9470408191800bf9bee97ac872&account_id=personal)
+
+El PDF acumulativo del volumen 02 permanece en 15 páginas; pendiente de añadir la conversación completa y esta prueba.
