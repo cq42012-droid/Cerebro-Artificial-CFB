@@ -14313,3 +14313,16 @@ guarda todo esto
 
 
 Hecho por CFB y GPT-6.
+
+
+## Especificación conceptual antes de prueba 012 — SMOSFET A/V y cuerpo X K1
+
+CFB: «si cambiamos el mosfet por el cmos o su combinasion smosfet».
+
+CFB: «ese componenete pasivo  deve ser integrado y no medir mas de un atomo , y la memoria permanente es el zip donde ira toda la info de aprendisage , S sustituto o segunda opsion , MOS = de cmos  , FET = mosfet  A/V = adan y eva ...  son los filtros de info y la de energia que devemos limpiar en el k1,  mas otras avilidades que ocupa k1 so la neurona esta mas desarollada solo el cuerpo x es el mas complejo».
+
+Denominación propia de CFB, SMOSFET A/V: S = sustituto o segunda opción; MOS = de CMOS; FET = de MOSFET; A/V = Adán y Eva. No confundir esta denominación interna con una nueva clase de transistor ya demostrada. Se conserva el plano compacto 3 como referencia. La K1 (pisos 1, 2 y 3, 6–8 µm propuestos) prioriza filtrado de información y energía, recepción, distribución y protección; el cuerpo X es el foco de desarrollo. Objetivo de pasivos integrados: dimensión activa de un átomo como hipótesis de atomotecnología; tamaño total con contactos, electrodos y encapsulado no demostrado. La capacitancia, resistencia y acoplamiento deben modelarse y medirse sin presuponer valores. ZIP es formato de almacenamiento comprimido del aprendizaje, no soporte físico; se requiere memoria no volátil implementable, protección, índices y verificación. Separar memoria inmediata K1 de archivo de aprendizaje permanente distribuido, sin decidir todavía su ubicación definitiva. Prueba propuesta 012: comparar ruta de información y ruta energética en A/V original, CMOS y SMOSFET A/V; condiciones comunes y fallos correlacionados. No ejecutada en esta intervención.
+
+Referencias: https://www.analog.com/en/resources/glossary/capacitance.html ; https://www.analog.com/en/resources/technical-articles/what-is-a-transmission-gate-analog-switch.html ; https://www.ti.com/lit/an/sbaa227/sbaa227.pdf
+
+Hecho por CFB y GPT-6. Pendiente de incorporar al PDF acumulativo.
