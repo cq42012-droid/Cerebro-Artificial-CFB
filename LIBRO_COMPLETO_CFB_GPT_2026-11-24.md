@@ -14699,3 +14699,76 @@ Archivos:
 - [CFB_GPT6_013B72_Ensayos.csv](https://chatgpt.com/library?file_id=libfile_dc8025fe5e388191817bd6b599d99865&account_id=personal)
 - [CFB_GPT6_Chat_Acumulado_Volumen_03_001.pdf](https://chatgpt.com/library?file_id=libfile_5b58f6e30c8c8191827b5dcbb95960ac&account_id=personal)
 Volumen 03 actualizado a 16 páginas; 13 previas conservadas; registro literal de CFB y síntesis técnica de respuesta.
+
+
+## 013-B7-3 — escala sector K1 (20/12/2026)
+CFB: «perfecto recuperamos un paso y tenemos alimentasion , solo ase falta que tengamos ese mismo experimento en un piso un esmisferio 1 sector con 1k neuronas pasamos a 10k neuronas». Piso 1, hemisferio I, sector 1. Ejecutados 280 casos (240 base, 40 estrés), cinco semillas por condición, dos tamaños, dos diseños, cuatro ruidos 0/15/20%. Misma señal B7-2, forma de onda común; cada neurona individual 0,8–1,2µA, ruido poscorrelador 0,5mV RMS, R local 100Ω, ramas de 100 neuronas 5Ω, común 2Ω (estrés 12Ω), capacidad ideal 2mA para 1k, 20mA 10k, estrés fuente fija 2mA. Corte completo supuesto ante sobrecarga. No red neuronal ni circuito físico; no eficiencia real ni daños. Resultados: 15% blanco, CFB 1k 134430/135000 (99,57778%, error 0,42222%), 10k 1344081/1350000 (99,56156%, error 0,43844%), vocales ambas 100%, alfabetos íntegros 88,6% y 88,162%; 500mV ideal, corriente media 0,99856/10,00861mA, potencia nominal 0,49928/5,0043mW, caída antes de regulador 2,651/20,681mV. GPT blanco 98,74741/98,72481%. CFB 10k con interferencia 10Hz al 15% 92,58622%, 497,385mV mínimo; interferencia 0,5Hz CFB 0,74074%, GPT 100%. Con 20% blanco CFB 10k 93,0183%. CFB 10k 15% blanco con 2mA fijos: 0% tras corte ideal; común 12Ω: 464,303mV y 0% letras válidas. Próximo: subgrupos de 1000 con alimentaciones redundantes, caída de bus, conversión no ideal y CRC/reintentos. No se ejecuta aún. Se conservan los fallos. Simulación en entorno de trabajo, no laptop. Hecho por CFB y GPT-6.
+
+Resultados CSV:
+```csv
+modo,perfil,ruido_pct,neuronas,fuente,ensayos,letras_validas,letras_esperadas,letras_validas_pct,vocales_validas_pct,alfabetos_completos_pct,neuronas_tension_estable_pct,peor_tension_mV,caida_max_mV,corriente_media_mA,potencia_nominal_mW,cortes
+CFB,blanco,0,1000,escalada,5,135000,135000,100.0,100.0,100.0,100.0,500.0,2.651,0.99856,0.49928,0
+CFB,blanco,0,10000,R12,5,0,1350000,0.0,0.0,0.0,0.0,478.907,120.909,10.00861,5.0043,0
+CFB,blanco,0,10000,escalada,5,1350000,1350000,100.0,100.0,100.0,100.0,500.0,20.681,10.00861,5.0043,0
+CFB,blanco,0,10000,fuente_fija_2mA,5,0,1350000,0.0,0.0,0.0,0.0,0,20.681,10.00861,5.0043,5
+CFB,blanco,15,1000,escalada,5,134430,135000,99.57778,100.0,88.6,100.0,500.0,2.651,0.99856,0.49928,0
+CFB,blanco,15,10000,R12,5,0,1350000,0.0,0.0,0.0,0.0,464.303,120.909,10.00861,5.0043,0
+CFB,blanco,15,10000,escalada,5,1344081,1350000,99.56156,100.0,88.162,100.0,500.0,20.681,10.00861,5.0043,0
+CFB,blanco,15,10000,fuente_fija_2mA,5,0,1350000,0.0,0.0,0.0,0.0,0,20.681,10.00861,5.0043,5
+CFB,blanco,20,1000,escalada,5,125631,135000,93.06,99.12,20.0,100.0,500.0,2.651,0.99856,0.49928,0
+CFB,blanco,20,10000,escalada,5,1255747,1350000,93.0183,99.03,19.992,100.0,500.0,20.681,10.00861,5.0043,0
+CFB,interferencia_0.5Hz,0,1000,escalada,5,135000,135000,100.0,100.0,100.0,100.0,500.0,2.651,0.99856,0.49928,0
+CFB,interferencia_0.5Hz,0,10000,escalada,5,1350000,1350000,100.0,100.0,100.0,100.0,500.0,20.681,10.00861,5.0043,0
+CFB,interferencia_0.5Hz,15,1000,escalada,5,1000,135000,0.74074,0.0,0.0,100.0,500.0,2.651,0.99856,0.49928,0
+CFB,interferencia_0.5Hz,15,10000,escalada,5,10000,1350000,0.74074,0.0,0.0,100.0,500.0,20.681,10.00861,5.0043,0
+CFB,interferencia_0.5Hz,20,1000,escalada,5,1000,135000,0.74074,0.0,0.0,100.0,500.0,2.651,0.99856,0.49928,0
+CFB,interferencia_0.5Hz,20,10000,escalada,5,10000,1350000,0.74074,0.0,0.0,100.0,500.0,20.681,10.00861,5.0043,0
+CFB,interferencia_10Hz,0,1000,escalada,5,135000,135000,100.0,100.0,100.0,100.0,500.0,2.651,0.99856,0.49928,0
+CFB,interferencia_10Hz,0,10000,escalada,5,1350000,1350000,100.0,100.0,100.0,100.0,500.0,20.681,10.00861,5.0043,0
+CFB,interferencia_10Hz,15,1000,escalada,5,135000,135000,100.0,100.0,100.0,100.0,500.0,2.651,0.99856,0.49928,0
+CFB,interferencia_10Hz,15,10000,escalada,5,1249914,1350000,92.58622,99.9656,0.0,0.0,497.385,20.681,10.00861,5.0043,0
+CFB,interferencia_10Hz,20,1000,escalada,5,2000,135000,1.48148,0.0,0.0,0.0,487.942,2.651,0.99856,0.49928,0
+CFB,interferencia_10Hz,20,10000,escalada,5,20000,1350000,1.48148,0.0,0.0,0.0,469.907,20.681,10.00861,5.0043,0
+CFB,lento_0.05Hz,0,1000,escalada,5,135000,135000,100.0,100.0,100.0,100.0,500.0,2.651,0.99856,0.49928,0
+CFB,lento_0.05Hz,0,10000,escalada,5,1350000,1350000,100.0,100.0,100.0,100.0,500.0,20.681,10.00861,5.0043,0
+CFB,lento_0.05Hz,15,1000,escalada,5,135000,135000,100.0,100.0,100.0,100.0,500.0,2.651,0.99856,0.49928,0
+CFB,lento_0.05Hz,15,10000,escalada,5,1350000,1350000,100.0,100.0,100.0,100.0,500.0,20.681,10.00861,5.0043,0
+CFB,lento_0.05Hz,20,1000,escalada,5,135000,135000,100.0,100.0,100.0,100.0,500.0,2.651,0.99856,0.49928,0
+CFB,lento_0.05Hz,20,10000,escalada,5,1350000,1350000,100.0,100.0,100.0,100.0,500.0,20.681,10.00861,5.0043,0
+GPT,blanco,0,1000,escalada,5,135000,135000,100.0,100.0,100.0,100.0,500.0,2.651,0.99856,0.49928,0
+GPT,blanco,0,10000,R12,5,0,1350000,0.0,0.0,0.0,0.0,478.953,120.909,10.00861,5.0043,0
+GPT,blanco,0,10000,escalada,5,1350000,1350000,100.0,100.0,100.0,100.0,500.0,20.681,10.00861,5.0043,0
+GPT,blanco,0,10000,fuente_fija_2mA,5,0,1350000,0.0,0.0,0.0,0.0,0,20.681,10.00861,5.0043,5
+GPT,blanco,15,1000,escalada,5,133309,135000,98.74741,99.296,68.32,100.0,500.0,2.651,0.99856,0.49928,0
+GPT,blanco,15,10000,R12,5,0,1350000,0.0,0.0,0.0,0.0,458.104,120.909,10.00861,5.0043,0
+GPT,blanco,15,10000,escalada,5,1332785,1350000,98.72481,99.2904,67.848,100.0,500.0,20.681,10.00861,5.0043,0
+GPT,blanco,15,10000,fuente_fija_2mA,5,0,1350000,0.0,0.0,0.0,0.0,0,20.681,10.00861,5.0043,5
+GPT,blanco,20,1000,escalada,5,123905,135000,91.78148,86.364,1.78,100.0,500.0,2.651,0.99856,0.49928,0
+GPT,blanco,20,10000,escalada,5,1239008,1350000,91.77837,86.3572,1.736,100.0,500.0,20.681,10.00861,5.0043,0
+GPT,interferencia_0.5Hz,0,1000,escalada,5,135000,135000,100.0,100.0,100.0,100.0,500.0,2.651,0.99856,0.49928,0
+GPT,interferencia_0.5Hz,0,10000,escalada,5,1350000,1350000,100.0,100.0,100.0,100.0,500.0,20.681,10.00861,5.0043,0
+GPT,interferencia_0.5Hz,15,1000,escalada,5,135000,135000,100.0,100.0,100.0,100.0,500.0,2.651,0.99856,0.49928,0
+GPT,interferencia_0.5Hz,15,10000,escalada,5,1350000,1350000,100.0,100.0,100.0,100.0,500.0,20.681,10.00861,5.0043,0
+GPT,interferencia_0.5Hz,20,1000,escalada,5,135000,135000,100.0,100.0,100.0,100.0,500.0,2.651,0.99856,0.49928,0
+GPT,interferencia_0.5Hz,20,10000,escalada,5,1350000,1350000,100.0,100.0,100.0,100.0,500.0,20.681,10.00861,5.0043,0
+GPT,interferencia_10Hz,0,1000,escalada,5,135000,135000,100.0,100.0,100.0,100.0,500.0,2.651,0.99856,0.49928,0
+GPT,interferencia_10Hz,0,10000,escalada,5,1350000,1350000,100.0,100.0,100.0,100.0,500.0,20.681,10.00861,5.0043,0
+GPT,interferencia_10Hz,15,1000,escalada,5,1000,135000,0.74074,0.0,0.0,100.0,500.0,2.651,0.99856,0.49928,0
+GPT,interferencia_10Hz,15,10000,escalada,5,10000,1350000,0.74074,0.0,0.0,100.0,500.0,20.681,10.00861,5.0043,0
+GPT,interferencia_10Hz,20,1000,escalada,5,1000,135000,0.74074,0.0,0.0,100.0,500.0,2.651,0.99856,0.49928,0
+GPT,interferencia_10Hz,20,10000,escalada,5,10000,1350000,0.74074,0.0,0.0,100.0,500.0,20.681,10.00861,5.0043,0
+GPT,lento_0.05Hz,0,1000,escalada,5,135000,135000,100.0,100.0,100.0,100.0,500.0,2.651,0.99856,0.49928,0
+GPT,lento_0.05Hz,0,10000,escalada,5,1350000,1350000,100.0,100.0,100.0,100.0,500.0,20.681,10.00861,5.0043,0
+GPT,lento_0.05Hz,15,1000,escalada,5,18788,135000,13.91704,16.0,0.0,0.0,492.258,2.651,0.99856,0.49928,0
+GPT,lento_0.05Hz,15,10000,escalada,5,0,1350000,0.0,0.0,0.0,0.0,474.226,20.681,10.00861,5.0043,0
+GPT,lento_0.05Hz,20,1000,escalada,5,0,135000,0.0,0.0,0.0,0.0,457.171,2.651,0.99856,0.49928,0
+GPT,lento_0.05Hz,20,10000,escalada,5,0,1350000,0.0,0.0,0.0,0.0,439.139,20.681,10.00861,5.0043,0
+```
+
+Archivos:
+- [CFB_GPT6_013B73_Informe_Escala.pdf](https://chatgpt.com/library?file_id=libfile_3134179bc71c81918075b93b8f017fed&account_id=personal)
+- [CFB_GPT6_013B73_Escala.py](https://chatgpt.com/library?file_id=libfile_c250b59af3fc819197feeb99a464ba87&account_id=personal)
+- [CFB_GPT6_013B73_Resultados.csv](https://chatgpt.com/library?file_id=libfile_0dca5b9a3a388191a63c8adb2c59551e&account_id=personal)
+- [CFB_GPT6_013B73_Ensayos.csv](https://chatgpt.com/library?file_id=libfile_fc8c414629348191a2293f756d9ccd70&account_id=personal)
+- [CFB_GPT6_Chat_Acumulado_Volumen_03_001.pdf](https://chatgpt.com/library?file_id=libfile_5b58f6e30c8c8191827b5dcbb95960ac&account_id=personal)
+Volumen 03: 19 páginas, 16 anteriores preservadas; intervención CFB literal y síntesis técnica.
