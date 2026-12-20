@@ -14358,3 +14358,12 @@ Volumen 02 actualizado a 33 páginas: 25 anteriores conservadas (igualdad textua
 [CFB_GPT6_Chat_Acumulado_Volumen_02_007.pdf](https://chatgpt.com/library?file_id=libfile_06ff718efafc81918f85ab48fdcb744c&account_id=personal)
 
 Hecho por CFB y GPT-6.
+
+
+## Propuesta de CFB posterior al banco 012: cuerpo X redondo y barrera electro-térmica
+
+CFB: «la necesidad de dividir la energia de la componente de info es lo que detiene el avance   y el cuerpo x i es redondo  deveria tener una capa de proteccion entre el nucleo y la cara de coneccion del cuerpo x alli podriamos poner fisicamente el capasitor pero no enfriamos la neurona».
+
+Corrección de geometría actual: cuerpo X redondo, núcleo esférico y capa de protección intermedia; no sustituir por cubo sin acuerdo. Propuesta de GPT-6: separar rutas de corriente de alimentación y datos sin exigir aislamiento absoluto de señales y retornos, considerar capacitor integrado entre dos electrodos separados por dieléctrico, con contactos SUP/SUP localizados y aislados, y camino de evacuación térmica hacia exterior. Candidato de investigación: nitruro de aluminio (AlN), aislante eléctrico y conductor térmico en aplicaciones convencionales, no demostrada su implementación a un átomo. El neón/helio y refrigerante son medios externos candidatos, no sumideros por sí solos. Con 7 µm, separación de 10 nm y permitividad ~1, toda la superficie ideal daría aproximadamente 136 fF (cuarto de esfera 34,07 fF en 012), todavía lejos de 100 pF. No es prueba de fabricación. Propuesta para 013: evaluar acoplamiento entre alimentación y datos, resistencia de contacto, capacitancia intermedia, impedancia térmica y calentamiento; no ejecutado. Fuentes: https://global.kyocera.com/prdct/fc/material-property/material/aluminum_nitride/index.html ; https://www.analog.com/media/en/technical-documentation/application-notes/an-679.pdf ; https://www.analog.com/en/resources/faqs/faq_dds_digital_and_analog_gnd_planes.html . Pendiente de añadir al PDF.
+
+Hecho por CFB y GPT-6.
