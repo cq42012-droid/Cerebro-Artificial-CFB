@@ -14641,3 +14641,61 @@ Archivos guardados:
 - [CFB_GPT6_013B7_Traza.csv](https://chatgpt.com/library?file_id=libfile_f5018f2745608191b07407d53f48648a&account_id=personal)
 - [CFB_GPT6_Chat_Acumulado_Volumen_03_001.pdf](https://chatgpt.com/library?file_id=libfile_5b58f6e30c8c8191827b5dcbb95960ac&account_id=personal)
 Vol. 03 actualizado a 13 páginas, 9 previas preservadas. Se incorporan intervenciones literales disponibles y registro técnico condensado de respuestas, no transcripción literal completa de todas las respuestas.
+
+
+## 013-B7-2 — comparación de bandas, CFB/GPT (20/12/2026)
+CFB (literal): «ok salimos del sarten y caemos al fuego la prueba del 13-b7-2 lo podras aser con logica o analogica , la parte de info por debajo de 1hz y la enrgetica por encima de 1hz el filtro toma la info y deja pasar la energia as 2 pruebas una la tuya y ve si la misa tiene un 0.5 DE ASEPTANCIA ESTAMOS CASI EN la puerta».
+800 ensayos funcionales emparejados: 4 perfiles × 5 niveles × 2 diseños × 20 semillas. GPT 650mV DC y BPSK 10Hz; CFB 650mV RMS AC a 10Hz, BPSK 0,5Hz; ±20mV datos, 8s/bit ambas, 216 bits (27 letras Latin-1 con Ñ), 64Hz muestreo. GPT reescalado respecto de B7; CFB HP 2Hz, RMS suavizado (no conversión de potencia real), BP 0,25–0,75Hz; GPT LP 0,15Hz, BP 8–12Hz. Regulación ideal 500mV con 50mV margen de caída, lectura válida ±1mV y bits exactos. Aceptación interpretada como max 0,5% letras inválidas, hasta 2/540. Ruido RMS referido a 500mV. Blanco 15%: GPT 533/540, CFB 540/540 y 100/100 vocales, 20/20 alfabetos. Lento 0,05Hz al 15%: GPT 368, CFB 540; a 20% GPT 0, CFB 540. Interferencia 10Hz al 15% GPT 1, CFB 540; interferencia 0,5Hz al 15% GPT 540, CFB 1. CFB ante 20% interferencia 10Hz: 540 decodificadas, 34 válidas, mínimo 489,015mV. CFB supera 0,5% en escenarios concretos, no universalmente. No se calculó eficiencia AC/DC, ni se probó hardware; la energía de salida relativa es proxy de tensión con carga constante, no balance de potencia. Velocidad experimental 0,125 bit/s, 28min48s alfabeto, no velocidad cerebral. Dos opciones conservadas, posible selección adaptativa, CRC/reenvío, modelo real de convertidor con carga y energía, pendientes de siguiente banco. Hecho por CFB y GPT-6.
+
+Resultados CSV completos:
+```csv
+perfil,ruido_pct,modo,ensayos,letras_decodificadas,letras_validas,vocales_validas,alfabeto_valido,bits_erroneos,error_letras_pct,BER_pct,peor_min_salida_mV,margen_1mV_pct,energia_salida_rel_pct,rizado_pre_rms_mV,acepta_error_letras_0_5_pct
+blanco,0,GPT,20,540,540,100,20,0,0.0,0.0,500.0,100.0,100.0,0.0515,1
+blanco,0,CFB,20,540,540,100,20,0,0.0,0.0,500.0,100.0,100.0,0.0732,1
+blanco,5,GPT,20,540,540,100,20,0,0.0,0.0,500.0,100.0,100.0,1.8036,1
+blanco,5,CFB,20,540,540,100,20,0,0.0,0.0,500.0,100.0,100.0,1.8544,1
+blanco,10,GPT,20,540,540,100,20,0,0.0,0.0,500.0,100.0,100.0,3.6059,1
+blanco,10,CFB,20,540,540,100,20,0,0.0,0.0,500.0,100.0,100.0,4.0122,1
+blanco,15,GPT,20,533,533,97,15,7,1.2963,0.162,500.0,100.0,100.0,5.4085,0
+blanco,15,CFB,20,540,540,100,20,0,0.0,0.0,500.0,100.0,100.0,6.7101,1
+blanco,20,GPT,20,492,492,86,1,52,8.8889,1.2037,500.0,100.0,100.0,7.2112,0
+blanco,20,CFB,20,513,513,99,4,29,5.0,0.6713,500.0,100.0,100.0,10.0902,0
+lento_0.05Hz,0,GPT,20,540,540,100,20,0,0.0,0.0,500.0,100.0,100.0,0.0515,1
+lento_0.05Hz,0,CFB,20,540,540,100,20,0,0.0,0.0,500.0,100.0,100.0,0.0732,1
+lento_0.05Hz,5,GPT,20,540,540,100,20,0,0.0,0.0,500.0,100.0,100.0,23.4184,1
+lento_0.05Hz,5,CFB,20,540,540,100,20,0,0.0,0.0,500.0,100.0,100.0,0.6062,1
+lento_0.05Hz,10,GPT,20,540,540,100,20,0,0.0,0.0,500.0,100.0,100.0,46.8366,1
+lento_0.05Hz,10,CFB,20,540,540,100,20,0,0.0,0.0,500.0,100.0,100.0,1.2178,1
+lento_0.05Hz,15,GPT,20,540,368,59,0,0,31.8519,0.0,494.324,99.2725,99.9964,70.2549,0
+lento_0.05Hz,15,CFB,20,540,540,100,20,0,0.0,0.0,500.0,100.0,100.0,1.8546,1
+lento_0.05Hz,20,GPT,20,540,0,0,0,0,100.0,0.0,459.1,77.6446,99.02267,93.6731,0
+lento_0.05Hz,20,CFB,20,540,540,100,20,0,0.0,0.0,500.0,100.0,100.0,2.5264,1
+interferencia_0.5Hz,0,GPT,20,540,540,100,20,0,0.0,0.0,500.0,100.0,100.0,0.0515,1
+interferencia_0.5Hz,0,CFB,20,540,540,100,20,0,0.0,0.0,500.0,100.0,100.0,0.0732,1
+interferencia_0.5Hz,5,GPT,20,540,540,100,20,0,0.0,0.0,500.0,100.0,100.0,2.3479,1
+interferencia_0.5Hz,5,CFB,20,1,1,0,0,2096,99.8148,48.5185,500.0,100.0,100.0,0.6165,0
+interferencia_0.5Hz,10,GPT,20,540,540,100,20,0,0.0,0.0,500.0,100.0,100.0,4.6948,1
+interferencia_0.5Hz,10,CFB,20,1,1,0,0,2096,99.8148,48.5185,500.0,100.0,100.0,1.2419,0
+interferencia_0.5Hz,15,GPT,20,540,540,100,20,0,0.0,0.0,500.0,100.0,100.0,7.0419,1
+interferencia_0.5Hz,15,CFB,20,1,1,0,0,2096,99.8148,48.5185,500.0,100.0,100.0,1.8994,0
+interferencia_0.5Hz,20,GPT,20,540,540,100,20,0,0.0,0.0,500.0,100.0,100.0,9.3891,1
+interferencia_0.5Hz,20,CFB,20,1,1,0,0,2096,99.8148,48.5185,500.0,100.0,100.0,2.6016,0
+interferencia_10Hz,0,GPT,20,540,540,100,20,0,0.0,0.0,500.0,100.0,100.0,0.0515,1
+interferencia_10Hz,0,CFB,20,540,540,100,20,0,0.0,0.0,500.0,100.0,100.0,0.0732,1
+interferencia_10Hz,5,GPT,20,1,1,0,0,2096,99.8148,48.5185,500.0,100.0,100.0,0.6075,0
+interferencia_10Hz,5,CFB,20,540,540,100,20,0,0.0,0.0,500.0,100.0,100.0,22.4132,1
+interferencia_10Hz,10,GPT,20,1,1,0,0,2096,99.8148,48.5185,500.0,100.0,100.0,1.2115,0
+interferencia_10Hz,10,CFB,20,540,540,100,20,0,0.0,0.0,500.0,100.0,100.0,44.8205,1
+interferencia_10Hz,15,GPT,20,1,1,0,0,2096,99.8148,48.5185,500.0,100.0,100.0,1.8163,0
+interferencia_10Hz,15,CFB,20,540,540,100,20,0,0.0,0.0,500.0,100.0,100.0,67.2147,1
+interferencia_10Hz,20,GPT,20,1,1,0,0,2096,99.8148,48.5185,500.0,100.0,100.0,2.4212,0
+interferencia_10Hz,20,CFB,20,540,34,5,0,0,93.7037,0.0,489.015,95.967,99.97266,89.5885,0
+```
+
+Archivos:
+- [CFB_GPT6_013B72_Informe_Comparativo.pdf](https://chatgpt.com/library?file_id=libfile_536bdba81af0819185530f6a56990d0c&account_id=personal)
+- [CFB_GPT6_013B72_Comparacion.py](https://chatgpt.com/library?file_id=libfile_171990fade1c8191bbba55ed6ec9e422&account_id=personal)
+- [CFB_GPT6_013B72_Resultados.csv](https://chatgpt.com/library?file_id=libfile_4dab56ef6d888191a98a7e5ca7cedb64&account_id=personal)
+- [CFB_GPT6_013B72_Ensayos.csv](https://chatgpt.com/library?file_id=libfile_dc8025fe5e388191817bd6b599d99865&account_id=personal)
+- [CFB_GPT6_Chat_Acumulado_Volumen_03_001.pdf](https://chatgpt.com/library?file_id=libfile_5b58f6e30c8c8191827b5dcbb95960ac&account_id=personal)
+Volumen 03 actualizado a 16 páginas; 13 previas conservadas; registro literal de CFB y síntesis técnica de respuesta.
