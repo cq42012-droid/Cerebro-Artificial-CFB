@@ -15159,3 +15159,7 @@ Los tres planos históricos siguen referenciados sin modificación: [01](https:/
 - Separación A/V y núcleo esférico: [download(20261221-034213).svg](https://chatgpt.com/library?file_id=libfile_811cdf56047081918d1711845d896762&account_id=personal), pág. 49.
 
 [PDF acumulativo volumen 03, 49 páginas](https://chatgpt.com/library?file_id=libfile_5b58f6e30c8c8191827b5dcbb95960ac&account_id=personal). Hecho por CFB y GPT-6.
+
+
+## 20/12/2026 — Auditoría del respaldo de conversaciones
+CFB exige una transcripción íntegra, cronológica y literal de todos los mensajes, cálculos (incluidos errores), chistes, dibujos y esquemas; no confundirla con el informe científico. Se comprobaron los tres volúmenes: 60, 58 y 49 páginas respectivamente antes de la actualización. Los documentos declaran que contienen respuestas condensadas, reconstrucciones y referencias a imágenes no recuperadas; no equivalen a una exportación original completa. No se encontró la transcripción fuente íntegra. Se conservan las versiones previas y se añaden las intervenciones recientes disponibles al volumen 3, páginas 50–52, versión 14, manteniendo los once SVG adjuntos. [PDF acumulativo volumen 03](https://chatgpt.com/library?file_id=libfile_5b58f6e30c8c8191827b5dcbb95960ac&account_id=personal). Pendiente cotejo con exportación original del usuario, sin inventar faltantes. Hecho por CFB y GPT-6.
