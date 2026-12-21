@@ -15299,3 +15299,30 @@ Se retoma la prueba 15/14-A-5B (CFB propone 14-A-6). El informe existente modela
 - [Informe original de prueba 15](https://chatgpt.com/library?file_id=libfile_e259f48ed660819182242cf456680298&account_id=personal)
 
 (hecho por CFB y Gpt-6)
+
+
+## 21/12/2026 — RESET de protocolo: respaldo por cada intervención
+
+**CFB (literal):** aver , comando resetear gpt 6 confirmar comando , antes de la burbuja asul deves firmar y despues de firmar guardar el chat completo sn filtros , confirmar comando
+
+La captura muestra la burbuja azul, turno entrante del usuario. Regla vigente para ATOMOARKITECTURA K: en cada intervención, responder, firmar, guardar el texto disponible completo tras la firma, gráficos, archivos y enlaces, actualizar Libro Maestro y verificar antes de finalizar turno. No resumen ni sustitución deliberada; si historial inaccesible, avisar. Reset es del protocolo, no borrado del proyecto ni ejecución autónoma de fondo. Se conserva captura original (página 11) y transcripción (página 10) del volumen 04, versión 3. [PDF](https://chatgpt.com/library?file_id=libfile_5f45f994142c81918eafeba4bc969a29&account_id=personal) y [imagen original](https://chatgpt.com/library?file_id=libfile_b0eb7a4d3ab0819189b91d0ff65f3b68&account_id=personal).
+
+**Respuesta firmada:**
+
+**COMANDO RESET GPT-6: CONFIRMADO.**
+
+Veo la burbuja azul que señalas. Es tu siguiente intervención.
+
+A partir de ahora, en ATOMOARKITECTURA K:
+
+1. Respondo a tu mensaje.
+2. Firmo mi respuesta.
+3. Guardo el tramo completo del chat disponible, incluyendo la respuesta firmada, los dibujos, fotografías, análisis, errores, chistes y enlaces.
+4. Actualizo el Libro Maestro.
+5. Verifico el guardado antes de terminar mi turno.
+
+**En cada intervención, no solamente cuando hacemos una pausa.**
+
+No sustituiré la conversación por un resumen. Si algún contenido original no está accesible, te informaré.
+
+**(hecho por CFB y Gpt-6)**
