@@ -15287,3 +15287,15 @@ La captura aportada por CFB muestra en recuadro azul la firma al final de la res
 **CFB (literal):** firmas y despues guardas , todo absolutamente todo sin omisiones , para eso guardo el chat completo es mi memoria artificial y el respaldo de meses de perder imagenes de dias de trabajo con ideas ambiguas repetidas mil veces es el backup de la info del cerebro , el chat es la regla a revisar sinos perdemos , copiar el chat completo , confirmar comando
 
 Esta instrucción sustituye el orden anterior: emitir primero la respuesta y firma, y después copiar el texto firmado al PDF acumulativo junto con toda la conversación accesible y sus imágenes, esquemas, archivos y enlaces; mantener repeticiones, errores y bromas. Actualizar y verificar el Libro Maestro y el PDF; emitir recibo posterior al guardado. No prometer reconstruir fragmentos históricos inaccesibles ni ejecutar tareas con el chat cerrado. Se ejecutó el procedimiento en esta intervención: respuesta firmada primero y posteriormente respaldada en la página 3 del [volumen 04, versión 1](https://chatgpt.com/library?file_id=libfile_5f45f994142c81918eafeba4bc969a29&account_id=personal). Se conservan la captura original y páginas previas.
+
+
+## 21/12/2026 — Prueba 15: pulso individual y reserva compartida
+**CFB (literal):** nos faltan 5 pasos mas , si solo que es un pulso no es una gama , y no estas firmando ni guardando las cosas
+
+Se retoma la prueba 15/14-A-5B (CFB propone 14-A-6). El informe existente modela 10.000 cargas, 2.200 µF de cráneo a 950 mV, 820 µF de reserva intermedia a 800 mV y 47 µF de reserva distribuida en 10 grupos a 500 mV. Equivalencia por carga 4,7 nF, extrapolación aritmética a 86.000 millones: 404,2 F, no capacitancia física demostrada. Contraste histórico 138 fF por neurona: 11,868 mF en paralelo; 0,68 nF: 58,48 F. No extrapolar indiscriminadamente reservas comunes. Carga ideal sin consumo: t=CΔV/I; 404,2 F a 0,5 V con 16,6 mA: 3,38 h. La información del modelo 15 se recuperó mediante reenvío idealizado, no validación física de pulso. CFB aclara que el objeto es un pulso individual, no una gama. Cinco pasos pendientes antes de integrar cerebelo; su propuesta de arranque progresivo y desarrollo de un año es hipótesis sin validación. Próximo analizar pulso individual: amplitud, tiempos, estabilidad y recuperación, y escritura/lectura antes de ampliar escala. No se ejecutaron nuevas simulaciones en este tramo. Se firmó primero y después se guardó la secuencia disponible en volumen 04, páginas 4–9; dos esquemas y un gráfico se reprodujeron del contenido visual disponible, no se recuperaron como descargas originales. 
+
+- [PDF acumulativo volumen 04](https://chatgpt.com/library?file_id=libfile_5f45f994142c81918eafeba4bc969a29&account_id=personal)
+- [Diagramas reproducidos SVG (ZIP)](https://chatgpt.com/library?file_id=libfile_5b6c8cc5d0bc8191839c2e442b743981&account_id=personal)
+- [Informe original de prueba 15](https://chatgpt.com/library?file_id=libfile_e259f48ed660819182242cf456680298&account_id=personal)
+
+(hecho por CFB y Gpt-6)
