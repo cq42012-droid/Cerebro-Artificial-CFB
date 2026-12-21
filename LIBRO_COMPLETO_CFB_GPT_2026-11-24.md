@@ -15221,3 +15221,38 @@ SyntaxError: unmatched ')'
 ```
 
 Hecho por CFB y GPT-6.
+
+
+## 20/12/2026 — Respaldo de dibujos recuperados, lote 03
+**CFB (literal):** guarda me esto
+
+Se conservan 18 SVG adicionales con nombres originales y sin alterar sus bytes ni descartar repeticiones. El anexo contiene 18 páginas y SVG adjuntos, también en ZIP. Se comprobó identidad byte por byte. Los tres lotes suman 58 archivos. El volumen 03 aumenta a 55 páginas, versión 17, conservando lo anterior. Los esquemas son documentación conceptual.
+
+- [CFB_GPT6_Anexo_Grafico_18_SVG_Lote03.pdf](https://chatgpt.com/library?file_id=libfile_7fd1e4aaa3b8819194d81c37f8708327&account_id=personal)
+- [CFB_GPT6_18_SVG_Originales_Lote03.zip](https://chatgpt.com/library?file_id=libfile_b935233770908191806774aca9f872af&account_id=personal)
+- [PDF acumulativo volumen 03](https://chatgpt.com/library?file_id=libfile_5b58f6e30c8c8191827b5dcbb95960ac&account_id=personal)
+
+Inventario SHA-256:
+
+```
+download(20261221-041729).svg | fba49377f959cbcc9278d5ab142a219b0a7dbbf0252ca909ad5459b736b41b8f
+download(20261221-041744).svg | 46414cfe818e53264376b73d6e13baf546a3317b5567cd1bced69545fff4ef45
+download(20261221-041747).svg | 889ff6e301a771d7c43de22b9b9fa786dce74b2b06ad2a68428c77d18de860da
+download(20261221-041753).svg | 47bb7e1fb85f4e5844a7a982c8cc7968723a93df2fca71a3b50dc848ee80c74d
+download(20261221-041802).svg | 74971d162044b8107662b67d036d49118ccee69e5675d263cd06c143010dd68d
+download(20261221-041809).svg | d5a962d2e4a36a0b521a4c131c4bfd576e2d88d7b82958e02fafb478b638d250
+download(20261221-041831).svg | e3b0d8bea9ac8edf80b44ccad9345123498868ce9ecbdd87a6a9abc39e93dc42
+download(20261221-041836).svg | b283d712320b3cd18be3aec3304d52217cce7fcb47bf3c50c6686d416f93e404
+download(20261221-041845).svg | 7581d6cae672b9ff42ef58839af13a063c04032f2e33d5915dc23153b8218534
+download(20261221-041915).svg | 8e5dbe069d8357575f7716ae1f1ef27d77ed894cd2cbc63a4107d24d2d3704fa
+download(20261221-041927).svg | 8af46ebe4a1a69f1723773e90972c62473913bdf72f27e088abe7ee0a1432862
+download(20261221-041933).svg | 3e73401da0c5e7a920a7a54cf3031360ee876585c24be4a9743ae0b6cc6c593e
+download(20261221-041943).svg | 1963d9c1f2bcd6a1d38c93b9ead12872e45b245f1f66398e85902138065152b7
+download(20261221-041946).svg | 2ea3be9e56317bc5b59127f082a1049c59087276debb490899d77291a98aec61
+download(20261221-041955).svg | 777c46708be21675be9fa46ad7d46719fc6b5b0206cbafc53560d62b5a55f90e
+download(20261221-041959).svg | f91974fae6a89052679442979bac9f099bc54968ee36e3de3ef10920aeb4a9f2
+download(20261221-042006).svg | e827f90e61969ed6fc50188470ad45cccd4c3e61dc653fd5ea93c796ec5a7dfa
+download(20261221-042237).svg | c7fa3a4258252563f46c9b01a16ec086e8d6f5dcd88796119070b41696572fd9
+```
+
+Hecho por CFB y GPT-6.
