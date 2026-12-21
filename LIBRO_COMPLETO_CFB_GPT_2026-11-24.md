@@ -15270,3 +15270,14 @@ Regla de trabajo: cuando CFB indique una pausa o cierre, antes de dar por termin
 **CFB (literal):** como ahora , al final pones ( hecho por CFB y Gpt-6 ) cada ves que veas ese final automaticamente guardas los pdf completos sin omisiones completo fotos dibujos analicis links , todo no pierdas tiempo copia y pasa el chat al pdf entero , ENTERO  .... CONFIRMAR COMANDO Y EXPLICAR IDEA
 
 Regla: guardar y verificar el tramo de conversación disponible, sin resumir ni omitir deliberadamente, antes de emitir la firma de cierre «(hecho por CFB y Gpt-6)». Actualizar el Libro Maestro en el mismo cierre. No emitir la firma como constancia de éxito cuando falle una escritura. No implica detección de pausas silenciosas ni ejecución automática fuera de la conversación. Si falta historial original, notificarlo y no inventar. El volumen 03 queda cerrado a 60 páginas, versión 18, con el texto visible reciente, enlaces y los 11 adjuntos SVG anteriores; los tres anexos de 58 archivos permanecen independientes e intactos. Continuar en un volumen 04 cuando se retome la sesión. [PDF acumulativo volumen 03](https://chatgpt.com/library?file_id=libfile_5b58f6e30c8c8191827b5dcbb95960ac&account_id=personal). La recuperación histórica íntegra permanece pendiente.
+
+
+## 20/12/2026 — Confirmación visual de la firma y apertura del volumen 04
+**CFB (literal):** VES LO QUE DIGO  , confirmar y explicar proceso de la idea
+
+La captura aportada por CFB muestra en recuadro azul la firma al final de la respuesta. Se confirma que la firma es la constancia de cierre verificado, no una automatización autónoma: antes de firmar, se archiva cronológicamente el texto disponible con gráficos, fotografías, archivos originales, enlaces, análisis y errores, y se actualiza y verifica el Libro Maestro. Si hay un fallo o historial inaccesible se avisa. Volumen 03 cerrado en 60 páginas; volumen 04 abierto con 2 páginas, incluida la captura y su original WEBP adjunto, verificado byte por byte.
+
+- [Volumen 04](https://chatgpt.com/library?file_id=libfile_5f45f994142c81918eafeba4bc969a29&account_id=personal)
+- [Captura original](https://chatgpt.com/library?file_id=libfile_95d7cfb765188191871c3ecf20b5384d&account_id=personal)
+
+(hecho por CFB y Gpt-6)
