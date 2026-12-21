@@ -14993,3 +14993,9 @@ GPT-6: «¡Hasta mañana, Claudio! Descansa bien. El proyecto está respaldado y
 CFB: «ok as guardado los pdf y el libro maestro?»
 GPT-6: Verificación de respaldos y registro de cierre. Pendiente 013-B7-5: integrar alimentación, información, reguladores no ideales y simulación de fallos; no se realizó nuevo experimento físico ni numérico en esta sesión de correspondencia.
 
+
+## 20/12/2026 — Cuerpo X: 013-B7-5A, previo a prueba 14
+CFB: «ok seguimos con el cuerpo x»
+CFB: «prueba 14 la primera de las pruebas die un buen resultado cfb y gpt recuperamos asi la mayor informasion y filtramos la carga , no?»
+GPT-6: Se recuperó la referencia B7-4: 99,56156% de letras válidas CFB en normal con 15% de ruido blanco supuesto; 500 mV mediante regulación ideal. Red seccionada: 90% menos pérdidas en troncales comparadas, no en todo el sistema. B4-5 dio 536/540 letras en un receptor; no demuestra separación física de energía y datos. Se ejecutó un modelo preliminar 013-B7-5A de reserva de potencia: 20 semillas, 10.000 neuronas, 10 grupos de 1.000, 0,8–1,2 µA por neurona, 650 mV entrada, dropout 50 mV y ESR 0,2 Ω. Cortes hipotéticos 1, 5, 10, 20, 50 ms. 220 µF por grupo mantuvo 500 mV en todos los casos de 10 y 20 ms; a 50 ms mínimo 368,4209 mV. 100 µF a 10 ms: mínimo 496,5123 mV. 138 fF x 1.000 equivalente ideal no sostuvo intervalo de 1 ms. Resultado analítico con consumo constante, aislamiento y regulación simplificada; no mide hardware, datos ni destrucción física. Prueba 14 pendiente: combinar filtros CFB/GPT con carga, regulación no ideal, ruido y continuidad; medir datos y energía por separado.
+Archivos privados: CFB_GPT6_013B75A_Reserva.py (libfile_8c191bf4ac048191a29c19703f667113), CFB_GPT6_013B75A_Resultados.csv (libfile_1303fa9f09908191ada81a0b796a776e), CFB_GPT6_013B75A_Informe.pdf (libfile_9e4a678863688191b15d0f9b3a1b76ed).
