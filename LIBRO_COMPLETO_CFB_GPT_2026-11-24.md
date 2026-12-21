@@ -15081,3 +15081,16 @@ Hecho por CFB y GPT-6.
 - [CFB_GPT6_014A4_Informe.pdf](https://chatgpt.com/library?file_id=libfile_4dbff5f46bd08191b443905a52ec98fe&account_id=personal)
 - [CFB_GPT6_014A4_CuerpoX.py](https://chatgpt.com/library?file_id=libfile_45319d26216c819198204dc96afff75d&account_id=personal)
 - [CFB_GPT6_014A4_Resultados.csv](https://chatgpt.com/library?file_id=libfile_0cfd177f2bbc8191ace2053959621878&account_id=personal)
+
+
+## 20/12/2026 — 14-A-5 · Reserva y rutas de cuerpo X, sin cerebelo
+Hecho por CFB y GPT-6.
+
+**CFB (literal):** perfecto un error humano aseptable la ia androi se asemeja a un humano , igual que tus errores virulentos de aser tu propio trabajo y no lo que se te dijo esome emociona jajajajaja si vamos al paso 14- a5 antes de usar el cerebelo de decodificador energetico
+
+**GPT-6:** 120 ensayos, reserva precargada a 950 mV con C 470/820/1500/2200/3300 µF, 8,3/12 mA por ruta, una/dos rutas, 6 escenarios. Local 47 µF, 1,5 mH, salida 500 mV, carga 10 mA y sobrecarga 25 mA durante 40 ms. 47/120 pasan alimentación 475–525 mV y trama exacta; 67/120 recuperan trama exacta. Con 820 µF, 2 rutas, 8,3 mA/ruta: falla de A repetida 27/27; falla doble 20 ms reserva mínima 850,57 mV, salida 499,97–500,04 mV, 24/27 primera transmisión y 27/27 final; falla doble repetida 24/27 final, CRC rechaza aunque alimentación estable. Falla doble 100 ms: no mantiene voltaje, 49,65 ms bajo 450 mV, recupera trama con retransmisión limpia. 1500 µF supera 100 ms (reserva mínima 534,22 mV); 2200 µF ofrece 711,64 mV. Sobrecarga 451,30–529,91 mV, la protección de corte no elimina energía residual. Receptor Manchester 1 kbit/s, ±5 mV, 2 mV RMS, CRC-16 y tres copias, reloj ideal. En algunas configuraciones el capacitor atenúa datos aun con tensión estable. No extrapolar seguridad del androide ni tasa real de fallos; sin cerebelo, sin hardware ni escala atómica. Se propone probar protección realista de sobrevoltaje, retransmisión a partir de memoria de origen y reserva de 2200 µF antes de integrar cerebelo. PDF acumulativo actualizado a 39 páginas con anexo de 14-A-3 a 14-A-5, intervenciones literales CFB y humor disponible, no transcripción completa de todas las respuestas.
+
+- [CFB_GPT6_014A5_Informe.pdf](https://chatgpt.com/library?file_id=libfile_9512317914008191b06bdf421df6e184&account_id=personal)
+- [CFB_GPT6_014A5_Reserva_Red.py](https://chatgpt.com/library?file_id=libfile_a0ac15b1e4b48191a40b75c1ff392e50&account_id=personal)
+- [CFB_GPT6_014A5_Resultados.csv](https://chatgpt.com/library?file_id=libfile_79ab5e8a725081918b994f1f8d611fdd&account_id=personal)
+- [CFB_GPT6_Chat_Acumulado_Volumen_03_001.pdf](https://chatgpt.com/library?file_id=libfile_5b58f6e30c8c8191827b5dcbb95960ac&account_id=personal)
