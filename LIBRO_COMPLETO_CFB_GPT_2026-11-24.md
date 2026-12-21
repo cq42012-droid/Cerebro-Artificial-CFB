@@ -15326,3 +15326,62 @@ A partir de ahora, en ATOMOARKITECTURA K:
 No sustituiré la conversación por un resumen. Si algún contenido original no está accesible, te informaré.
 
 **(hecho por CFB y Gpt-6)**
+
+
+## 21/12/2026 — Retomar el cuerpo X: prueba 15-B
+
+GPT-6 (recibo de guardado anterior):
+Guardado verificado después de firmar:
+- PDF acumulativo actualizado: 11 páginas y 5 archivos adjuntos.
+- Captura original conservada.
+- Libro Maestro actualizado con el comando RESET.
+CFB_GPT6_Chat_Acumulado_Volumen_04_001.pdf
+El comando queda documentado en el proyecto. No pude registrarlo adicionalmente en la memoria permanente de ChatGPT.
+Orden establecido: responder → firmar → guardar → verificar.
+
+CFB:
+bien me perdi despues de semejante desastre
+
+GPT-6 (progreso):
+Vamos a recuperar el punto exacto donde nos quedamos, sin repetir pruebas ni cambiar el diseño del cuerpo X.
+
+GPT-6:
+Tranquilo, Claudio. Con tanto problema de guardado, hasta el arquitecto perdió los planos del edificio. Jajajaja.
+
+He revisado el volumen 4. Nos quedamos en la prueba 15-B, desarrollando el cuerpo X y el SMOSFET A/V, antes de incorporar el cerebelo.
+
+Últimos parámetros de la simulación
+
+Componente | Capacitancia | Voltaje
+Fuente principal | — | 1 V
+Cráneo artificial | 2.200 µF | 950 mV
+Líquido capacitivo | 820 µF | 800 mV
+10.000 cuerpos X | 47 µF | 500 mV
+Reserva por neurona | 4,7 nF | 500 mV
+
+- Temperatura máxima simulada: 27,57 °C.
+- Neuronas dentro del rango operativo: 10.000 de 10.000.
+- Información recuperada: 100 %, mediante reenvío idealizado.
+
+Son resultados del modelo matemático, no de un dispositivo físico.
+
+Los cinco pasos pendientes
+
+Te propongo dividirlos así:
+
+Prueba | Objetivo
+15-B1 | Integridad del pulso eléctrico cuadrado individual.
+15-B2 | Optimización de capacitancia e impedancia.
+15-B3 | Lectura, escritura y recuperación de memoria.
+15-B4 | Encendido progresivo por sectores.
+15-B5 | Estabilidad eléctrica, térmica y recuperación de información del conjunto.
+
+Tu última corrección fue fundamental: estamos estudiando un pulso individual que permite transportar información, no una gama de frecuencias.
+
+Retomaremos por el 15-B1, con las mismas 10.000 neuronas, un piso, un hemisferio y un sector.
+
+No volvemos a empezar ni modificamos los parámetros todavía.
+
+(hecho por CFB y Gpt-6)
+
+[Respaldo acumulativo, volumen 04](https://chatgpt.com/library?file_id=libfile_5f45f994142c81918eafeba4bc969a29&account_id=personal)
