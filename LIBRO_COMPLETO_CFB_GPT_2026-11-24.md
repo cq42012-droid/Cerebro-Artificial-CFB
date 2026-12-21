@@ -15139,3 +15139,23 @@ Cierre y respaldo al 20/12/2026: volumen 03 actualizado a 43 páginas (versión 
 ![Cuerpo X y habitaciones funcionales del SMOSFET A/V](CFB_GPT6_SMOSFET_AV_Habitaciones.svg)
 
 Los tres planos históricos siguen referenciados sin modificación: [01](https://chatgpt.com/library?file_id=libfile_06973dcec8b08191b03c5b45e3ee7aaf&account_id=personal), [02](https://chatgpt.com/library?file_id=libfile_04198e82a2908191af39b4084f6a0c86&account_id=personal), [03 compacto](https://chatgpt.com/library?file_id=libfile_ef724b6eca6c8191bd32b73e730c7ecb&account_id=personal). [PDF acumulativo volumen 3](https://chatgpt.com/library?file_id=libfile_5b58f6e30c8c8191827b5dcbb95960ac&account_id=personal). Hecho por CFB y GPT-6.
+
+
+## 20/12/2026 — Anexo gráfico de originales de CFB
+**CFB (literal):** as puesto todo esto en los pdf del chat ?acumulativo
+
+**GPT-6:** Se agregaron 6 páginas (44–49) al PDF acumulativo del volumen 03, versión 13, sin eliminar las 43 páginas anteriores. Se incorporaron los 11 dibujos SVG aportados por CFB, visibles vectorialmente y adjuntos en su formato original al PDF generado, con comprobación de identidad byte por byte. Los originales también permanecen independientes en Biblioteca. Son esquemas conceptuales, no planos de fabricación validados.
+
+- Tres niveles de reserva capacitiva: [download(1).svg](https://chatgpt.com/library?file_id=libfile_d193cac26df081918ee8c1f710f9c9dd&account_id=personal), pág. 44.
+- Habitaciones SMOSFET A/V: [download(2).svg](https://chatgpt.com/library?file_id=libfile_3a2a5d01d73081919d72c968c9f8565c&account_id=personal), pág. 44.
+- Aislamiento eléctrico: [download(3).svg](https://chatgpt.com/library?file_id=libfile_04a920b7e70c8191930bef7e928e1890&account_id=personal), pág. 45.
+- Seis pisos K: [download(4).svg](https://chatgpt.com/library?file_id=libfile_bfdfb29ea21c8191ace1a526a46c0999&account_id=personal), pág. 45.
+- Filtrado y distribución K1: [download(5).svg](https://chatgpt.com/library?file_id=libfile_85aeecc686dc819186a04674b9fefe3a&account_id=personal), pág. 46.
+- Diez ramales de 1000 neuronas: [download(6).svg](https://chatgpt.com/library?file_id=libfile_5133966319288191b239c30e1798a7db&account_id=personal), pág. 46.
+- Red radial, anillo y malla: [download(7).svg](https://chatgpt.com/library?file_id=libfile_64cd2dd0fa108191b3a2d0e4a27f4971&account_id=personal), pág. 47.
+- Red industrial: [download(8).svg](https://chatgpt.com/library?file_id=libfile_721c936f40e481918fc2f1408156f1cd&account_id=personal), pág. 47.
+- Piso 1, hemisferio I, sector 1: [download(9).svg](https://chatgpt.com/library?file_id=libfile_6df55dcd70c48191a2ed92f981ae0136&account_id=personal), pág. 48.
+- Filtro CFB/GPT y selector: [download(10).svg](https://chatgpt.com/library?file_id=libfile_b628236f8fcc819189c094eefc1b1aea&account_id=personal), pág. 48.
+- Separación A/V y núcleo esférico: [download(20261221-034213).svg](https://chatgpt.com/library?file_id=libfile_811cdf56047081918d1711845d896762&account_id=personal), pág. 49.
+
+[PDF acumulativo volumen 03, 49 páginas](https://chatgpt.com/library?file_id=libfile_5b58f6e30c8c8191827b5dcbb95960ac&account_id=personal). Hecho por CFB y GPT-6.
