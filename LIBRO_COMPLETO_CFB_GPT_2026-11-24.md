@@ -15069,3 +15069,15 @@ Archivos guardados en Biblioteca:
 - [CFB_GPT6_014A3_Informe.pdf](https://chatgpt.com/library?file_id=libfile_39edd3604e9c8191bf3ff87b7fcd09fd&account_id=personal)
 - [CFB_GPT6_014A3_Inductancia.py](https://chatgpt.com/library?file_id=libfile_0ab77f2e37188191b098d7328ac05511&account_id=personal)
 - [CFB_GPT6_014A3_Resultados.csv](https://chatgpt.com/library?file_id=libfile_e8242c41461881919da2f64172df6d78&account_id=personal)
+
+
+## 20/12/2026 — 14-A-4 · Cuerpo X: CP, IMP, V, recuperación de información
+Hecho por CFB y GPT-6.
+
+**CFB (literal):** ok si eso que as dicho de que no esta establecido es un 1+1=3 y es la misma teoria del agujero negro es una simulacion y buscando encontrar repuestas , so paso 14- a4 buscando conjugar cp, imp , V  e info recuperada
+
+**GPT-6:** 240 ensayos numéricos (60 configuraciones, 4 escenarios), buck promediado con control de corriente y tensión; L 1,5 mH; DCR 0,5 Ω; ESR 0,05 Ω; 100 kHz; carga equivalente 10→12 mA. Receptor Manchester a 1 kbit/s toma datos del bus antes del regulador; 27 letras con Ñ, CRC-16, tres copias, ruido 2 mV RMS. Selección: C salida 47 µF, R línea 1 Ω, señal ±5 mV. Normal: 500 mV nominal, 96,15% eficiencia estimada, 27/27 letras. Caída moderada a 784,57 mV durante 40 ms: 493,51–506,49 mV, 27/27, corriente entrada máxima promediada 8,26 mA. Caída profunda a 350 mV durante 20 ms: 275,85–573,45 mV, 24/27 inicialmente, 27/27 con copias posteriores. Caída profunda repetida: 24/27, CRC no pasa. 120/240 cumplen continuidad y trama, 180/240 recuperan trama exacta. No modelo físico ni molecular, no fuente con límite real de corriente, ni simulación individual de neuronas, ni reserva dinámica. No equiparar eficiencia con recuperación de datos. Siguiente 14-A-5: combinar reserva 820 µF con protección, corriente limitada y redundancia de rutas. El «1+1=3» se conserva como metáfora de resultados emergentes, no igualdad aritmética.
+
+- [CFB_GPT6_014A4_Informe.pdf](https://chatgpt.com/library?file_id=libfile_4dbff5f46bd08191b443905a52ec98fe&account_id=personal)
+- [CFB_GPT6_014A4_CuerpoX.py](https://chatgpt.com/library?file_id=libfile_45319d26216c819198204dc96afff75d&account_id=personal)
+- [CFB_GPT6_014A4_Resultados.csv](https://chatgpt.com/library?file_id=libfile_0cfd177f2bbc8191ace2053959621878&account_id=personal)
