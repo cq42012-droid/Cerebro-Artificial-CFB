@@ -15163,3 +15163,40 @@ Los tres planos históricos siguen referenciados sin modificación: [01](https:/
 
 ## 20/12/2026 — Auditoría del respaldo de conversaciones
 CFB exige una transcripción íntegra, cronológica y literal de todos los mensajes, cálculos (incluidos errores), chistes, dibujos y esquemas; no confundirla con el informe científico. Se comprobaron los tres volúmenes: 60, 58 y 49 páginas respectivamente antes de la actualización. Los documentos declaran que contienen respuestas condensadas, reconstrucciones y referencias a imágenes no recuperadas; no equivalen a una exportación original completa. No se encontró la transcripción fuente íntegra. Se conservan las versiones previas y se añaden las intervenciones recientes disponibles al volumen 3, páginas 50–52, versión 14, manteniendo los once SVG adjuntos. [PDF acumulativo volumen 03](https://chatgpt.com/library?file_id=libfile_5b58f6e30c8c8191827b5dcbb95960ac&account_id=personal). Pendiente cotejo con exportación original del usuario, sin inventar faltantes. Hecho por CFB y GPT-6.
+
+
+## 20/12/2026 — Respaldo adicional de 20 dibujos recuperados
+**CFB (literal):** guardame esto
+
+Se conservan los veinte SVG originales con sus nombres, sin modificación ni eliminación de duplicados. El primero coincide byte a byte con download(20261221-034213).svg y se conserva también. PDF gráfico con 20 páginas y los 20 SVG adjuntos; ZIP con los mismos archivos. Verificación local de identidad byte por byte. El volumen 03 aumenta a 53 páginas (v15), con enlaces a este anexo y ZIP, y mantiene sus 52 páginas y 11 adjuntos previos. Los esquemas son propuestas o documentación de simulaciones, no validación física.
+
+- [CFB_GPT6_Anexo_Grafico_20_SVG.pdf](https://chatgpt.com/library?file_id=libfile_f92f184e33e88191a6d8ace7995900c2&account_id=personal)
+- [CFB_GPT6_20_SVG_Originales.zip](https://chatgpt.com/library?file_id=libfile_6fa7f4e5656c8191ba16c8073d91aa28&account_id=personal)
+- [PDF acumulativo volumen 03](https://chatgpt.com/library?file_id=libfile_5b58f6e30c8c8191827b5dcbb95960ac&account_id=personal)
+
+Inventario SHA-256 de originales:
+
+```
+download(20261221-040421).svg | 74effe85f0aa0b5a4719ee7320cddc0f6b7e324b49006f22ac520fd4e2650730
+download(20261221-040426).svg | ce98c325ca085bb814a69636798c5b92e8af036c066cfe431d6a715ae6649bfa
+download(20261221-040440).svg | 4b44bfa2464e2d00e284299a310d352a845e596a27671b25d4e3af933f1ed9b1
+download(20261221-040453).svg | 413e77093ca4776b0ea5fab1e7cd7d8a86b6e2c2679f38047b991f1fe2e20268
+download(20261221-040500).svg | 489036a104ae68410ed4fc3e7e8daf8e5216d6f75bf026051f764bc9b5c36fb0
+download(20261221-040513).svg | fa1153c9afdfdc133a54c4edf6bba016dfd53449084553ab85e9cacf9f736fb4
+download(20261221-040525).svg | 50f878d94dc6fb99d283cacbad6387274510215682af8bc1f427ff775ff52c09
+download(20261221-040538).svg | f5ddc1b4a7e4304e82d0874a466d46372a16d6b380f63c3da58ebeb412ba7b36
+download(20261221-040614).svg | 870b879b02cfcd7fd5af6a89445034e9a0e92abad6b2804a8776918620c62532
+download(20261221-040625).svg | 5e2a52e301a004410e57ca9f20f5f34de3dbeba90777b079656d9198bb0e2ffd
+download(20261221-040639).svg | 9b09740ce2447b766b9fc20d3c745c8867829848f7dc605e1f87eb096cef65d4
+download(20261221-040648).svg | 069a7614c00c593f8baf3e046f23fb6cb9937209f85eeeb8e3b28259e4abb1d5
+download(20261221-040654).svg | 4bccf1864c137f55e536d6224c84f9d3389068c0494e7e8efb933267c91dd152
+download(20261221-040701).svg | f2415e93a9fa573037ba79f90c2647807e9bea6d8cdf5b123ad613fc52429348
+download(20261221-040708).svg | 3d3fb0292241e9e651cf8db9bc73f164321fe257627eab75469b209cde920d55
+download(20261221-040718).svg | 363d2aaebb3ab84d7aec7268bf5eb365891ccdbb812534358189898f4baea94a
+download(20261221-040729).svg | 7048318ca6b6a6ebd2a979ca6d3a3a8c6a678d991c2991f86b2b6e2f9fbc6292
+download(20261221-040741).svg | 61d62bd380ffe77310e11268907a59975b711fdb2a664d6b9f2ed0a7e604028d
+download(20261221-040805).svg | 9b251def1a416fe93b5d8b384f0e618accb9ab7dd2f85f891def05dcfc9e2d42
+download(20261221-040856).svg | 67988647dd14d7d5677f9f45cd847a503624ca14d73547e1c0f28fbd24b4ab09
+```
+
+Hecho por CFB y GPT-6.
