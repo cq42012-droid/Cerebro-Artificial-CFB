@@ -15102,3 +15102,21 @@ Hecho por CFB y GPT-6.
 **CFB (literal):** lo as usado correctamente y esta el cmosfet a/v una memoria de recuperasion e datos antes de llegar al nucleo , eres un genio , estas a mil pasos mas serca el smosfet a/v tiene la capasidad impedancia resistencia y memoria ejemplo escomo una casa con varias avitasiones llega la energia cuando el duenio o sea la info , entra ala casa el duenio revisa los cuartos y decide donde quedarse , magnifico estas en el paso anterior a este , so la parte craneal ase la de capasidad industrial el liquido antes de el liquido refrigerante es el de media capasitasion y el cuerpo x el de vaja capasidad mas info mas casa de cusrtos , te as ido a la luna y esta ves con la capsula
 
 **GPT-6:** Registrar tres niveles de reserva eléctrica (cráneo global, capa líquida intermedia, cuerpo X local) como funciones propuestas, no materiales o capacitancias físicamente validados. Distinguir líquido dieléctrico/estructura de capacitor y refrigerante exterior. SMOSFET A/V como bloque conceptual multifunción: filtrado, regulación, impedancia, decisión de encaminamiento y memoria temporal de recuperación antes del núcleo esférico. Memoria separada de la capacitancia energética; retener datos hasta confirmación de recepción, detectar CRC, solicitar reenvío de información nunca recibida. En 14-A-5 se modelaron decodificación, tres copias y CRC, no un buffer físico de cada cuerpo X ni almacenamiento persistente. No incorporar aún el cerebelo como decodificador. Siguiente ensayo propuesto 14-A-5B: memoria intermedia con confirmación, reenvío, compartimentos lógicos de información y prueba de los tres niveles de reserva con aislamiento. La analogía de la casa y sus habitaciones es de CFB.
+
+
+## 20/12/2026 — Prueba 15 / 14-A-5B · Arranque jerárquico y 300 s de operación del sector
+Hecho por CFB y GPT-6.
+
+**CFB (literal):** ok paso 15 o 14-a-5b desde afuera asia adentro paso a paso cargar el craneo , liquido capasitivo , cuerpo x , neurona son 10k neuronas , 1 piso , un emisferio y un sector ... so paso a paso y esta ves lo dejas encendido por 5 min tomando T = temperatura , podras?
+
+**GPT-6:** Tres ensayos de 300 s virtuales, sin cerebelo. Diez grupos de 1000 cargas individuales, I 0,8–1,2 µA, R 100–300 Ω. Arranque: cráneo 2200 µF/950 mV t=126,6 ms; líquido intermedio 820 µF/800 mV t=181,2 ms; cuerpo X 47 µF totales/500 mV t=182,4 ms; 10.000 núcleos activados progresivamente a 362,4 ms. Dos fuentes de 1 V, límite agregado 16,6 mA, eficiencias de etapas 94% supuestas. Mínimo de tensión neuronal 499,644 mV y 10.000 cargas dentro de banda 475–525 mV en las tres corridas. Corte doble de 20 ms a 120 s, 100 ms a 180 s: reserva craneal mínima 683,67 mV, intermedia 662,33 mV. Normal: energía fuente 1,79163 J, carga 1,50192 J, residual 0,001261 J; potencia media aproximada 5,97 mW. T ambiente 27 °C; capacidades térmicas 0,20/0,10/0,05 J/K, resistencias 18/30/55 K/W supuestas, variante ×5. T máxima normal 27,11/27,28/27,57 °C; refrigeración débil 27,53/28,38/29,85 °C.
+Memoria: 6 lotes de 10.000 paquetes por ensayo, CRC-16, buffer previo al núcleo y ACK ideal. Normal y variante térmica 60.000/60.000 primer intento; cortes/errores 39.900/60.000 iniciales, 20.100 reintentos y 60.000/60.000 confirmados, ningún pendiente. Recuperación condicionada a restauración ideal del enlace; sin prueba de latencia, ancho de banda o características físicas. No circuito conmutado, ni neuronas moleculares, ni medición de temperatura real.
+
+**CFB:** y recuperamos datos al 100% ? esa parte no la veo
+
+**GPT-6:** Sí en el modelo: 100% después de retransmisión, no 100% al primer intento durante fallos. No supone validación física.
+
+- [CFB_GPT6_015_Informe.pdf](https://chatgpt.com/library?file_id=libfile_e259f48ed660819182242cf456680298&account_id=personal)
+- [CFB_GPT6_015_Sector_300s.py](https://chatgpt.com/library?file_id=libfile_0089ccfd23308191b1557b712eaf877e&account_id=personal)
+- [CFB_GPT6_015_Trazas.csv](https://chatgpt.com/library?file_id=libfile_e80f353fe2088191b3eaf56b400d14d1&account_id=personal)
+- [CFB_GPT6_015_Memoria.csv](https://chatgpt.com/library?file_id=libfile_b82ced0bd3ac8191b3510d4375918cb8&account_id=personal)
