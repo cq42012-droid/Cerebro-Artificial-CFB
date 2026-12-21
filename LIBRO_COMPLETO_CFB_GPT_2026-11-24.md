@@ -15125,3 +15125,17 @@ Memoria: 6 lotes de 10.000 paquetes por ensayo, CRC-16, buffer previo al núcleo
 **CFB (literal):** ok guarda todo lo echo asta aqui
 
 Cierre y respaldo al 20/12/2026: volumen 03 actualizado a 43 páginas (versión 12), conservadas las 39 anteriores y añadidos el registro de conversación, diagramas reconstruidos y el informe de prueba 15. Los scripts y datos de la prueba 15 permanecen guardados por separado. [CFB_GPT6_Chat_Acumulado_Volumen_03_001.pdf](https://chatgpt.com/library?file_id=libfile_5b58f6e30c8c8191827b5dcbb95960ac&account_id=personal). Registro adaptado a PDF; no transcripción de herramientas ni de avisos administrativos.
+
+
+## 20/12/2026 — Respaldo gráfico independiente y aclaración de geometría
+**CFB (literal):** ok ten en mente que el smosfet a/v ya tiene forma ya tiene avitasiones lo malo es aser eso en una esfera , pero no es lo principal ya que yo no vere como se arma por ahora el cuerpo x lo as diceniado en un cubo con una esfera dentro jajajaj , as puestos los diagramas dibujos y explicasiones en el pdf y en el libro maestro ? no quiero perder los disenios como la ultima ves
+
+**GPT-6:** conservar cuerpo X cúbico con núcleo esférico como geometría de referencia macroscopica, y las ocho habitaciones funcionales del SMOSFET A/V. Trasladar dichos compartimentos a geometría esférica/molecular es un problema de fabricación futuro; no reemplazar el plano compacto original ni confundir estos esquemas funcionales con CAD validado. Verificado que las páginas 40–41 del volumen 3 (43 páginas, v12) contienen los dos diagramas y explicaciones. Se añaden aquí versiones vectoriales reconstruidas de los mismos diagramas, independientes del PDF:
+
+### Tres niveles de reserva capacitiva
+![Tres niveles de reserva capacitiva](CFB_GPT6_Tres_Niveles_Capacitivos.svg)
+
+### Cuerpo X y habitaciones funcionales del SMOSFET A/V
+![Cuerpo X y habitaciones funcionales del SMOSFET A/V](CFB_GPT6_SMOSFET_AV_Habitaciones.svg)
+
+Los tres planos históricos siguen referenciados sin modificación: [01](https://chatgpt.com/library?file_id=libfile_06973dcec8b08191b03c5b45e3ee7aaf&account_id=personal), [02](https://chatgpt.com/library?file_id=libfile_04198e82a2908191af39b4084f6a0c86&account_id=personal), [03 compacto](https://chatgpt.com/library?file_id=libfile_ef724b6eca6c8191bd32b73e730c7ecb&account_id=personal). [PDF acumulativo volumen 3](https://chatgpt.com/library?file_id=libfile_5b58f6e30c8c8191827b5dcbb95960ac&account_id=personal). Hecho por CFB y GPT-6.
