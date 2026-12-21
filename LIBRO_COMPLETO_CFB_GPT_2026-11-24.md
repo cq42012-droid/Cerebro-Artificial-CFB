@@ -15120,3 +15120,8 @@ Memoria: 6 lotes de 10.000 paquetes por ensayo, CRC-16, buffer previo al núcleo
 - [CFB_GPT6_015_Sector_300s.py](https://chatgpt.com/library?file_id=libfile_0089ccfd23308191b1557b712eaf877e&account_id=personal)
 - [CFB_GPT6_015_Trazas.csv](https://chatgpt.com/library?file_id=libfile_e80f353fe2088191b3eaf56b400d14d1&account_id=personal)
 - [CFB_GPT6_015_Memoria.csv](https://chatgpt.com/library?file_id=libfile_b82ced0bd3ac8191b3510d4375918cb8&account_id=personal)
+
+
+**CFB (literal):** ok guarda todo lo echo asta aqui
+
+Cierre y respaldo al 20/12/2026: volumen 03 actualizado a 43 páginas (versión 12), conservadas las 39 anteriores y añadidos el registro de conversación, diagramas reconstruidos y el informe de prueba 15. Los scripts y datos de la prueba 15 permanecen guardados por separado. [CFB_GPT6_Chat_Acumulado_Volumen_03_001.pdf](https://chatgpt.com/library?file_id=libfile_5b58f6e30c8c8191827b5dcbb95960ac&account_id=personal). Registro adaptado a PDF; no transcripción de herramientas ni de avisos administrativos.
