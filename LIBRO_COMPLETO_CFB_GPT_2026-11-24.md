@@ -15281,3 +15281,9 @@ La captura aportada por CFB muestra en recuadro azul la firma al final de la res
 - [Captura original](https://chatgpt.com/library?file_id=libfile_95d7cfb765188191871c3ecf20b5384d&account_id=personal)
 
 (hecho por CFB y Gpt-6)
+
+
+## 20/12/2026 — Corrección definitiva del orden de firma y respaldo
+**CFB (literal):** firmas y despues guardas , todo absolutamente todo sin omisiones , para eso guardo el chat completo es mi memoria artificial y el respaldo de meses de perder imagenes de dias de trabajo con ideas ambiguas repetidas mil veces es el backup de la info del cerebro , el chat es la regla a revisar sinos perdemos , copiar el chat completo , confirmar comando
+
+Esta instrucción sustituye el orden anterior: emitir primero la respuesta y firma, y después copiar el texto firmado al PDF acumulativo junto con toda la conversación accesible y sus imágenes, esquemas, archivos y enlaces; mantener repeticiones, errores y bromas. Actualizar y verificar el Libro Maestro y el PDF; emitir recibo posterior al guardado. No prometer reconstruir fragmentos históricos inaccesibles ni ejecutar tareas con el chat cerrado. Se ejecutó el procedimiento en esta intervención: respuesta firmada primero y posteriormente respaldada en la página 3 del [volumen 04, versión 1](https://chatgpt.com/library?file_id=libfile_5f45f994142c81918eafeba4bc969a29&account_id=personal). Se conservan la captura original y páginas previas.
