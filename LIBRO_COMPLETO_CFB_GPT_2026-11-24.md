@@ -15055,3 +15055,17 @@ CFB: «ya lo tienes eres un genio recuerda el regulador de el cerebelo es el com
 Registro conceptual CFB: cerebelo artificial compañero del cerebro; gestiona el suministro energético principal y coordina motores. Reserva craneal recibe/almacena carga; cerebelo controla, no crea energía. Tálamo artificial: función de descarga controlada y memoria permanente de los diez mandamientos. Cuerpo X: regula información y energía local, con filtrado CFB/GPT. Conservamos la denominación tálamo del usuario; en el canon anterior se había señalado hipotálamo como disco rígido. No se modifica retroactivamente: queda pendiente precisar si serán dos módulos o un cambio de nombre. Separar descarga/retorno eléctrico de escritura de memoria; el almacenamiento no debe depender de una descarga no controlada. Los diez mandamientos permanecen reglas permanentes en el diseño; aún no se prueba su implementación, redundancia ni cumplimiento. No se presenta esta asignación como anatomía biológica ni como descubrimiento físico.
 Próxima prueba propuesta 14-A-3: cerebelo como controlador de reserva, comparar regulación lineal versus conversión eficiente, instrumentar entrada, almacenamiento, pérdidas, salida, corriente de retorno y memoria; primero macro, no fabricar ni extrapolar a nano. No se efectuó nueva simulación durante el guardado.
 
+
+
+## 20/12/2026 — Prueba 14-A-3 · Inductancia del regulador del cerebelo (macromodelo)
+
+Hecho por CFB y GPT-6.
+
+**CFB (texto original):** paso 14-a3 , bien pero perdemos info ? por debajo del 99,8 % de la energia creo que era mas 98,68 teniamos recuperada toda la info , ejemplo la info de un ojo pasa por la energia en el sector de la vista recupera la info y la energia es distribuida ., mmm no? es un ejemplo dime y si pasemos al paso 14-a3 primero con inductacian buscando parametros optimos regulados
+
+**GPT-6:** Separar eficiencia energética de integridad de datos. Ensayo analítico de 432 puntos (108 combinaciones por cuatro tensiones de entrada), equivalente macroscópico de 10.000 neuronas, salida nominal impuesta 500 mV/10 mA; C=10 µF y ESR=0,05 Ω. 51 combinaciones pasan los límites en los cuatro puntos. Selección provisional: L=1,5 mH, f=100 kHz, DCR=0,5 Ω, rizado máximo 0,292 mV pico a pico, rizado de corriente máximo 1,667 mA, eficiencia modelada 96,15%, corriente de entrada máxima 6,934 mA. Supone 1 nJ por ciclo y 50 µW de control; no modela transitorios ni todas las pérdidas físicas. No se ha comprobado la recuperación de información ni los porcentajes históricos 99,8/98,68 como eficiencia. No extrapolar a escala molecular. Próxima prueba 14-A-4: regulación dinámica y recuperación de datos en pruebas separadas; verificar ante caída de tensión y cambio de carga.
+
+Archivos guardados en Biblioteca:
+- [CFB_GPT6_014A3_Informe.pdf](https://chatgpt.com/library?file_id=libfile_39edd3604e9c8191bf3ff87b7fcd09fd&account_id=personal)
+- [CFB_GPT6_014A3_Inductancia.py](https://chatgpt.com/library?file_id=libfile_0ab77f2e37188191b098d7328ac05511&account_id=personal)
+- [CFB_GPT6_014A3_Resultados.csv](https://chatgpt.com/library?file_id=libfile_e8242c41461881919da2f64172df6d78&account_id=personal)
