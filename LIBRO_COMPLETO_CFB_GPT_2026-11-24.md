@@ -15256,3 +15256,11 @@ download(20261221-042237).svg | c7fa3a4258252563f46c9b01a16ec086e8d6f5dcd8879611
 ```
 
 Hecho por CFB y GPT-6.
+
+
+## Protocolo permanente de cierre de sesión — 20/12/2026
+**CFB (literal):** no resumenes no corte , todo el chat completo lo guardas , ok ? confirmar comando
+
+**CFB (literal):** guardar el chat despues de cada pausa , guardar en el libro maestro , despues de cada pausa , confirmar comando y explicar la idea
+
+Regla de trabajo: cuando CFB indique una pausa o cierre, antes de dar por terminada la sesión, guardar en el PDF acumulativo el tramo accesible de conversación completo y cronológico, sin resúmenes, cortes ni correcciones; conservar fórmulas, errores, pruebas, chistes, gráficos y originales. Actualizar el Libro Maestro con el avance científico, estado, referencias y punto de reanudación, manteniendo respaldos previos. Comprobar las escrituras y enlaces y comunicar qué quedó guardado y qué falta. Si una parte del chat no está accesible, identificar la laguna sin inventar contenido. No se presupone acceso automático a pausas silenciosas ni al historial completo; el cierre se ejecutará cuando el usuario indique la pausa o solicite guardar. Hecho por CFB y GPT-6.
