@@ -1,0 +1,21 @@
+﻿semilla,orden,ambiente,fila,columna,votos,segunda,accion,objetivo,correcta
+1701,limpiar el departamento,Dormitorio 2,9,7,4,5,seguir,limpiar,0
+1705,limpiar el departamento,Dormitorio 2,9,7,4,6,revisar,limpiar,0
+1705,limpiar el departamento,Baño 2,9,3,6,4,revisar,seguir,0
+1709,limpiar el departamento,Baño 2,7,5,4,6,revisar,seguir,0
+1714,limpiar el departamento,Dormitorio 2,9,3,6,4,revisar,limpiar,0
+1718,limpiar el departamento,Cocina pequeña,3,5,5,5,revisar,seguir,0
+1722,limpiar el departamento,Dormitorio 2,9,7,4,5,seguir,limpiar,0
+1730,limpiar el departamento,Dormitorio 2,9,7,4,6,revisar,limpiar,0
+1732,limpiar el departamento,Dormitorio 2,9,7,4,6,revisar,limpiar,0
+1738,limpiar el departamento,Dormitorio 2,9,7,4,6,revisar,limpiar,0
+1745,limpiar el departamento,Baño 2,9,3,6,4,revisar,seguir,0
+1746,limpiar el departamento,Baño 2,9,3,6,4,revisar,seguir,0
+1748,limpiar el departamento,Sala,2,10,5,5,revisar,seguir,0
+1750,limpiar el departamento,Dormitorio 2,9,7,4,6,revisar,limpiar,0
+1773,limpiar el departamento,Dormitorio 2,9,7,4,6,revisar,limpiar,0
+1780,limpiar el departamento,Dormitorio 2,9,7,4,6,revisar,limpiar,0
+1792,limpiar el departamento,Baño 2,9,3,6,4,revisar,seguir,0
+1793,limpiar el departamento,Dormitorio 2,9,7,4,6,revisar,limpiar,0
+1795,limpiar el departamento,Sala,2,10,5,5,revisar,seguir,0
+1796,limpiar el departamento,Baño 2,9,3,6,4,revisar,seguir,0

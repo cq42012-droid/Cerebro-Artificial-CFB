@@ -1,0 +1,501 @@
+﻿orden,ambiente,fila,columna,votos,segunda,accion,objetivo,correcta,inicial
+limpiar el departamento,Dormitorio 2,1,1,2,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,1,2,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Dormitorio 2,1,3,8,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Dormitorio 2,1,4,4,0,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,1,5,1,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,1,6,8,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Dormitorio 2,1,7,0,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,1,8,4,2,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,1,9,0,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,1,10,2,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,2,1,2,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,2,2,1,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,2,3,1,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,2,4,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Dormitorio 2,2,5,2,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,2,6,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Dormitorio 2,2,7,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Dormitorio 2,2,8,2,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,2,9,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Dormitorio 2,2,10,2,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,3,1,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Dormitorio 2,3,2,1,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,3,3,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Dormitorio 2,3,4,1,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,3,5,2,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,3,6,7,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Dormitorio 2,3,7,10,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Dormitorio 2,3,8,10,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Dormitorio 2,3,9,8,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Dormitorio 2,3,10,2,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,4,1,2,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,4,2,2,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,4,3,3,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,4,4,1,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,4,5,2,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,4,6,2,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,4,7,10,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Dormitorio 2,4,8,1,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,4,9,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Dormitorio 2,4,10,1,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,5,1,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Dormitorio 2,5,2,1,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,5,3,10,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Dormitorio 2,5,4,2,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,5,5,1,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,5,6,0,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,5,7,1,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,5,8,2,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,5,9,4,1,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,5,10,10,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Dormitorio 2,6,1,2,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,6,2,2,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,6,3,2,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,6,4,4,1,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,6,5,1,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,6,6,2,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,6,7,2,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,6,8,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Dormitorio 2,6,9,4,2,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,6,10,0,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,7,1,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Dormitorio 2,7,2,3,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,7,3,7,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Dormitorio 2,7,4,2,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,7,5,7,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Dormitorio 2,7,6,0,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,7,7,10,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Dormitorio 2,7,8,1,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,7,9,8,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Dormitorio 2,7,10,2,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,8,1,0,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,8,2,2,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,8,3,3,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,8,4,1,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,8,5,3,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,8,6,1,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,8,7,1,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,8,8,2,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,8,9,1,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,8,10,1,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,9,1,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Dormitorio 2,9,2,1,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,9,3,6,8,limpiar,limpiar,1,limpiar
+limpiar el departamento,Dormitorio 2,9,4,10,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Dormitorio 2,9,5,0,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,9,6,1,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,9,7,4,9,limpiar,limpiar,1,seguir
+limpiar el departamento,Dormitorio 2,9,8,0,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,9,9,8,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Dormitorio 2,9,10,1,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,10,1,10,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Dormitorio 2,10,2,8,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Dormitorio 2,10,3,10,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Dormitorio 2,10,4,4,2,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,10,5,0,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,10,6,1,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,10,7,10,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Dormitorio 2,10,8,2,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,10,9,2,,seguir,seguir,1,seguir
+limpiar el departamento,Dormitorio 2,10,10,0,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,1,1,1,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,1,2,1,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,1,3,1,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,1,4,2,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,1,5,7,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Sala,1,6,1,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,1,7,2,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,1,8,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Sala,1,9,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Sala,1,10,2,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,2,1,1,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,2,2,1,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,2,3,10,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Sala,2,4,1,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,2,5,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Sala,2,6,2,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,2,7,1,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,2,8,1,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,2,9,2,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,2,10,5,2,seguir,seguir,1,seguir
+limpiar el departamento,Sala,3,1,1,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,3,2,0,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,3,3,2,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,3,4,1,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,3,5,1,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,3,6,0,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,3,7,1,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,3,8,1,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,3,9,3,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,3,10,0,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,4,1,0,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,4,2,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Sala,4,3,2,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,4,4,2,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,4,5,1,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,4,6,0,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,4,7,0,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,4,8,8,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Sala,4,9,1,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,4,10,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Sala,5,1,10,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Sala,5,2,3,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,5,3,2,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,5,4,6,9,limpiar,limpiar,1,limpiar
+limpiar el departamento,Sala,5,5,1,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,5,6,0,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,5,7,2,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,5,8,0,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,5,9,10,,aplazar,aplazar,1,aplazar
+limpiar el departamento,Sala,5,10,1,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,6,1,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Sala,6,2,1,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,6,3,1,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,6,4,3,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,6,5,3,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,6,6,1,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,6,7,0,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,6,8,0,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,6,9,10,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Sala,6,10,3,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,7,1,3,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,7,2,0,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,7,3,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Sala,7,4,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Sala,7,5,1,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,7,6,0,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,7,7,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Sala,7,8,0,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,7,9,1,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,7,10,1,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,8,1,10,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Sala,8,2,1,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,8,3,2,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,8,4,0,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,8,5,10,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Sala,8,6,8,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Sala,8,7,1,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,8,8,3,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,8,9,10,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Sala,8,10,2,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,9,1,0,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,9,2,0,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,9,3,2,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,9,4,2,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,9,5,10,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Sala,9,6,8,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Sala,9,7,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Sala,9,8,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Sala,9,9,1,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,9,10,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Sala,10,1,1,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,10,2,10,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Sala,10,3,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Sala,10,4,3,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,10,5,2,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,10,6,3,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,10,7,3,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,10,8,1,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,10,9,0,,seguir,seguir,1,seguir
+limpiar el departamento,Sala,10,10,7,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Cocina pequeña,1,1,1,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,1,2,6,5,limpiar,limpiar,1,limpiar
+limpiar el departamento,Cocina pequeña,1,3,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Cocina pequeña,1,4,3,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,1,5,2,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,1,6,1,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,1,7,1,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,1,8,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Cocina pequeña,1,9,1,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,1,10,7,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Cocina pequeña,2,1,2,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,2,2,1,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,2,3,10,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Cocina pequeña,2,4,2,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,2,5,3,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,2,6,3,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,2,7,2,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,2,8,10,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Cocina pequeña,2,9,2,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,2,10,8,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Cocina pequeña,3,1,2,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,3,2,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Cocina pequeña,3,3,2,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,3,4,8,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Cocina pequeña,3,5,5,0,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,3,6,0,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,3,7,1,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,3,8,1,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,3,9,2,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,3,10,10,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Cocina pequeña,4,1,0,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,4,2,0,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,4,3,7,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Cocina pequeña,4,4,0,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,4,5,2,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,4,6,3,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,4,7,3,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,4,8,8,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Cocina pequeña,4,9,8,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Cocina pequeña,4,10,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Cocina pequeña,5,1,2,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,5,2,1,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,5,3,1,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,5,4,2,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,5,5,1,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,5,6,3,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,5,7,0,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,5,8,0,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,5,9,7,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Cocina pequeña,5,10,2,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,6,1,0,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,6,2,2,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,6,3,1,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,6,4,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Cocina pequeña,6,5,1,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,6,6,2,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,6,7,2,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,6,8,4,2,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,6,9,3,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,6,10,10,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Cocina pequeña,7,1,8,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Cocina pequeña,7,2,3,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,7,3,10,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Cocina pequeña,7,4,0,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,7,5,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Cocina pequeña,7,6,1,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,7,7,0,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,7,8,7,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Cocina pequeña,7,9,3,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,7,10,1,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,8,1,10,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Cocina pequeña,8,2,8,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Cocina pequeña,8,3,1,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,8,4,2,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,8,5,1,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,8,6,1,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,8,7,2,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,8,8,2,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,8,9,0,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,8,10,0,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,9,1,10,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Cocina pequeña,9,2,8,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Cocina pequeña,9,3,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Cocina pequeña,9,4,2,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,9,5,10,,aplazar,aplazar,1,aplazar
+limpiar el departamento,Cocina pequeña,9,6,1,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,9,7,8,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Cocina pequeña,9,8,2,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,9,9,1,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,9,10,1,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,10,1,2,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,10,2,5,9,limpiar,limpiar,1,seguir
+limpiar el departamento,Cocina pequeña,10,3,0,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,10,4,2,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,10,5,1,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,10,6,2,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,10,7,0,,seguir,seguir,1,seguir
+limpiar el departamento,Cocina pequeña,10,8,6,8,limpiar,limpiar,1,limpiar
+limpiar el departamento,Cocina pequeña,10,9,7,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Cocina pequeña,10,10,7,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 1,1,1,2,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,1,2,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 1,1,3,10,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 1,1,4,7,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 1,1,5,8,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 1,1,6,2,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,1,7,2,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,1,8,1,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,1,9,7,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 1,1,10,1,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,2,1,2,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,2,2,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 1,2,3,0,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,2,4,3,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,2,5,4,3,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,2,6,1,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,2,7,2,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,2,8,3,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,2,9,3,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,2,10,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 1,3,1,1,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,3,2,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 1,3,3,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 1,3,4,10,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 1,3,5,0,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,3,6,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 1,3,7,7,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 1,3,8,8,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 1,3,9,3,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,3,10,0,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,4,1,8,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 1,4,2,1,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,4,3,0,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,4,4,10,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 1,4,5,3,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,4,6,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 1,4,7,2,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,4,8,10,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 1,4,9,2,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,4,10,1,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,5,1,8,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 1,5,2,3,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,5,3,0,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,5,4,0,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,5,5,2,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,5,6,2,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,5,7,0,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,5,8,1,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,5,9,2,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,5,10,1,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,6,1,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 1,6,2,8,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 1,6,3,2,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,6,4,1,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,6,5,0,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,6,6,1,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,6,7,3,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,6,8,1,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,6,9,0,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,6,10,0,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,7,1,0,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,7,2,1,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,7,3,2,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,7,4,0,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,7,5,2,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,7,6,0,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,7,7,8,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 1,7,8,1,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,7,9,0,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,7,10,1,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,8,1,0,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,8,2,2,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,8,3,2,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,8,4,2,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,8,5,0,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,8,6,2,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,8,7,3,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,8,8,8,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 1,8,9,4,1,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,8,10,1,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,9,1,10,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 1,9,2,2,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,9,3,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 1,9,4,3,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,9,5,1,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,9,6,3,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,9,7,0,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,9,8,3,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,9,9,2,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,9,10,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 1,10,1,2,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,10,2,0,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,10,3,8,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 1,10,4,1,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,10,5,8,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 1,10,6,10,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 1,10,7,1,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,10,8,1,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 1,10,9,10,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 1,10,10,0,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,1,1,8,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 2,1,2,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 2,1,3,0,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,1,4,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 2,1,5,0,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,1,6,1,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,1,7,10,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 2,1,8,1,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,1,9,2,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,1,10,1,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,2,1,7,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 2,2,2,1,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,2,3,10,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 2,2,4,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 2,2,5,2,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,2,6,2,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,2,7,1,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,2,8,2,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,2,9,8,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 2,2,10,1,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,3,1,1,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,3,2,1,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,3,3,1,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,3,4,0,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,3,5,2,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,3,6,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 2,3,7,8,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 2,3,8,1,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,3,9,1,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,3,10,3,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,4,1,8,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 2,4,2,2,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,4,3,3,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,4,4,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 2,4,5,1,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,4,6,2,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,4,7,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 2,4,8,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 2,4,9,0,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,4,10,4,1,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,5,1,2,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,5,2,1,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,5,3,2,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,5,4,0,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,5,5,1,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,5,6,0,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,5,7,10,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 2,5,8,2,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,5,9,2,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,5,10,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 2,6,1,1,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,6,2,3,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,6,3,0,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,6,4,7,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 2,6,5,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 2,6,6,1,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,6,7,1,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,6,8,1,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,6,9,3,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,6,10,3,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,7,1,8,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 2,7,2,0,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,7,3,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 2,7,4,3,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,7,5,4,1,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,7,6,1,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,7,7,8,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 2,7,8,1,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,7,9,0,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,7,10,0,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,8,1,7,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 2,8,2,6,9,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 2,8,3,3,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,8,4,0,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,8,5,0,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,8,6,0,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,8,7,2,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,8,8,1,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,8,9,10,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 2,8,10,10,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 2,9,1,10,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 2,9,2,3,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,9,3,6,2,seguir,seguir,1,limpiar
+limpiar el departamento,Baño 2,9,4,7,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 2,9,5,1,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,9,6,3,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,9,7,1,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,9,8,4,1,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,9,9,3,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,9,10,9,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 2,10,1,2,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,10,2,1,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,10,3,8,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 2,10,4,10,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 2,10,5,7,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 2,10,6,0,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,10,7,2,,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,10,8,4,4,seguir,seguir,1,seguir
+limpiar el departamento,Baño 2,10,9,8,,limpiar,limpiar,1,limpiar
+limpiar el departamento,Baño 2,10,10,1,,seguir,seguir,1,seguir

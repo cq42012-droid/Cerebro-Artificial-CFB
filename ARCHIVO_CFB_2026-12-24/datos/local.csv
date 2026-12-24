@@ -1,0 +1,1801 @@
+﻿orden_en_curso,pasada,etapa,ambiente,ruta,fila,columna,grupo_P1,neurona_P2,votos,obstaculo,detectado,accion,sucia_antes,sucia_despues,fila_lista
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,1,1,1,K1N1G1S1P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,1,2,2,K1N2G1S1P2EI,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,1,3,3,K1N3G1S1P2EI,8,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,1,4,4,K1N4G1S1P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,1,5,5,K1N5G1S1P2EI,8,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,1,6,6,K1N6G1S1P2EI,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,1,7,7,K1N7G1S1P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,1,8,8,K1N8G1S1P2EI,7,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,1,9,9,K1N9G1S1P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,1,10,10,K1N10G1S1P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,2,1,11,K1N1G2S1P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,2,2,12,K1N2G2S1P2EI,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,2,3,13,K1N3G2S1P2EI,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,2,4,14,K1N4G2S1P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,2,5,15,K1N5G2S1P2EI,8,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,2,6,16,K1N6G2S1P2EI,4,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,2,7,17,K1N7G2S1P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,2,8,18,K1N8G2S1P2EI,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,2,9,19,K1N9G2S1P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,2,10,20,K1N10G2S1P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,3,1,21,K1N1G3S1P2EI,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,3,2,22,K1N2G3S1P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,3,3,23,K1N3G3S1P2EI,8,1,1,Bloqueada,1,1,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,3,4,24,K1N4G3S1P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,3,5,25,K1N5G3S1P2EI,8,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,3,6,26,K1N6G3S1P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,3,7,27,K1N7G3S1P2EI,5,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,3,8,28,K1N8G3S1P2EI,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,3,9,29,K1N9G3S1P2EI,8,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,3,10,30,K1N10G3S1P2EI,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,4,1,31,K1N1G4S1P2EI,8,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,4,2,32,K1N2G4S1P2EI,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,4,3,33,K1N3G4S1P2EI,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,4,4,34,K1N4G4S1P2EI,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,4,5,35,K1N5G4S1P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,4,6,36,K1N6G4S1P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,4,7,37,K1N7G4S1P2EI,7,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,4,8,38,K1N8G4S1P2EI,8,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,4,9,39,K1N9G4S1P2EI,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,4,10,40,K1N10G4S1P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,5,1,41,K1N1G5S1P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,5,2,42,K1N2G5S1P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,5,3,43,K1N3G5S1P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,5,4,44,K1N4G5S1P2EI,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,5,5,45,K1N5G5S1P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,5,6,46,K1N6G5S1P2EI,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,5,7,47,K1N7G5S1P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,5,8,48,K1N8G5S1P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,5,9,49,K1N9G5S1P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,5,10,50,K1N10G5S1P2EI,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,6,1,51,K1N1G6S1P2EI,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,6,2,52,K1N2G6S1P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,6,3,53,K1N3G6S1P2EI,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,6,4,54,K1N4G6S1P2EI,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,6,5,55,K1N5G6S1P2EI,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,6,6,56,K1N6G6S1P2EI,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,6,7,57,K1N7G6S1P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,6,8,58,K1N8G6S1P2EI,8,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,6,9,59,K1N9G6S1P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,6,10,60,K1N10G6S1P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,7,1,61,K1N1G7S1P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,7,2,62,K1N2G7S1P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,7,3,63,K1N3G7S1P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,7,4,64,K1N4G7S1P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,7,5,65,K1N5G7S1P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,7,6,66,K1N6G7S1P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,7,7,67,K1N7G7S1P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,7,8,68,K1N8G7S1P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,7,9,69,K1N9G7S1P2EI,8,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,7,10,70,K1N10G7S1P2EI,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,8,1,71,K1N1G8S1P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,8,2,72,K1N2G8S1P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,8,3,73,K1N3G8S1P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,8,4,74,K1N4G8S1P2EI,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,8,5,75,K1N5G8S1P2EI,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,8,6,76,K1N6G8S1P2EI,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,8,7,77,K1N7G8S1P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,8,8,78,K1N8G8S1P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,8,9,79,K1N9G8S1P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,8,10,80,K1N10G8S1P2EI,7,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,9,1,81,K1N1G9S1P2EI,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,9,2,82,K1N2G9S1P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,9,3,83,K1N3G9S1P2EI,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,9,4,84,K1N4G9S1P2EI,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,9,5,85,K1N5G9S1P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,9,6,86,K1N6G9S1P2EI,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,9,7,87,K1N7G9S1P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,9,8,88,K1N8G9S1P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,9,9,89,K1N9G9S1P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,9,10,90,K1N10G9S1P2EI,7,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,10,1,91,K1N1G10S1P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,10,2,92,K1N2G10S1P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,10,3,93,K1N3G10S1P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,10,4,94,K1N4G10S1P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,10,5,95,K1N5G10S1P2EI,4,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,10,6,96,K1N6G10S1P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,10,7,97,K1N7G10S1P2EI,6,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,10,8,98,K1N8G10S1P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,10,9,99,K1N9G10S1P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 1,S1EI,10,10,100,K1N10G10S1P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,1,1,1,K1N1G1S2P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,1,2,2,K1N2G1S2P2EI,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,1,3,3,K1N3G1S2P2EI,8,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,1,4,4,K1N4G1S2P2EI,4,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,1,5,5,K1N5G1S2P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,1,6,6,K1N6G1S2P2EI,8,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,1,7,7,K1N7G1S2P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,1,8,8,K1N8G1S2P2EI,4,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,1,9,9,K1N9G1S2P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,1,10,10,K1N10G1S2P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,2,1,11,K1N1G2S2P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,2,2,12,K1N2G2S2P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,2,3,13,K1N3G2S2P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,2,4,14,K1N4G2S2P2EI,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,2,5,15,K1N5G2S2P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,2,6,16,K1N6G2S2P2EI,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,2,7,17,K1N7G2S2P2EI,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,2,8,18,K1N8G2S2P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,2,9,19,K1N9G2S2P2EI,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,2,10,20,K1N10G2S2P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,3,1,21,K1N1G3S2P2EI,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,3,2,22,K1N2G3S2P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,3,3,23,K1N3G3S2P2EI,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,3,4,24,K1N4G3S2P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,3,5,25,K1N5G3S2P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,3,6,26,K1N6G3S2P2EI,7,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,3,7,27,K1N7G3S2P2EI,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,3,8,28,K1N8G3S2P2EI,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,3,9,29,K1N9G3S2P2EI,8,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,3,10,30,K1N10G3S2P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,4,1,31,K1N1G4S2P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,4,2,32,K1N2G4S2P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,4,3,33,K1N3G4S2P2EI,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,4,4,34,K1N4G4S2P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,4,5,35,K1N5G4S2P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,4,6,36,K1N6G4S2P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,4,7,37,K1N7G4S2P2EI,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,4,8,38,K1N8G4S2P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,4,9,39,K1N9G4S2P2EI,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,4,10,40,K1N10G4S2P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,5,1,41,K1N1G5S2P2EI,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,5,2,42,K1N2G5S2P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,5,3,43,K1N3G5S2P2EI,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,5,4,44,K1N4G5S2P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,5,5,45,K1N5G5S2P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,5,6,46,K1N6G5S2P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,5,7,47,K1N7G5S2P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,5,8,48,K1N8G5S2P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,5,9,49,K1N9G5S2P2EI,4,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,5,10,50,K1N10G5S2P2EI,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,6,1,51,K1N1G6S2P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,6,2,52,K1N2G6S2P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,6,3,53,K1N3G6S2P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,6,4,54,K1N4G6S2P2EI,4,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,6,5,55,K1N5G6S2P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,6,6,56,K1N6G6S2P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,6,7,57,K1N7G6S2P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,6,8,58,K1N8G6S2P2EI,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,6,9,59,K1N9G6S2P2EI,4,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,6,10,60,K1N10G6S2P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,7,1,61,K1N1G7S2P2EI,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,7,2,62,K1N2G7S2P2EI,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,7,3,63,K1N3G7S2P2EI,7,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,7,4,64,K1N4G7S2P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,7,5,65,K1N5G7S2P2EI,7,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,7,6,66,K1N6G7S2P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,7,7,67,K1N7G7S2P2EI,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,7,8,68,K1N8G7S2P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,7,9,69,K1N9G7S2P2EI,8,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,7,10,70,K1N10G7S2P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,8,1,71,K1N1G8S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,8,2,72,K1N2G8S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,8,3,73,K1N3G8S2P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,8,4,74,K1N4G8S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,8,5,75,K1N5G8S2P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,8,6,76,K1N6G8S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,8,7,77,K1N7G8S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,8,8,78,K1N8G8S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,8,9,79,K1N9G8S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,8,10,80,K1N10G8S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,9,1,81,K1N1G9S2P2EI,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,9,2,82,K1N2G9S2P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,9,3,83,K1N3G9S2P2EI,6,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,9,4,84,K1N4G9S2P2EI,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,9,5,85,K1N5G9S2P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,9,6,86,K1N6G9S2P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,9,7,87,K1N7G9S2P2EI,4,0,0,Observar,1,1,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,9,8,88,K1N8G9S2P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,9,9,89,K1N9G9S2P2EI,8,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,9,10,90,K1N10G9S2P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,10,1,91,K1N1G10S2P2EI,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,10,2,92,K1N2G10S2P2EI,8,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,10,3,93,K1N3G10S2P2EI,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,10,4,94,K1N4G10S2P2EI,4,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,10,5,95,K1N5G10S2P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,10,6,96,K1N6G10S2P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,10,7,97,K1N7G10S2P2EI,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,10,8,98,K1N8G10S2P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,10,9,99,K1N9G10S2P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Dormitorio 2,S2EI,10,10,100,K1N10G10S2P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,1,1,1,K1N1G1S3P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,1,2,2,K1N2G1S3P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,1,3,3,K1N3G1S3P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,1,4,4,K1N4G1S3P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,1,5,5,K1N5G1S3P2EI,7,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,1,6,6,K1N6G1S3P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,1,7,7,K1N7G1S3P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,1,8,8,K1N8G1S3P2EI,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,1,9,9,K1N9G1S3P2EI,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,1,10,10,K1N10G1S3P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,2,1,11,K1N1G2S3P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,2,2,12,K1N2G2S3P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,2,3,13,K1N3G2S3P2EI,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,2,4,14,K1N4G2S3P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,2,5,15,K1N5G2S3P2EI,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,2,6,16,K1N6G2S3P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,2,7,17,K1N7G2S3P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,2,8,18,K1N8G2S3P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,2,9,19,K1N9G2S3P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,2,10,20,K1N10G2S3P2EI,5,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,3,1,21,K1N1G3S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,3,2,22,K1N2G3S3P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,3,3,23,K1N3G3S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,3,4,24,K1N4G3S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,3,5,25,K1N5G3S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,3,6,26,K1N6G3S3P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,3,7,27,K1N7G3S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,3,8,28,K1N8G3S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,3,9,29,K1N9G3S3P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,3,10,30,K1N10G3S3P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,4,1,31,K1N1G4S3P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,4,2,32,K1N2G4S3P2EI,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,4,3,33,K1N3G4S3P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,4,4,34,K1N4G4S3P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,4,5,35,K1N5G4S3P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,4,6,36,K1N6G4S3P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,4,7,37,K1N7G4S3P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,4,8,38,K1N8G4S3P2EI,8,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,4,9,39,K1N9G4S3P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,4,10,40,K1N10G4S3P2EI,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,5,1,41,K1N1G5S3P2EI,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,5,2,42,K1N2G5S3P2EI,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,5,3,43,K1N3G5S3P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,5,4,44,K1N4G5S3P2EI,6,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,5,5,45,K1N5G5S3P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,5,6,46,K1N6G5S3P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,5,7,47,K1N7G5S3P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,5,8,48,K1N8G5S3P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,5,9,49,K1N9G5S3P2EI,10,1,1,Bloqueada,1,1,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,5,10,50,K1N10G5S3P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,6,1,51,K1N1G6S3P2EI,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,6,2,52,K1N2G6S3P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,6,3,53,K1N3G6S3P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,6,4,54,K1N4G6S3P2EI,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,6,5,55,K1N5G6S3P2EI,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,6,6,56,K1N6G6S3P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,6,7,57,K1N7G6S3P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,6,8,58,K1N8G6S3P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,6,9,59,K1N9G6S3P2EI,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,6,10,60,K1N10G6S3P2EI,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,7,1,61,K1N1G7S3P2EI,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,7,2,62,K1N2G7S3P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,7,3,63,K1N3G7S3P2EI,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,7,4,64,K1N4G7S3P2EI,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,7,5,65,K1N5G7S3P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,7,6,66,K1N6G7S3P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,7,7,67,K1N7G7S3P2EI,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,7,8,68,K1N8G7S3P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,7,9,69,K1N9G7S3P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,7,10,70,K1N10G7S3P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,8,1,71,K1N1G8S3P2EI,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,8,2,72,K1N2G8S3P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,8,3,73,K1N3G8S3P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,8,4,74,K1N4G8S3P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,8,5,75,K1N5G8S3P2EI,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,8,6,76,K1N6G8S3P2EI,8,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,8,7,77,K1N7G8S3P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,8,8,78,K1N8G8S3P2EI,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,8,9,79,K1N9G8S3P2EI,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,8,10,80,K1N10G8S3P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,9,1,81,K1N1G9S3P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,9,2,82,K1N2G9S3P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,9,3,83,K1N3G9S3P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,9,4,84,K1N4G9S3P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,9,5,85,K1N5G9S3P2EI,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,9,6,86,K1N6G9S3P2EI,8,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,9,7,87,K1N7G9S3P2EI,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,9,8,88,K1N8G9S3P2EI,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,9,9,89,K1N9G9S3P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,9,10,90,K1N10G9S3P2EI,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,10,1,91,K1N1G10S3P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,10,2,92,K1N2G10S3P2EI,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,10,3,93,K1N3G10S3P2EI,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,10,4,94,K1N4G10S3P2EI,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,10,5,95,K1N5G10S3P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,10,6,96,K1N6G10S3P2EI,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,10,7,97,K1N7G10S3P2EI,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,10,8,98,K1N8G10S3P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,10,9,99,K1N9G10S3P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Sala,S3EI,10,10,100,K1N10G10S3P2EI,7,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,1,1,1,K1N1G1S1P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,1,2,2,K1N2G1S1P2ED,6,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,1,3,3,K1N3G1S1P2ED,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,1,4,4,K1N4G1S1P2ED,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,1,5,5,K1N5G1S1P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,1,6,6,K1N6G1S1P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,1,7,7,K1N7G1S1P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,1,8,8,K1N8G1S1P2ED,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,1,9,9,K1N9G1S1P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,1,10,10,K1N10G1S1P2ED,7,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,2,1,11,K1N1G2S1P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,2,2,12,K1N2G2S1P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,2,3,13,K1N3G2S1P2ED,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,2,4,14,K1N4G2S1P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,2,5,15,K1N5G2S1P2ED,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,2,6,16,K1N6G2S1P2ED,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,2,7,17,K1N7G2S1P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,2,8,18,K1N8G2S1P2ED,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,2,9,19,K1N9G2S1P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,2,10,20,K1N10G2S1P2ED,8,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,3,1,21,K1N1G3S1P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,3,2,22,K1N2G3S1P2ED,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,3,3,23,K1N3G3S1P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,3,4,24,K1N4G3S1P2ED,8,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,3,5,25,K1N5G3S1P2ED,5,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,3,6,26,K1N6G3S1P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,3,7,27,K1N7G3S1P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,3,8,28,K1N8G3S1P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,3,9,29,K1N9G3S1P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,3,10,30,K1N10G3S1P2ED,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,4,1,31,K1N1G4S1P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,4,2,32,K1N2G4S1P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,4,3,33,K1N3G4S1P2ED,7,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,4,4,34,K1N4G4S1P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,4,5,35,K1N5G4S1P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,4,6,36,K1N6G4S1P2ED,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,4,7,37,K1N7G4S1P2ED,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,4,8,38,K1N8G4S1P2ED,8,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,4,9,39,K1N9G4S1P2ED,8,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,4,10,40,K1N10G4S1P2ED,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,5,1,41,K1N1G5S1P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,5,2,42,K1N2G5S1P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,5,3,43,K1N3G5S1P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,5,4,44,K1N4G5S1P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,5,5,45,K1N5G5S1P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,5,6,46,K1N6G5S1P2ED,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,5,7,47,K1N7G5S1P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,5,8,48,K1N8G5S1P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,5,9,49,K1N9G5S1P2ED,7,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,5,10,50,K1N10G5S1P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,6,1,51,K1N1G6S1P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,6,2,52,K1N2G6S1P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,6,3,53,K1N3G6S1P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,6,4,54,K1N4G6S1P2ED,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,6,5,55,K1N5G6S1P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,6,6,56,K1N6G6S1P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,6,7,57,K1N7G6S1P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,6,8,58,K1N8G6S1P2ED,4,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,6,9,59,K1N9G6S1P2ED,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,6,10,60,K1N10G6S1P2ED,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,7,1,61,K1N1G7S1P2ED,8,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,7,2,62,K1N2G7S1P2ED,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,7,3,63,K1N3G7S1P2ED,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,7,4,64,K1N4G7S1P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,7,5,65,K1N5G7S1P2ED,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,7,6,66,K1N6G7S1P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,7,7,67,K1N7G7S1P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,7,8,68,K1N8G7S1P2ED,7,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,7,9,69,K1N9G7S1P2ED,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,7,10,70,K1N10G7S1P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,8,1,71,K1N1G8S1P2ED,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,8,2,72,K1N2G8S1P2ED,8,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,8,3,73,K1N3G8S1P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,8,4,74,K1N4G8S1P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,8,5,75,K1N5G8S1P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,8,6,76,K1N6G8S1P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,8,7,77,K1N7G8S1P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,8,8,78,K1N8G8S1P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,8,9,79,K1N9G8S1P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,8,10,80,K1N10G8S1P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,9,1,81,K1N1G9S1P2ED,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,9,2,82,K1N2G9S1P2ED,8,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,9,3,83,K1N3G9S1P2ED,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,9,4,84,K1N4G9S1P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,9,5,85,K1N5G9S1P2ED,10,1,1,Bloqueada,1,1,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,9,6,86,K1N6G9S1P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,9,7,87,K1N7G9S1P2ED,8,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,9,8,88,K1N8G9S1P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,9,9,89,K1N9G9S1P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,9,10,90,K1N10G9S1P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,10,1,91,K1N1G10S1P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,10,2,92,K1N2G10S1P2ED,5,0,0,Observar,1,1,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,10,3,93,K1N3G10S1P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,10,4,94,K1N4G10S1P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,10,5,95,K1N5G10S1P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,10,6,96,K1N6G10S1P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,10,7,97,K1N7G10S1P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,10,8,98,K1N8G10S1P2ED,6,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,10,9,99,K1N9G10S1P2ED,7,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Cocina pequeña,S1ED,10,10,100,K1N10G10S1P2ED,7,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,1,1,1,K1N1G1S2P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,1,2,2,K1N2G1S2P2ED,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,1,3,3,K1N3G1S2P2ED,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,1,4,4,K1N4G1S2P2ED,7,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,1,5,5,K1N5G1S2P2ED,8,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,1,6,6,K1N6G1S2P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,1,7,7,K1N7G1S2P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,1,8,8,K1N8G1S2P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,1,9,9,K1N9G1S2P2ED,7,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,1,10,10,K1N10G1S2P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,2,1,11,K1N1G2S2P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,2,2,12,K1N2G2S2P2ED,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,2,3,13,K1N3G2S2P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,2,4,14,K1N4G2S2P2ED,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,2,5,15,K1N5G2S2P2ED,4,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,2,6,16,K1N6G2S2P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,2,7,17,K1N7G2S2P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,2,8,18,K1N8G2S2P2ED,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,2,9,19,K1N9G2S2P2ED,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,2,10,20,K1N10G2S2P2ED,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,3,1,21,K1N1G3S2P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,3,2,22,K1N2G3S2P2ED,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,3,3,23,K1N3G3S2P2ED,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,3,4,24,K1N4G3S2P2ED,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,3,5,25,K1N5G3S2P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,3,6,26,K1N6G3S2P2ED,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,3,7,27,K1N7G3S2P2ED,7,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,3,8,28,K1N8G3S2P2ED,8,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,3,9,29,K1N9G3S2P2ED,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,3,10,30,K1N10G3S2P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,4,1,31,K1N1G4S2P2ED,8,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,4,2,32,K1N2G4S2P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,4,3,33,K1N3G4S2P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,4,4,34,K1N4G4S2P2ED,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,4,5,35,K1N5G4S2P2ED,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,4,6,36,K1N6G4S2P2ED,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,4,7,37,K1N7G4S2P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,4,8,38,K1N8G4S2P2ED,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,4,9,39,K1N9G4S2P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,4,10,40,K1N10G4S2P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,5,1,41,K1N1G5S2P2ED,8,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,5,2,42,K1N2G5S2P2ED,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,5,3,43,K1N3G5S2P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,5,4,44,K1N4G5S2P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,5,5,45,K1N5G5S2P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,5,6,46,K1N6G5S2P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,5,7,47,K1N7G5S2P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,5,8,48,K1N8G5S2P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,5,9,49,K1N9G5S2P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,5,10,50,K1N10G5S2P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,6,1,51,K1N1G6S2P2ED,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,6,2,52,K1N2G6S2P2ED,8,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,6,3,53,K1N3G6S2P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,6,4,54,K1N4G6S2P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,6,5,55,K1N5G6S2P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,6,6,56,K1N6G6S2P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,6,7,57,K1N7G6S2P2ED,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,6,8,58,K1N8G6S2P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,6,9,59,K1N9G6S2P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,6,10,60,K1N10G6S2P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,7,1,61,K1N1G7S2P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,7,2,62,K1N2G7S2P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,7,3,63,K1N3G7S2P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,7,4,64,K1N4G7S2P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,7,5,65,K1N5G7S2P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,7,6,66,K1N6G7S2P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,7,7,67,K1N7G7S2P2ED,8,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,7,8,68,K1N8G7S2P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,7,9,69,K1N9G7S2P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,7,10,70,K1N10G7S2P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,8,1,71,K1N1G8S2P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,8,2,72,K1N2G8S2P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,8,3,73,K1N3G8S2P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,8,4,74,K1N4G8S2P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,8,5,75,K1N5G8S2P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,8,6,76,K1N6G8S2P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,8,7,77,K1N7G8S2P2ED,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,8,8,78,K1N8G8S2P2ED,8,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,8,9,79,K1N9G8S2P2ED,4,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,8,10,80,K1N10G8S2P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,9,1,81,K1N1G9S2P2ED,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,9,2,82,K1N2G9S2P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,9,3,83,K1N3G9S2P2ED,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,9,4,84,K1N4G9S2P2ED,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,9,5,85,K1N5G9S2P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,9,6,86,K1N6G9S2P2ED,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,9,7,87,K1N7G9S2P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,9,8,88,K1N8G9S2P2ED,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,9,9,89,K1N9G9S2P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,9,10,90,K1N10G9S2P2ED,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,10,1,91,K1N1G10S2P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,10,2,92,K1N2G10S2P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,10,3,93,K1N3G10S2P2ED,8,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,10,4,94,K1N4G10S2P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,10,5,95,K1N5G10S2P2ED,8,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,10,6,96,K1N6G10S2P2ED,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,10,7,97,K1N7G10S2P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,10,8,98,K1N8G10S2P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,10,9,99,K1N9G10S2P2ED,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 1,S2ED,10,10,100,K1N10G10S2P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,1,1,1,K1N1G1S3P2ED,8,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,1,2,2,K1N2G1S3P2ED,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,1,3,3,K1N3G1S3P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,1,4,4,K1N4G1S3P2ED,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,1,5,5,K1N5G1S3P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,1,6,6,K1N6G1S3P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,1,7,7,K1N7G1S3P2ED,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,1,8,8,K1N8G1S3P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,1,9,9,K1N9G1S3P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,1,10,10,K1N10G1S3P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,2,1,11,K1N1G2S3P2ED,7,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,2,2,12,K1N2G2S3P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,2,3,13,K1N3G2S3P2ED,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,2,4,14,K1N4G2S3P2ED,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,2,5,15,K1N5G2S3P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,2,6,16,K1N6G2S3P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,2,7,17,K1N7G2S3P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,2,8,18,K1N8G2S3P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,2,9,19,K1N9G2S3P2ED,8,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,2,10,20,K1N10G2S3P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,3,1,21,K1N1G3S3P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,3,2,22,K1N2G3S3P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,3,3,23,K1N3G3S3P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,3,4,24,K1N4G3S3P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,3,5,25,K1N5G3S3P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,3,6,26,K1N6G3S3P2ED,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,3,7,27,K1N7G3S3P2ED,8,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,3,8,28,K1N8G3S3P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,3,9,29,K1N9G3S3P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,3,10,30,K1N10G3S3P2ED,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,4,1,31,K1N1G4S3P2ED,8,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,4,2,32,K1N2G4S3P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,4,3,33,K1N3G4S3P2ED,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,4,4,34,K1N4G4S3P2ED,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,4,5,35,K1N5G4S3P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,4,6,36,K1N6G4S3P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,4,7,37,K1N7G4S3P2ED,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,4,8,38,K1N8G4S3P2ED,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,4,9,39,K1N9G4S3P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,4,10,40,K1N10G4S3P2ED,4,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,5,1,41,K1N1G5S3P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,5,2,42,K1N2G5S3P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,5,3,43,K1N3G5S3P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,5,4,44,K1N4G5S3P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,5,5,45,K1N5G5S3P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,5,6,46,K1N6G5S3P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,5,7,47,K1N7G5S3P2ED,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,5,8,48,K1N8G5S3P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,5,9,49,K1N9G5S3P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,5,10,50,K1N10G5S3P2ED,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,6,1,51,K1N1G6S3P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,6,2,52,K1N2G6S3P2ED,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,6,3,53,K1N3G6S3P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,6,4,54,K1N4G6S3P2ED,7,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,6,5,55,K1N5G6S3P2ED,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,6,6,56,K1N6G6S3P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,6,7,57,K1N7G6S3P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,6,8,58,K1N8G6S3P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,6,9,59,K1N9G6S3P2ED,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,6,10,60,K1N10G6S3P2ED,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,7,1,61,K1N1G7S3P2ED,8,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,7,2,62,K1N2G7S3P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,7,3,63,K1N3G7S3P2ED,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,7,4,64,K1N4G7S3P2ED,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,7,5,65,K1N5G7S3P2ED,4,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,7,6,66,K1N6G7S3P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,7,7,67,K1N7G7S3P2ED,8,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,7,8,68,K1N8G7S3P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,7,9,69,K1N9G7S3P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,7,10,70,K1N10G7S3P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,8,1,71,K1N1G8S3P2ED,7,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,8,2,72,K1N2G8S3P2ED,6,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,8,3,73,K1N3G8S3P2ED,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,8,4,74,K1N4G8S3P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,8,5,75,K1N5G8S3P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,8,6,76,K1N6G8S3P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,8,7,77,K1N7G8S3P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,8,8,78,K1N8G8S3P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,8,9,79,K1N9G8S3P2ED,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,8,10,80,K1N10G8S3P2ED,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,9,1,81,K1N1G9S3P2ED,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,9,2,82,K1N2G9S3P2ED,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,9,3,83,K1N3G9S3P2ED,6,0,1,Limpiar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,9,4,84,K1N4G9S3P2ED,7,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,9,5,85,K1N5G9S3P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,9,6,86,K1N6G9S3P2ED,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,9,7,87,K1N7G9S3P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,9,8,88,K1N8G9S3P2ED,4,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,9,9,89,K1N9G9S3P2ED,3,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,9,10,90,K1N10G9S3P2ED,9,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,10,1,91,K1N1G10S3P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,10,2,92,K1N2G10S3P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,10,3,93,K1N3G10S3P2ED,8,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,10,4,94,K1N4G10S3P2ED,10,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,10,5,95,K1N5G10S3P2ED,7,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,10,6,96,K1N6G10S3P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,10,7,97,K1N7G10S3P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,10,8,98,K1N8G10S3P2ED,4,0,0,Observar,0,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,10,9,99,K1N9G10S3P2ED,8,0,1,Limpiar,1,0,0
+Limpiar la casa,1,Inspeccionar y limpiar,Baño 2,S3ED,10,10,100,K1N10G10S3P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,1,1,1,K1N1G1S1P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,1,2,2,K1N2G1S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,1,3,3,K1N3G1S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,1,4,4,K1N4G1S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,1,5,5,K1N5G1S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,1,6,6,K1N6G1S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,1,7,7,K1N7G1S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,1,8,8,K1N8G1S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,1,9,9,K1N9G1S1P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,1,10,10,K1N10G1S1P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,2,1,11,K1N1G2S1P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,2,2,12,K1N2G2S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,2,3,13,K1N3G2S1P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,2,4,14,K1N4G2S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,2,5,15,K1N5G2S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,2,6,16,K1N6G2S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,2,7,17,K1N7G2S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,2,8,18,K1N8G2S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,2,9,19,K1N9G2S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,2,10,20,K1N10G2S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,3,1,21,K1N1G3S1P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,3,2,22,K1N2G3S1P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,3,3,23,K1N3G3S1P2EI,7,1,1,Bloqueada,1,1,0
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,3,4,24,K1N4G3S1P2EI,3,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,3,5,25,K1N5G3S1P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,3,6,26,K1N6G3S1P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,3,7,27,K1N7G3S1P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,3,8,28,K1N8G3S1P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,3,9,29,K1N9G3S1P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,3,10,30,K1N10G3S1P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,4,1,31,K1N1G4S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,4,2,32,K1N2G4S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,4,3,33,K1N3G4S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,4,4,34,K1N4G4S1P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,4,5,35,K1N5G4S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,4,6,36,K1N6G4S1P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,4,7,37,K1N7G4S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,4,8,38,K1N8G4S1P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,4,9,39,K1N9G4S1P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,4,10,40,K1N10G4S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,5,1,41,K1N1G5S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,5,2,42,K1N2G5S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,5,3,43,K1N3G5S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,5,4,44,K1N4G5S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,5,5,45,K1N5G5S1P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,5,6,46,K1N6G5S1P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,5,7,47,K1N7G5S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,5,8,48,K1N8G5S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,5,9,49,K1N9G5S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,5,10,50,K1N10G5S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,6,1,51,K1N1G6S1P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,6,2,52,K1N2G6S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,6,3,53,K1N3G6S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,6,4,54,K1N4G6S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,6,5,55,K1N5G6S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,6,6,56,K1N6G6S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,6,7,57,K1N7G6S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,6,8,58,K1N8G6S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,6,9,59,K1N9G6S1P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,6,10,60,K1N10G6S1P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,7,1,61,K1N1G7S1P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,7,2,62,K1N2G7S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,7,3,63,K1N3G7S1P2EI,4,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,7,4,64,K1N4G7S1P2EI,4,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,7,5,65,K1N5G7S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,7,6,66,K1N6G7S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,7,7,67,K1N7G7S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,7,8,68,K1N8G7S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,7,9,69,K1N9G7S1P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,7,10,70,K1N10G7S1P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,8,1,71,K1N1G8S1P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,8,2,72,K1N2G8S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,8,3,73,K1N3G8S1P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,8,4,74,K1N4G8S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,8,5,75,K1N5G8S1P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,8,6,76,K1N6G8S1P2EI,4,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,8,7,77,K1N7G8S1P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,8,8,78,K1N8G8S1P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,8,9,79,K1N9G8S1P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,8,10,80,K1N10G8S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,9,1,81,K1N1G9S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,9,2,82,K1N2G9S1P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,9,3,83,K1N3G9S1P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,9,4,84,K1N4G9S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,9,5,85,K1N5G9S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,9,6,86,K1N6G9S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,9,7,87,K1N7G9S1P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,9,8,88,K1N8G9S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,9,9,89,K1N9G9S1P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,9,10,90,K1N10G9S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,10,1,91,K1N1G10S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,10,2,92,K1N2G10S1P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,10,3,93,K1N3G10S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,10,4,94,K1N4G10S1P2EI,5,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,10,5,95,K1N5G10S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,10,6,96,K1N6G10S1P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,10,7,97,K1N7G10S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,10,8,98,K1N8G10S1P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,10,9,99,K1N9G10S1P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 1,S1EI,10,10,100,K1N10G10S1P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,1,1,1,K1N1G1S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,1,2,2,K1N2G1S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,1,3,3,K1N3G1S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,1,4,4,K1N4G1S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,1,5,5,K1N5G1S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,1,6,6,K1N6G1S2P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,1,7,7,K1N7G1S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,1,8,8,K1N8G1S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,1,9,9,K1N9G1S2P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,1,10,10,K1N10G1S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,2,1,11,K1N1G2S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,2,2,12,K1N2G2S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,2,3,13,K1N3G2S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,2,4,14,K1N4G2S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,2,5,15,K1N5G2S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,2,6,16,K1N6G2S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,2,7,17,K1N7G2S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,2,8,18,K1N8G2S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,2,9,19,K1N9G2S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,2,10,20,K1N10G2S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,3,1,21,K1N1G3S2P2EI,4,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,3,2,22,K1N2G3S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,3,3,23,K1N3G3S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,3,4,24,K1N4G3S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,3,5,25,K1N5G3S2P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,3,6,26,K1N6G3S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,3,7,27,K1N7G3S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,3,8,28,K1N8G3S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,3,9,29,K1N9G3S2P2EI,4,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,3,10,30,K1N10G3S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,4,1,31,K1N1G4S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,4,2,32,K1N2G4S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,4,3,33,K1N3G4S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,4,4,34,K1N4G4S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,4,5,35,K1N5G4S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,4,6,36,K1N6G4S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,4,7,37,K1N7G4S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,4,8,38,K1N8G4S2P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,4,9,39,K1N9G4S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,4,10,40,K1N10G4S2P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,5,1,41,K1N1G5S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,5,2,42,K1N2G5S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,5,3,43,K1N3G5S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,5,4,44,K1N4G5S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,5,5,45,K1N5G5S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,5,6,46,K1N6G5S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,5,7,47,K1N7G5S2P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,5,8,48,K1N8G5S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,5,9,49,K1N9G5S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,5,10,50,K1N10G5S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,6,1,51,K1N1G6S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,6,2,52,K1N2G6S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,6,3,53,K1N3G6S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,6,4,54,K1N4G6S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,6,5,55,K1N5G6S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,6,6,56,K1N6G6S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,6,7,57,K1N7G6S2P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,6,8,58,K1N8G6S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,6,9,59,K1N9G6S2P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,6,10,60,K1N10G6S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,7,1,61,K1N1G7S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,7,2,62,K1N2G7S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,7,3,63,K1N3G7S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,7,4,64,K1N4G7S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,7,5,65,K1N5G7S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,7,6,66,K1N6G7S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,7,7,67,K1N7G7S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,7,8,68,K1N8G7S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,7,9,69,K1N9G7S2P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,7,10,70,K1N10G7S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,8,1,71,K1N1G8S2P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,8,2,72,K1N2G8S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,8,3,73,K1N3G8S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,8,4,74,K1N4G8S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,8,5,75,K1N5G8S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,8,6,76,K1N6G8S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,8,7,77,K1N7G8S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,8,8,78,K1N8G8S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,8,9,79,K1N9G8S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,8,10,80,K1N10G8S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,9,1,81,K1N1G9S2P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,9,2,82,K1N2G9S2P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,9,3,83,K1N3G9S2P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,9,4,84,K1N4G9S2P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,9,5,85,K1N5G9S2P2EI,5,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,9,6,86,K1N6G9S2P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,9,7,87,K1N7G9S2P2EI,8,0,1,Limpiar,1,0,0
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,9,8,88,K1N8G9S2P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,9,9,89,K1N9G9S2P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,9,10,90,K1N10G9S2P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,10,1,91,K1N1G10S2P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,10,2,92,K1N2G10S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,10,3,93,K1N3G10S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,10,4,94,K1N4G10S2P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,10,5,95,K1N5G10S2P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,10,6,96,K1N6G10S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,10,7,97,K1N7G10S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,10,8,98,K1N8G10S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,10,9,99,K1N9G10S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Dormitorio 2,S2EI,10,10,100,K1N10G10S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,1,1,1,K1N1G1S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,1,2,2,K1N2G1S3P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,1,3,3,K1N3G1S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,1,4,4,K1N4G1S3P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,1,5,5,K1N5G1S3P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,1,6,6,K1N6G1S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,1,7,7,K1N7G1S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,1,8,8,K1N8G1S3P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,1,9,9,K1N9G1S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,1,10,10,K1N10G1S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,2,1,11,K1N1G2S3P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,2,2,12,K1N2G2S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,2,3,13,K1N3G2S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,2,4,14,K1N4G2S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,2,5,15,K1N5G2S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,2,6,16,K1N6G2S3P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,2,7,17,K1N7G2S3P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,2,8,18,K1N8G2S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,2,9,19,K1N9G2S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,2,10,20,K1N10G2S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,3,1,21,K1N1G3S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,3,2,22,K1N2G3S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,3,3,23,K1N3G3S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,3,4,24,K1N4G3S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,3,5,25,K1N5G3S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,3,6,26,K1N6G3S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,3,7,27,K1N7G3S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,3,8,28,K1N8G3S3P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,3,9,29,K1N9G3S3P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,3,10,30,K1N10G3S3P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,4,1,31,K1N1G4S3P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,4,2,32,K1N2G4S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,4,3,33,K1N3G4S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,4,4,34,K1N4G4S3P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,4,5,35,K1N5G4S3P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,4,6,36,K1N6G4S3P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,4,7,37,K1N7G4S3P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,4,8,38,K1N8G4S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,4,9,39,K1N9G4S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,4,10,40,K1N10G4S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,5,1,41,K1N1G5S3P2EI,3,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,5,2,42,K1N2G5S3P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,5,3,43,K1N3G5S3P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,5,4,44,K1N4G5S3P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,5,5,45,K1N5G5S3P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,5,6,46,K1N6G5S3P2EI,3,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,5,7,47,K1N7G5S3P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,5,8,48,K1N8G5S3P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,5,9,49,K1N9G5S3P2EI,7,1,1,Bloqueada,1,1,0
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,5,10,50,K1N10G5S3P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,6,1,51,K1N1G6S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,6,2,52,K1N2G6S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,6,3,53,K1N3G6S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,6,4,54,K1N4G6S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,6,5,55,K1N5G6S3P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,6,6,56,K1N6G6S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,6,7,57,K1N7G6S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,6,8,58,K1N8G6S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,6,9,59,K1N9G6S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,6,10,60,K1N10G6S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,7,1,61,K1N1G7S3P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,7,2,62,K1N2G7S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,7,3,63,K1N3G7S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,7,4,64,K1N4G7S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,7,5,65,K1N5G7S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,7,6,66,K1N6G7S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,7,7,67,K1N7G7S3P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,7,8,68,K1N8G7S3P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,7,9,69,K1N9G7S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,7,10,70,K1N10G7S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,8,1,71,K1N1G8S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,8,2,72,K1N2G8S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,8,3,73,K1N3G8S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,8,4,74,K1N4G8S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,8,5,75,K1N5G8S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,8,6,76,K1N6G8S3P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,8,7,77,K1N7G8S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,8,8,78,K1N8G8S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,8,9,79,K1N9G8S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,8,10,80,K1N10G8S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,9,1,81,K1N1G9S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,9,2,82,K1N2G9S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,9,3,83,K1N3G9S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,9,4,84,K1N4G9S3P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,9,5,85,K1N5G9S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,9,6,86,K1N6G9S3P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,9,7,87,K1N7G9S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,9,8,88,K1N8G9S3P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,9,9,89,K1N9G9S3P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,9,10,90,K1N10G9S3P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,10,1,91,K1N1G10S3P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,10,2,92,K1N2G10S3P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,10,3,93,K1N3G10S3P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,10,4,94,K1N4G10S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,10,5,95,K1N5G10S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,10,6,96,K1N6G10S3P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,10,7,97,K1N7G10S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,10,8,98,K1N8G10S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,10,9,99,K1N9G10S3P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Sala,S3EI,10,10,100,K1N10G10S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,1,1,1,K1N1G1S1P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,1,2,2,K1N2G1S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,1,3,3,K1N3G1S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,1,4,4,K1N4G1S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,1,5,5,K1N5G1S1P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,1,6,6,K1N6G1S1P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,1,7,7,K1N7G1S1P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,1,8,8,K1N8G1S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,1,9,9,K1N9G1S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,1,10,10,K1N10G1S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,2,1,11,K1N1G2S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,2,2,12,K1N2G2S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,2,3,13,K1N3G2S1P2ED,5,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,2,4,14,K1N4G2S1P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,2,5,15,K1N5G2S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,2,6,16,K1N6G2S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,2,7,17,K1N7G2S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,2,8,18,K1N8G2S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,2,9,19,K1N9G2S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,2,10,20,K1N10G2S1P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,3,1,21,K1N1G3S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,3,2,22,K1N2G3S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,3,3,23,K1N3G3S1P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,3,4,24,K1N4G3S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,3,5,25,K1N5G3S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,3,6,26,K1N6G3S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,3,7,27,K1N7G3S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,3,8,28,K1N8G3S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,3,9,29,K1N9G3S1P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,3,10,30,K1N10G3S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,4,1,31,K1N1G4S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,4,2,32,K1N2G4S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,4,3,33,K1N3G4S1P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,4,4,34,K1N4G4S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,4,5,35,K1N5G4S1P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,4,6,36,K1N6G4S1P2ED,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,4,7,37,K1N7G4S1P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,4,8,38,K1N8G4S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,4,9,39,K1N9G4S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,4,10,40,K1N10G4S1P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,5,1,41,K1N1G5S1P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,5,2,42,K1N2G5S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,5,3,43,K1N3G5S1P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,5,4,44,K1N4G5S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,5,5,45,K1N5G5S1P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,5,6,46,K1N6G5S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,5,7,47,K1N7G5S1P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,5,8,48,K1N8G5S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,5,9,49,K1N9G5S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,5,10,50,K1N10G5S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,6,1,51,K1N1G6S1P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,6,2,52,K1N2G6S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,6,3,53,K1N3G6S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,6,4,54,K1N4G6S1P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,6,5,55,K1N5G6S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,6,6,56,K1N6G6S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,6,7,57,K1N7G6S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,6,8,58,K1N8G6S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,6,9,59,K1N9G6S1P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,6,10,60,K1N10G6S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,7,1,61,K1N1G7S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,7,2,62,K1N2G7S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,7,3,63,K1N3G7S1P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,7,4,64,K1N4G7S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,7,5,65,K1N5G7S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,7,6,66,K1N6G7S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,7,7,67,K1N7G7S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,7,8,68,K1N8G7S1P2ED,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,7,9,69,K1N9G7S1P2ED,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,7,10,70,K1N10G7S1P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,8,1,71,K1N1G8S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,8,2,72,K1N2G8S1P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,8,3,73,K1N3G8S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,8,4,74,K1N4G8S1P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,8,5,75,K1N5G8S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,8,6,76,K1N6G8S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,8,7,77,K1N7G8S1P2ED,4,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,8,8,78,K1N8G8S1P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,8,9,79,K1N9G8S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,8,10,80,K1N10G8S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,9,1,81,K1N1G9S1P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,9,2,82,K1N2G9S1P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,9,3,83,K1N3G9S1P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,9,4,84,K1N4G9S1P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,9,5,85,K1N5G9S1P2ED,7,1,1,Bloqueada,1,1,0
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,9,6,86,K1N6G9S1P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,9,7,87,K1N7G9S1P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,9,8,88,K1N8G9S1P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,9,9,89,K1N9G9S1P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,9,10,90,K1N10G9S1P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,10,1,91,K1N1G10S1P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,10,2,92,K1N2G10S1P2ED,9,0,1,Limpiar,1,0,0
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,10,3,93,K1N3G10S1P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,10,4,94,K1N4G10S1P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,10,5,95,K1N5G10S1P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,10,6,96,K1N6G10S1P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,10,7,97,K1N7G10S1P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,10,8,98,K1N8G10S1P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,10,9,99,K1N9G10S1P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Cocina pequeña,S1ED,10,10,100,K1N10G10S1P2ED,3,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,1,1,1,K1N1G1S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,1,2,2,K1N2G1S2P2ED,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,1,3,3,K1N3G1S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,1,4,4,K1N4G1S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,1,5,5,K1N5G1S2P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,1,6,6,K1N6G1S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,1,7,7,K1N7G1S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,1,8,8,K1N8G1S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,1,9,9,K1N9G1S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,1,10,10,K1N10G1S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,2,1,11,K1N1G2S2P2ED,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,2,2,12,K1N2G2S2P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,2,3,13,K1N3G2S2P2ED,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,2,4,14,K1N4G2S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,2,5,15,K1N5G2S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,2,6,16,K1N6G2S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,2,7,17,K1N7G2S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,2,8,18,K1N8G2S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,2,9,19,K1N9G2S2P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,2,10,20,K1N10G2S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,3,1,21,K1N1G3S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,3,2,22,K1N2G3S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,3,3,23,K1N3G3S2P2ED,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,3,4,24,K1N4G3S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,3,5,25,K1N5G3S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,3,6,26,K1N6G3S2P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,3,7,27,K1N7G3S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,3,8,28,K1N8G3S2P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,3,9,29,K1N9G3S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,3,10,30,K1N10G3S2P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,4,1,31,K1N1G4S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,4,2,32,K1N2G4S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,4,3,33,K1N3G4S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,4,4,34,K1N4G4S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,4,5,35,K1N5G4S2P2ED,4,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,4,6,36,K1N6G4S2P2ED,4,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,4,7,37,K1N7G4S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,4,8,38,K1N8G4S2P2ED,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,4,9,39,K1N9G4S2P2ED,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,4,10,40,K1N10G4S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,5,1,41,K1N1G5S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,5,2,42,K1N2G5S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,5,3,43,K1N3G5S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,5,4,44,K1N4G5S2P2ED,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,5,5,45,K1N5G5S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,5,6,46,K1N6G5S2P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,5,7,47,K1N7G5S2P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,5,8,48,K1N8G5S2P2ED,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,5,9,49,K1N9G5S2P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,5,10,50,K1N10G5S2P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,6,1,51,K1N1G6S2P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,6,2,52,K1N2G6S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,6,3,53,K1N3G6S2P2ED,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,6,4,54,K1N4G6S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,6,5,55,K1N5G6S2P2ED,4,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,6,6,56,K1N6G6S2P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,6,7,57,K1N7G6S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,6,8,58,K1N8G6S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,6,9,59,K1N9G6S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,6,10,60,K1N10G6S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,7,1,61,K1N1G7S2P2ED,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,7,2,62,K1N2G7S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,7,3,63,K1N3G7S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,7,4,64,K1N4G7S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,7,5,65,K1N5G7S2P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,7,6,66,K1N6G7S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,7,7,67,K1N7G7S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,7,8,68,K1N8G7S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,7,9,69,K1N9G7S2P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,7,10,70,K1N10G7S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,8,1,71,K1N1G8S2P2ED,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,8,2,72,K1N2G8S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,8,3,73,K1N3G8S2P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,8,4,74,K1N4G8S2P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,8,5,75,K1N5G8S2P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,8,6,76,K1N6G8S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,8,7,77,K1N7G8S2P2ED,4,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,8,8,78,K1N8G8S2P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,8,9,79,K1N9G8S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,8,10,80,K1N10G8S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,9,1,81,K1N1G9S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,9,2,82,K1N2G9S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,9,3,83,K1N3G9S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,9,4,84,K1N4G9S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,9,5,85,K1N5G9S2P2ED,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,9,6,86,K1N6G9S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,9,7,87,K1N7G9S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,9,8,88,K1N8G9S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,9,9,89,K1N9G9S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,9,10,90,K1N10G9S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,10,1,91,K1N1G10S2P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,10,2,92,K1N2G10S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,10,3,93,K1N3G10S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,10,4,94,K1N4G10S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,10,5,95,K1N5G10S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,10,6,96,K1N6G10S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,10,7,97,K1N7G10S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,10,8,98,K1N8G10S2P2ED,4,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,10,9,99,K1N9G10S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 1,S2ED,10,10,100,K1N10G10S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,1,1,1,K1N1G1S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,1,2,2,K1N2G1S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,1,3,3,K1N3G1S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,1,4,4,K1N4G1S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,1,5,5,K1N5G1S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,1,6,6,K1N6G1S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,1,7,7,K1N7G1S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,1,8,8,K1N8G1S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,1,9,9,K1N9G1S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,1,10,10,K1N10G1S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,2,1,11,K1N1G2S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,2,2,12,K1N2G2S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,2,3,13,K1N3G2S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,2,4,14,K1N4G2S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,2,5,15,K1N5G2S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,2,6,16,K1N6G2S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,2,7,17,K1N7G2S3P2ED,4,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,2,8,18,K1N8G2S3P2ED,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,2,9,19,K1N9G2S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,2,10,20,K1N10G2S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,3,1,21,K1N1G3S3P2ED,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,3,2,22,K1N2G3S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,3,3,23,K1N3G3S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,3,4,24,K1N4G3S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,3,5,25,K1N5G3S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,3,6,26,K1N6G3S3P2ED,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,3,7,27,K1N7G3S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,3,8,28,K1N8G3S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,3,9,29,K1N9G3S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,3,10,30,K1N10G3S3P2ED,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,4,1,31,K1N1G4S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,4,2,32,K1N2G4S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,4,3,33,K1N3G4S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,4,4,34,K1N4G4S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,4,5,35,K1N5G4S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,4,6,36,K1N6G4S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,4,7,37,K1N7G4S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,4,8,38,K1N8G4S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,4,9,39,K1N9G4S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,4,10,40,K1N10G4S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,5,1,41,K1N1G5S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,5,2,42,K1N2G5S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,5,3,43,K1N3G5S3P2ED,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,5,4,44,K1N4G5S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,5,5,45,K1N5G5S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,5,6,46,K1N6G5S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,5,7,47,K1N7G5S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,5,8,48,K1N8G5S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,5,9,49,K1N9G5S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,5,10,50,K1N10G5S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,6,1,51,K1N1G6S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,6,2,52,K1N2G6S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,6,3,53,K1N3G6S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,6,4,54,K1N4G6S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,6,5,55,K1N5G6S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,6,6,56,K1N6G6S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,6,7,57,K1N7G6S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,6,8,58,K1N8G6S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,6,9,59,K1N9G6S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,6,10,60,K1N10G6S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,7,1,61,K1N1G7S3P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,7,2,62,K1N2G7S3P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,7,3,63,K1N3G7S3P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,7,4,64,K1N4G7S3P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,7,5,65,K1N5G7S3P2ED,7,0,1,Limpiar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,7,6,66,K1N6G7S3P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,7,7,67,K1N7G7S3P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,7,8,68,K1N8G7S3P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,7,9,69,K1N9G7S3P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,7,10,70,K1N10G7S3P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,8,1,71,K1N1G8S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,8,2,72,K1N2G8S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,8,3,73,K1N3G8S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,8,4,74,K1N4G8S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,8,5,75,K1N5G8S3P2ED,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,8,6,76,K1N6G8S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,8,7,77,K1N7G8S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,8,8,78,K1N8G8S3P2ED,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,8,9,79,K1N9G8S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,8,10,80,K1N10G8S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,9,1,81,K1N1G9S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,9,2,82,K1N2G9S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,9,3,83,K1N3G9S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,9,4,84,K1N4G9S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,9,5,85,K1N5G9S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,9,6,86,K1N6G9S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,9,7,87,K1N7G9S3P2ED,3,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,9,8,88,K1N8G9S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,9,9,89,K1N9G9S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,9,10,90,K1N10G9S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,10,1,91,K1N1G10S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,10,2,92,K1N2G10S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,10,3,93,K1N3G10S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,10,4,94,K1N4G10S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,10,5,95,K1N5G10S3P2ED,4,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,10,6,96,K1N6G10S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,10,7,97,K1N7G10S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,10,8,98,K1N8G10S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,10,9,99,K1N9G10S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,2,Revisar y repasar,Baño 2,S3ED,10,10,100,K1N10G10S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,1,1,1,K1N1G1S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,1,2,2,K1N2G1S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,1,3,3,K1N3G1S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,1,4,4,K1N4G1S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,1,5,5,K1N5G1S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,1,6,6,K1N6G1S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,1,7,7,K1N7G1S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,1,8,8,K1N8G1S1P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,1,9,9,K1N9G1S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,1,10,10,K1N10G1S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,2,1,11,K1N1G2S1P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,2,2,12,K1N2G2S1P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,2,3,13,K1N3G2S1P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,2,4,14,K1N4G2S1P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,2,5,15,K1N5G2S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,2,6,16,K1N6G2S1P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,2,7,17,K1N7G2S1P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,2,8,18,K1N8G2S1P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,2,9,19,K1N9G2S1P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,2,10,20,K1N10G2S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,3,1,21,K1N1G3S1P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,3,2,22,K1N2G3S1P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,3,3,23,K1N3G3S1P2EI,8,1,1,Bloqueada,1,1,0
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,3,4,24,K1N4G3S1P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,3,5,25,K1N5G3S1P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,3,6,26,K1N6G3S1P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,3,7,27,K1N7G3S1P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,3,8,28,K1N8G3S1P2EI,3,0,0,Observar,0,0,0
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,3,9,29,K1N9G3S1P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,3,10,30,K1N10G3S1P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,4,1,31,K1N1G4S1P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,4,2,32,K1N2G4S1P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,4,3,33,K1N3G4S1P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,4,4,34,K1N4G4S1P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,4,5,35,K1N5G4S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,4,6,36,K1N6G4S1P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,4,7,37,K1N7G4S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,4,8,38,K1N8G4S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,4,9,39,K1N9G4S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,4,10,40,K1N10G4S1P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,5,1,41,K1N1G5S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,5,2,42,K1N2G5S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,5,3,43,K1N3G5S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,5,4,44,K1N4G5S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,5,5,45,K1N5G5S1P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,5,6,46,K1N6G5S1P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,5,7,47,K1N7G5S1P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,5,8,48,K1N8G5S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,5,9,49,K1N9G5S1P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,5,10,50,K1N10G5S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,6,1,51,K1N1G6S1P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,6,2,52,K1N2G6S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,6,3,53,K1N3G6S1P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,6,4,54,K1N4G6S1P2EI,4,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,6,5,55,K1N5G6S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,6,6,56,K1N6G6S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,6,7,57,K1N7G6S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,6,8,58,K1N8G6S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,6,9,59,K1N9G6S1P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,6,10,60,K1N10G6S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,7,1,61,K1N1G7S1P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,7,2,62,K1N2G7S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,7,3,63,K1N3G7S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,7,4,64,K1N4G7S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,7,5,65,K1N5G7S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,7,6,66,K1N6G7S1P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,7,7,67,K1N7G7S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,7,8,68,K1N8G7S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,7,9,69,K1N9G7S1P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,7,10,70,K1N10G7S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,8,1,71,K1N1G8S1P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,8,2,72,K1N2G8S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,8,3,73,K1N3G8S1P2EI,4,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,8,4,74,K1N4G8S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,8,5,75,K1N5G8S1P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,8,6,76,K1N6G8S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,8,7,77,K1N7G8S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,8,8,78,K1N8G8S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,8,9,79,K1N9G8S1P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,8,10,80,K1N10G8S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,9,1,81,K1N1G9S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,9,2,82,K1N2G9S1P2EI,4,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,9,3,83,K1N3G9S1P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,9,4,84,K1N4G9S1P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,9,5,85,K1N5G9S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,9,6,86,K1N6G9S1P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,9,7,87,K1N7G9S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,9,8,88,K1N8G9S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,9,9,89,K1N9G9S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,9,10,90,K1N10G9S1P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,10,1,91,K1N1G10S1P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,10,2,92,K1N2G10S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,10,3,93,K1N3G10S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,10,4,94,K1N4G10S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,10,5,95,K1N5G10S1P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,10,6,96,K1N6G10S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,10,7,97,K1N7G10S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,10,8,98,K1N8G10S1P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,10,9,99,K1N9G10S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 1,S1EI,10,10,100,K1N10G10S1P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,1,1,1,K1N1G1S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,1,2,2,K1N2G1S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,1,3,3,K1N3G1S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,1,4,4,K1N4G1S2P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,1,5,5,K1N5G1S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,1,6,6,K1N6G1S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,1,7,7,K1N7G1S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,1,8,8,K1N8G1S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,1,9,9,K1N9G1S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,1,10,10,K1N10G1S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,2,1,11,K1N1G2S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,2,2,12,K1N2G2S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,2,3,13,K1N3G2S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,2,4,14,K1N4G2S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,2,5,15,K1N5G2S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,2,6,16,K1N6G2S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,2,7,17,K1N7G2S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,2,8,18,K1N8G2S2P2EI,4,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,2,9,19,K1N9G2S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,2,10,20,K1N10G2S2P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,3,1,21,K1N1G3S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,3,2,22,K1N2G3S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,3,3,23,K1N3G3S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,3,4,24,K1N4G3S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,3,5,25,K1N5G3S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,3,6,26,K1N6G3S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,3,7,27,K1N7G3S2P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,3,8,28,K1N8G3S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,3,9,29,K1N9G3S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,3,10,30,K1N10G3S2P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,4,1,31,K1N1G4S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,4,2,32,K1N2G4S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,4,3,33,K1N3G4S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,4,4,34,K1N4G4S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,4,5,35,K1N5G4S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,4,6,36,K1N6G4S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,4,7,37,K1N7G4S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,4,8,38,K1N8G4S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,4,9,39,K1N9G4S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,4,10,40,K1N10G4S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,5,1,41,K1N1G5S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,5,2,42,K1N2G5S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,5,3,43,K1N3G5S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,5,4,44,K1N4G5S2P2EI,4,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,5,5,45,K1N5G5S2P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,5,6,46,K1N6G5S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,5,7,47,K1N7G5S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,5,8,48,K1N8G5S2P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,5,9,49,K1N9G5S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,5,10,50,K1N10G5S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,6,1,51,K1N1G6S2P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,6,2,52,K1N2G6S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,6,3,53,K1N3G6S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,6,4,54,K1N4G6S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,6,5,55,K1N5G6S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,6,6,56,K1N6G6S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,6,7,57,K1N7G6S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,6,8,58,K1N8G6S2P2EI,4,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,6,9,59,K1N9G6S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,6,10,60,K1N10G6S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,7,1,61,K1N1G7S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,7,2,62,K1N2G7S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,7,3,63,K1N3G7S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,7,4,64,K1N4G7S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,7,5,65,K1N5G7S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,7,6,66,K1N6G7S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,7,7,67,K1N7G7S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,7,8,68,K1N8G7S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,7,9,69,K1N9G7S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,7,10,70,K1N10G7S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,8,1,71,K1N1G8S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,8,2,72,K1N2G8S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,8,3,73,K1N3G8S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,8,4,74,K1N4G8S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,8,5,75,K1N5G8S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,8,6,76,K1N6G8S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,8,7,77,K1N7G8S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,8,8,78,K1N8G8S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,8,9,79,K1N9G8S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,8,10,80,K1N10G8S2P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,9,1,81,K1N1G9S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,9,2,82,K1N2G9S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,9,3,83,K1N3G9S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,9,4,84,K1N4G9S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,9,5,85,K1N5G9S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,9,6,86,K1N6G9S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,9,7,87,K1N7G9S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,9,8,88,K1N8G9S2P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,9,9,89,K1N9G9S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,9,10,90,K1N10G9S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,10,1,91,K1N1G10S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,10,2,92,K1N2G10S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,10,3,93,K1N3G10S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,10,4,94,K1N4G10S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,10,5,95,K1N5G10S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,10,6,96,K1N6G10S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,10,7,97,K1N7G10S2P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,10,8,98,K1N8G10S2P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,10,9,99,K1N9G10S2P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Dormitorio 2,S2EI,10,10,100,K1N10G10S2P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,1,1,1,K1N1G1S3P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,1,2,2,K1N2G1S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,1,3,3,K1N3G1S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,1,4,4,K1N4G1S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,1,5,5,K1N5G1S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,1,6,6,K1N6G1S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,1,7,7,K1N7G1S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,1,8,8,K1N8G1S3P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,1,9,9,K1N9G1S3P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,1,10,10,K1N10G1S3P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,2,1,11,K1N1G2S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,2,2,12,K1N2G2S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,2,3,13,K1N3G2S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,2,4,14,K1N4G2S3P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,2,5,15,K1N5G2S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,2,6,16,K1N6G2S3P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,2,7,17,K1N7G2S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,2,8,18,K1N8G2S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,2,9,19,K1N9G2S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,2,10,20,K1N10G2S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,3,1,21,K1N1G3S3P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,3,2,22,K1N2G3S3P2EI,3,0,0,Observar,0,0,0
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,3,3,23,K1N3G3S3P2EI,6,0,1,Observar,0,0,0
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,3,4,24,K1N4G3S3P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,3,5,25,K1N5G3S3P2EI,3,0,0,Observar,0,0,0
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,3,6,26,K1N6G3S3P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,3,7,27,K1N7G3S3P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,3,8,28,K1N8G3S3P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,3,9,29,K1N9G3S3P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,3,10,30,K1N10G3S3P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,4,1,31,K1N1G4S3P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,4,2,32,K1N2G4S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,4,3,33,K1N3G4S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,4,4,34,K1N4G4S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,4,5,35,K1N5G4S3P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,4,6,36,K1N6G4S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,4,7,37,K1N7G4S3P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,4,8,38,K1N8G4S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,4,9,39,K1N9G4S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,4,10,40,K1N10G4S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,5,1,41,K1N1G5S3P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,5,2,42,K1N2G5S3P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,5,3,43,K1N3G5S3P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,5,4,44,K1N4G5S3P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,5,5,45,K1N5G5S3P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,5,6,46,K1N6G5S3P2EI,2,0,0,Observar,0,0,0
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,5,7,47,K1N7G5S3P2EI,1,0,0,Observar,0,0,0
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,5,8,48,K1N8G5S3P2EI,0,0,0,Observar,0,0,0
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,5,9,49,K1N9G5S3P2EI,8,1,1,Bloqueada,1,1,0
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,5,10,50,K1N10G5S3P2EI,3,0,0,Observar,0,0,0
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,6,1,51,K1N1G6S3P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,6,2,52,K1N2G6S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,6,3,53,K1N3G6S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,6,4,54,K1N4G6S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,6,5,55,K1N5G6S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,6,6,56,K1N6G6S3P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,6,7,57,K1N7G6S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,6,8,58,K1N8G6S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,6,9,59,K1N9G6S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,6,10,60,K1N10G6S3P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,7,1,61,K1N1G7S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,7,2,62,K1N2G7S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,7,3,63,K1N3G7S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,7,4,64,K1N4G7S3P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,7,5,65,K1N5G7S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,7,6,66,K1N6G7S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,7,7,67,K1N7G7S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,7,8,68,K1N8G7S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,7,9,69,K1N9G7S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,7,10,70,K1N10G7S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,8,1,71,K1N1G8S3P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,8,2,72,K1N2G8S3P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,8,3,73,K1N3G8S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,8,4,74,K1N4G8S3P2EI,4,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,8,5,75,K1N5G8S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,8,6,76,K1N6G8S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,8,7,77,K1N7G8S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,8,8,78,K1N8G8S3P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,8,9,79,K1N9G8S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,8,10,80,K1N10G8S3P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,9,1,81,K1N1G9S3P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,9,2,82,K1N2G9S3P2EI,4,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,9,3,83,K1N3G9S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,9,4,84,K1N4G9S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,9,5,85,K1N5G9S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,9,6,86,K1N6G9S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,9,7,87,K1N7G9S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,9,8,88,K1N8G9S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,9,9,89,K1N9G9S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,9,10,90,K1N10G9S3P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,10,1,91,K1N1G10S3P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,10,2,92,K1N2G10S3P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,10,3,93,K1N3G10S3P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,10,4,94,K1N4G10S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,10,5,95,K1N5G10S3P2EI,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,10,6,96,K1N6G10S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,10,7,97,K1N7G10S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,10,8,98,K1N8G10S3P2EI,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,10,9,99,K1N9G10S3P2EI,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Sala,S3EI,10,10,100,K1N10G10S3P2EI,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,1,1,1,K1N1G1S1P2ED,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,1,2,2,K1N2G1S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,1,3,3,K1N3G1S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,1,4,4,K1N4G1S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,1,5,5,K1N5G1S1P2ED,4,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,1,6,6,K1N6G1S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,1,7,7,K1N7G1S1P2ED,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,1,8,8,K1N8G1S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,1,9,9,K1N9G1S1P2ED,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,1,10,10,K1N10G1S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,2,1,11,K1N1G2S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,2,2,12,K1N2G2S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,2,3,13,K1N3G2S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,2,4,14,K1N4G2S1P2ED,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,2,5,15,K1N5G2S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,2,6,16,K1N6G2S1P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,2,7,17,K1N7G2S1P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,2,8,18,K1N8G2S1P2ED,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,2,9,19,K1N9G2S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,2,10,20,K1N10G2S1P2ED,4,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,3,1,21,K1N1G3S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,3,2,22,K1N2G3S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,3,3,23,K1N3G3S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,3,4,24,K1N4G3S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,3,5,25,K1N5G3S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,3,6,26,K1N6G3S1P2ED,5,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,3,7,27,K1N7G3S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,3,8,28,K1N8G3S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,3,9,29,K1N9G3S1P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,3,10,30,K1N10G3S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,4,1,31,K1N1G4S1P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,4,2,32,K1N2G4S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,4,3,33,K1N3G4S1P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,4,4,34,K1N4G4S1P2ED,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,4,5,35,K1N5G4S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,4,6,36,K1N6G4S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,4,7,37,K1N7G4S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,4,8,38,K1N8G4S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,4,9,39,K1N9G4S1P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,4,10,40,K1N10G4S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,5,1,41,K1N1G5S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,5,2,42,K1N2G5S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,5,3,43,K1N3G5S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,5,4,44,K1N4G5S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,5,5,45,K1N5G5S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,5,6,46,K1N6G5S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,5,7,47,K1N7G5S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,5,8,48,K1N8G5S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,5,9,49,K1N9G5S1P2ED,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,5,10,50,K1N10G5S1P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,6,1,51,K1N1G6S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,6,2,52,K1N2G6S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,6,3,53,K1N3G6S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,6,4,54,K1N4G6S1P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,6,5,55,K1N5G6S1P2ED,5,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,6,6,56,K1N6G6S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,6,7,57,K1N7G6S1P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,6,8,58,K1N8G6S1P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,6,9,59,K1N9G6S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,6,10,60,K1N10G6S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,7,1,61,K1N1G7S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,7,2,62,K1N2G7S1P2ED,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,7,3,63,K1N3G7S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,7,4,64,K1N4G7S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,7,5,65,K1N5G7S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,7,6,66,K1N6G7S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,7,7,67,K1N7G7S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,7,8,68,K1N8G7S1P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,7,9,69,K1N9G7S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,7,10,70,K1N10G7S1P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,8,1,71,K1N1G8S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,8,2,72,K1N2G8S1P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,8,3,73,K1N3G8S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,8,4,74,K1N4G8S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,8,5,75,K1N5G8S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,8,6,76,K1N6G8S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,8,7,77,K1N7G8S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,8,8,78,K1N8G8S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,8,9,79,K1N9G8S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,8,10,80,K1N10G8S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,9,1,81,K1N1G9S1P2ED,3,0,0,Observar,0,0,0
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,9,2,82,K1N2G9S1P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,9,3,83,K1N3G9S1P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,9,4,84,K1N4G9S1P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,9,5,85,K1N5G9S1P2ED,8,1,1,Bloqueada,1,1,0
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,9,6,86,K1N6G9S1P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,9,7,87,K1N7G9S1P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,9,8,88,K1N8G9S1P2ED,2,0,0,Observar,0,0,0
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,9,9,89,K1N9G9S1P2ED,0,0,0,Observar,0,0,0
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,9,10,90,K1N10G9S1P2ED,1,0,0,Observar,0,0,0
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,10,1,91,K1N1G10S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,10,2,92,K1N2G10S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,10,3,93,K1N3G10S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,10,4,94,K1N4G10S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,10,5,95,K1N5G10S1P2ED,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,10,6,96,K1N6G10S1P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,10,7,97,K1N7G10S1P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,10,8,98,K1N8G10S1P2ED,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,10,9,99,K1N9G10S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Cocina pequeña,S1ED,10,10,100,K1N10G10S1P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,1,1,1,K1N1G1S2P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,1,2,2,K1N2G1S2P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,1,3,3,K1N3G1S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,1,4,4,K1N4G1S2P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,1,5,5,K1N5G1S2P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,1,6,6,K1N6G1S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,1,7,7,K1N7G1S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,1,8,8,K1N8G1S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,1,9,9,K1N9G1S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,1,10,10,K1N10G1S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,2,1,11,K1N1G2S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,2,2,12,K1N2G2S2P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,2,3,13,K1N3G2S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,2,4,14,K1N4G2S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,2,5,15,K1N5G2S2P2ED,4,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,2,6,16,K1N6G2S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,2,7,17,K1N7G2S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,2,8,18,K1N8G2S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,2,9,19,K1N9G2S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,2,10,20,K1N10G2S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,3,1,21,K1N1G3S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,3,2,22,K1N2G3S2P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,3,3,23,K1N3G3S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,3,4,24,K1N4G3S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,3,5,25,K1N5G3S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,3,6,26,K1N6G3S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,3,7,27,K1N7G3S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,3,8,28,K1N8G3S2P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,3,9,29,K1N9G3S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,3,10,30,K1N10G3S2P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,4,1,31,K1N1G4S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,4,2,32,K1N2G4S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,4,3,33,K1N3G4S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,4,4,34,K1N4G4S2P2ED,5,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,4,5,35,K1N5G4S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,4,6,36,K1N6G4S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,4,7,37,K1N7G4S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,4,8,38,K1N8G4S2P2ED,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,4,9,39,K1N9G4S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,4,10,40,K1N10G4S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,5,1,41,K1N1G5S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,5,2,42,K1N2G5S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,5,3,43,K1N3G5S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,5,4,44,K1N4G5S2P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,5,5,45,K1N5G5S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,5,6,46,K1N6G5S2P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,5,7,47,K1N7G5S2P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,5,8,48,K1N8G5S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,5,9,49,K1N9G5S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,5,10,50,K1N10G5S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,6,1,51,K1N1G6S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,6,2,52,K1N2G6S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,6,3,53,K1N3G6S2P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,6,4,54,K1N4G6S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,6,5,55,K1N5G6S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,6,6,56,K1N6G6S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,6,7,57,K1N7G6S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,6,8,58,K1N8G6S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,6,9,59,K1N9G6S2P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,6,10,60,K1N10G6S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,7,1,61,K1N1G7S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,7,2,62,K1N2G7S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,7,3,63,K1N3G7S2P2ED,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,7,4,64,K1N4G7S2P2ED,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,7,5,65,K1N5G7S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,7,6,66,K1N6G7S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,7,7,67,K1N7G7S2P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,7,8,68,K1N8G7S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,7,9,69,K1N9G7S2P2ED,4,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,7,10,70,K1N10G7S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,8,1,71,K1N1G8S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,8,2,72,K1N2G8S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,8,3,73,K1N3G8S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,8,4,74,K1N4G8S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,8,5,75,K1N5G8S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,8,6,76,K1N6G8S2P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,8,7,77,K1N7G8S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,8,8,78,K1N8G8S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,8,9,79,K1N9G8S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,8,10,80,K1N10G8S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,9,1,81,K1N1G9S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,9,2,82,K1N2G9S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,9,3,83,K1N3G9S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,9,4,84,K1N4G9S2P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,9,5,85,K1N5G9S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,9,6,86,K1N6G9S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,9,7,87,K1N7G9S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,9,8,88,K1N8G9S2P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,9,9,89,K1N9G9S2P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,9,10,90,K1N10G9S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,10,1,91,K1N1G10S2P2ED,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,10,2,92,K1N2G10S2P2ED,4,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,10,3,93,K1N3G10S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,10,4,94,K1N4G10S2P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,10,5,95,K1N5G10S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,10,6,96,K1N6G10S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,10,7,97,K1N7G10S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,10,8,98,K1N8G10S2P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,10,9,99,K1N9G10S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 1,S2ED,10,10,100,K1N10G10S2P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,1,1,1,K1N1G1S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,1,2,2,K1N2G1S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,1,3,3,K1N3G1S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,1,4,4,K1N4G1S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,1,5,5,K1N5G1S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,1,6,6,K1N6G1S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,1,7,7,K1N7G1S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,1,8,8,K1N8G1S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,1,9,9,K1N9G1S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,1,10,10,K1N10G1S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,2,1,11,K1N1G2S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,2,2,12,K1N2G2S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,2,3,13,K1N3G2S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,2,4,14,K1N4G2S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,2,5,15,K1N5G2S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,2,6,16,K1N6G2S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,2,7,17,K1N7G2S3P2ED,5,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,2,8,18,K1N8G2S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,2,9,19,K1N9G2S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,2,10,20,K1N10G2S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,3,1,21,K1N1G3S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,3,2,22,K1N2G3S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,3,3,23,K1N3G3S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,3,4,24,K1N4G3S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,3,5,25,K1N5G3S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,3,6,26,K1N6G3S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,3,7,27,K1N7G3S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,3,8,28,K1N8G3S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,3,9,29,K1N9G3S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,3,10,30,K1N10G3S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,4,1,31,K1N1G4S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,4,2,32,K1N2G4S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,4,3,33,K1N3G4S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,4,4,34,K1N4G4S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,4,5,35,K1N5G4S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,4,6,36,K1N6G4S3P2ED,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,4,7,37,K1N7G4S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,4,8,38,K1N8G4S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,4,9,39,K1N9G4S3P2ED,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,4,10,40,K1N10G4S3P2ED,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,5,1,41,K1N1G5S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,5,2,42,K1N2G5S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,5,3,43,K1N3G5S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,5,4,44,K1N4G5S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,5,5,45,K1N5G5S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,5,6,46,K1N6G5S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,5,7,47,K1N7G5S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,5,8,48,K1N8G5S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,5,9,49,K1N9G5S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,5,10,50,K1N10G5S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,6,1,51,K1N1G6S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,6,2,52,K1N2G6S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,6,3,53,K1N3G6S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,6,4,54,K1N4G6S3P2ED,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,6,5,55,K1N5G6S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,6,6,56,K1N6G6S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,6,7,57,K1N7G6S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,6,8,58,K1N8G6S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,6,9,59,K1N9G6S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,6,10,60,K1N10G6S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,7,1,61,K1N1G7S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,7,2,62,K1N2G7S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,7,3,63,K1N3G7S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,7,4,64,K1N4G7S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,7,5,65,K1N5G7S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,7,6,66,K1N6G7S3P2ED,4,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,7,7,67,K1N7G7S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,7,8,68,K1N8G7S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,7,9,69,K1N9G7S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,7,10,70,K1N10G7S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,8,1,71,K1N1G8S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,8,2,72,K1N2G8S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,8,3,73,K1N3G8S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,8,4,74,K1N4G8S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,8,5,75,K1N5G8S3P2ED,4,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,8,6,76,K1N6G8S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,8,7,77,K1N7G8S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,8,8,78,K1N8G8S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,8,9,79,K1N9G8S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,8,10,80,K1N10G8S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,9,1,81,K1N1G9S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,9,2,82,K1N2G9S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,9,3,83,K1N3G9S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,9,4,84,K1N4G9S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,9,5,85,K1N5G9S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,9,6,86,K1N6G9S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,9,7,87,K1N7G9S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,9,8,88,K1N8G9S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,9,9,89,K1N9G9S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,9,10,90,K1N10G9S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,10,1,91,K1N1G10S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,10,2,92,K1N2G10S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,10,3,93,K1N3G10S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,10,4,94,K1N4G10S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,10,5,95,K1N5G10S3P2ED,0,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,10,6,96,K1N6G10S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,10,7,97,K1N7G10S3P2ED,3,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,10,8,98,K1N8G10S3P2ED,2,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,10,9,99,K1N9G10S3P2ED,1,0,0,Observar,0,0,1
+Limpiar la casa,3,Verificar cierre,Baño 2,S3ED,10,10,100,K1N10G10S3P2ED,1,0,0,Observar,0,0,1

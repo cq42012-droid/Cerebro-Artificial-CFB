@@ -1,0 +1,6 @@
+﻿red,fuente_J,reserva_consumida_J,reserva_rama_final_J,uso_J,perdida_J,segundos_sin_servicio
+Normal,94.012416,0.0,2.0,94.012416,0,0
+Aislada,92.237442,0.0,2.0,92.237442,0,60
+Enlace alternativo,92.237442,0.0,2.0,92.237442,0,60
+Reserva local,92.237442,1.774974,0.225026,94.012416,0.0,0
+Enlace y reserva,93.737442,0.499974,1.500026,94.012416,0.225,0

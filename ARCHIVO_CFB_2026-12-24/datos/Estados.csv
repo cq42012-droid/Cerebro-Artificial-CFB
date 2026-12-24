@@ -1,0 +1,7 @@
+﻿evento,validacion,K1,K2_pendiente,K4_persistente,acuse
+sin aprender,False,limpiar el departamento,True,False,False
+fallo de rama aislada,True,limpiar el departamento,True,False,False
+escritura interrumpida,True,limpiar el departamento,True,False,False
+guardada sin acuse,True,limpiar el departamento,True,True,False
+confirmada con obstáculo,True,liberada,True,True,True
+tarea verificada,True,liberada,False,True,True

@@ -1,0 +1,3 @@
+﻿version,objeto,ambiente,fila,columna,profundidad_m,distancia_m,peso_medido_N,peso_historico_N
+1,silla A,Dormitorio 1,3,3,2.0,2.01,49.05,49.05
+2,silla A,Dormitorio 1,3,6,1.2,1.2166,sin medición nueva,49.05
