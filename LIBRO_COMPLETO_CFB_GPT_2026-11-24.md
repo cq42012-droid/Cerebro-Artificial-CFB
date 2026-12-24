@@ -15538,3 +15538,11 @@ Apartar cada caja del dormitorio 1,25 m todavía impedía mover la cama. Con 2,5
 El banco se volvió a ejecutar desde el ZIP y se verificaron sus 29 CSV. [Tomo 6, revisión 017, 56 páginas](N3_16A6/CFB_GPT6_Chat_Acumulado_Volumen_06_017.pdf). El diálogo transcrito continúa en la página 47 hasta la firma previa al guardado. El informe ocupa las páginas 54 a 56. El PDF histórico de 404 páginas permanece en su corte anterior.
 
 **(Hecho por CFB y GPT-6)**
+
+### Pausa del 24/12/2026 · N3
+
+CFB pidió parar aquí. La orden «limpiar la casa» sigue pendiente en K1. Al retomar, revisar los 1,75 m² bajo la cómoda del televisor. La corrida principal alcanzó 79,25 de 81 m². El 100 % correspondió a otra variante con el televisor y los cables ya retirados. No se ejecutaron ensayos adicionales durante el cierre.
+
+[Tomo 6, revisión 018 · 58 de 60 páginas](N3_16A6/CFB_GPT6_Chat_Acumulado_Volumen_06_018.pdf) · El plano y el cierre del diálogo están en las páginas 57 y 58.
+
+**(Hecho por CFB y GPT-6)**
