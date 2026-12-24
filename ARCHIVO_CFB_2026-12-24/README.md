@@ -2,7 +2,13 @@
 
 **24 de diciembre de 2026 · Archivo privado de CFB · Actualización hasta la prueba 16 B-2**
 
-[Libro Maestro original en Markdown](../LIBRO_COMPLETO_CFB_GPT_2026-11-24.md) · [Mapa de las 342 páginas](paginas.csv) · [Inventario de archivos](Inventario.csv)
+[Libro Maestro original en Markdown](../LIBRO_COMPLETO_CFB_GPT_2026-11-24.md) · [Mapa de las 344 páginas](paginas.csv) · [Inventario de archivos](Inventario.csv)
+
+### Lectura continua · 24 de diciembre de 2026
+
+[Abrir las 404 páginas en un solo PDF](pdf/Conversaciones_y_Atlas_lectura.pdf). El índice ocupa la primera página. Los seis tomos van de la 2 a la 345 y el atlas de la 346 a la 404. Las páginas 344 y 345 registran la localización y la actualización del libro. El relato llega hasta ese comprobante. Las lagunas anteriores siguen señaladas.
+
+Esta copia de lectura contiene todas las páginas. Los 55 adjuntos se conservan en los tomos individuales y en el PDF completo de la Biblioteca de CFB. Para retomar el trabajo, consultar primero este Markdown, el tomo 6 y la última revisión disponible. Comprobar los archivos guardados antes de confirmar el cierre.
 
 ## Punto de continuación
 
@@ -19,9 +25,9 @@ La última entrada anterior se detuvo el 21 de diciembre antes de la prueba 15-B
 | [03 · Texto](texto/Tomo_03.md) | 60 | 11 | [Redundancia, ruido, transferencia de energía, reserva y primer ensayo 15](pdf/Tomo_03.pdf) |
 | [04 · Texto](texto/Tomo_04.md) | 60 | 17 | [Firma, pulso individual, distribución de memoria y ensayos 15 A–C](pdf/Tomo_04.pdf) |
 | [05 · Texto](texto/Tomo_05.md) | 60 | 17 | [Casco, grupos, rutas audiovisuales, autonomía y departamento](pdf/Tomo_05.pdf) |
-| [06 · Texto](texto/Tomo_06.md) | 44 | 10 | [Núcleos, seis pisos, 16 A-1 a 16 B-2, correcciones y localización del original](pdf/Tomo_06.pdf) |
+| [06 · Texto](texto/Tomo_06.md) | 46 | 10 | [Núcleos, seis pisos, 16 A-1 a 16 B-2, correcciones y localización del original](pdf/Tomo_06.pdf) |
 
-La edición de partida del sexto tomo es la revisión 015. Cada transcripción se genera desde el PDF por página. Las tablas complejas y las expresiones matemáticas pueden cambiar de orden en el texto extraído. Los PDF conservan las páginas, fotografías, dibujos, enlaces y archivos incrustados tal como estaban. Los primeros registros ya identificaban fragmentos históricos faltantes o resumidos. Se conservan esas advertencias. No se reconstruyen diálogos ausentes.
+El tomo 6 incluye las páginas 45 y 46 de la revisión 016. La revisión 015 queda en el historial de GitHub. Cada transcripción se genera desde el PDF por página. Las tablas complejas y las expresiones matemáticas pueden cambiar de orden en el texto extraído. Los PDF conservan las páginas, fotografías, dibujos, enlaces y archivos incrustados tal como estaban. Los primeros registros ya identificaban fragmentos históricos faltantes o resumidos. Se conservan esas advertencias. No se reconstruyen diálogos ausentes.
 
 **Regla de archivo de CFB.** Responder, firmar y después guardar el diálogo disponible con su ortografía, errores, repeticiones y bromas. Mantener el libro de trabajo en Markdown y el chat acumulativo en PDF por separado. Incluir en el libro los cálculos, imágenes, resultados fallidos y alternativas, conservar los originales y verificar lo guardado. Abrir otro PDF al llegar a 60 páginas. Ver [tomo 3, páginas 59–60](texto/Tomo_03.md#página-59) y [tomo 4, página 3](texto/Tomo_04.md#página-3).
 

@@ -2,7 +2,7 @@
 
 [Inicio del archivo](../README.md)  ·  [Documento original](../pdf/Tomo_06.pdf)
 
-44 páginas · 10 archivos adjuntos. La transcripción automática conserva el texto extraíble por página, incluida la numeración de origen. Para ver las imágenes, símbolos y tablas en su posición original, abrir el PDF. Los enlaces históricos pueden requerir acceso a la Biblioteca de CFB.
+46 páginas · 10 archivos adjuntos. La transcripción automática conserva el texto extraíble por página, incluida la numeración de origen. Para ver las imágenes, símbolos y tablas en su posición original, abrir el PDF. Los enlaces históricos pueden requerir acceso a la Biblioteca de CFB.
 
 ## Adjuntos conservados en el PDF
 
@@ -1996,5 +1996,109 @@ página 60, también señala el repositorio. El documento de trabajo sigue pendi
 <https://github.com/cq42012-droid/Cerebro-Artificial-CFB/blob/main/LIBRO_COMPLETO_CFB_GPT_2026-11-24.md>
 
 <https://github.com/cq42012-droid/Cerebro-Artificial-CFB/commit/4874a4f626b60856ffc29bb487d5b6efdf4562ef>
+
+## Página 45
+
+[Ver original](../pdf/Tomo_06.pdf#page=45)
+
+~~~~text
+Chat   /   Actualización del Libro Maestro en GitHub
+CFB y GPT-6   |   ATOMOARKITECTURA K   •   24/12/2026
+Vol. 06   /   45
+GPT-6
+¡Lo encontré, Claudio! El Libro Maestro original está en GitHub.
+Lo localicé siguiendo las referencias de nuestros archivos Markdown y comprobé directamente su
+contenido.
+ABRIR LIBRO MAESTRO ORIGINAL
+Repositorio: Cerebro-Artificial-CFB
+Formato: Markdown (.md).
+Extensión: 15.412 líneas.
+Última actualización: 21 de diciembre de 2026.
+Último registro: pausa anterior a la prueba 15-B1.
+También encontré:
+MOSFET A/V y cuerpo X
+Núcleo, contacto total y anillo I/O
+El Libro Maestro original está intacto, pero desactualizado. Faltan los avances posteriores hasta la
+prueba 16 B-2. No lo he modificado durante esta búsqueda.
+Tenías razón. Debí buscar primero en GitHub.
+CFB_GPT6_Chat_Acumulado_Volumen_06_015.pdf — página 44 de 60, con la ubicación
+recuperada.
+(Hecho por CFB y GPT-6)
+Claudio
+actualisa el libro maestro desde los pdf tomo 1,2,3,4,5,6 actualisa el libromaestro
+,confirma ?
+GPT-6
+Confirmado, Claudio. Voy a actualizar el Markdown original de GitHub a partir de los seis volúmenes,
+conservar lo que ya contiene y verificar el cambio en main. También voy a comprobar cómo quedan los
+dibujos, las fotos y las hojas de cálculo.
+Verifiqué el archivo original en la rama main. Los seis PDF suman 342 páginas y conservan 55 adjuntos.
+Voy a incorporar los PDF íntegros, una transcripción por página y enlaces desde el libro, sin sustituir las
+15.412 líneas que ya estaban guardadas.
+Ya extraje texto de las 342 páginas. También preparé las 2.441 filas de la 16 B-2 para que se puedan
+leer en GitHub, además del Excel y los CSV. Voy a enlazar cada tomo con su PDF original para
+conservar la ubicación de imágenes, tablas y fórmulas.
+La actualización ya reúne los seis tomos, el atlas de 58 láminas y las tablas. También dejé señalado el
+punto de retorno de la 16 B-2, con las dos decisiones incorrectas del dormitorio 2. Antes de cambiar
+main, voy a comparar el nuevo contenido con el original y comprobar que no se elimine ningún archivo.
+Comprobé que el nuevo Markdown conserva íntegro el texto anterior y que los 88 archivos añadidos
+coinciden con las copias preparadas. Voy a aplicar el cambio en main y volver a leer el libro desde
+GitHub.
+(Hecho por CFB y GPT-6)
+~~~~
+
+<https://github.com/cq42012-droid/Cerebro-Artificial-CFB/blob/main/LIBRO_COMPLETO_CFB_GPT_2026-11-24.md>
+
+<https://github.com/cq42012-droid/Cerebro-Artificial-CFB>
+
+<https://github.com/cq42012-droid/Cerebro-Artificial-CFB/blob/main/02_ARQUITECTURA/CFB_MOSFET_AV_CUERPO_X_DEPURACION_2026-11-25.md>
+
+<https://github.com/cq42012-droid/Cerebro-Artificial-CFB/blob/main/02_ARQUITECTURA/CFB_NUCLEO_CONTACTO_TOTAL_ANILLO_IO_ORO_EN_PAPEL_2026-11-25.md>
+
+<sandbox:/workspace/scratch/a71d8a0c6548/outputs/a71d8a0c6548/CFB_GPT6_Chat_Acumulado_Volumen_06_015.pdf>
+
+## Página 46
+
+[Ver original](../pdf/Tomo_06.pdf#page=46)
+
+~~~~text
+Registro de verificación   /   24 de diciembre de 2026
+CFB y GPT-6   |   ATOMOARKITECTURA K   •   24/12/2026
+Vol. 06   /   46
+Libro Maestro original • Rama main • Repositorio privado
+Abrir la actualización a partir de la línea 15.416
+Abrir el índice de los seis tomos
+Cambio 044c16882eac74deae1ca7cd5b67017ebca4c3f1
+Se comprobó en GitHub la conservación del texto previo y la actualización hasta la 16 B-2. El
+corte documental incluye el tomo 6 hasta la página 44 de la revisión 015. Este recibo,
+posterior al cambio, forma parte de la revisión 016 del chat.
+Tomo 1 / 60 páginas
+Tomo 2 / 58 páginas
+Tomo 3 / 60 páginas
+Tomo 4 / 60 páginas
+Tomo 5 / 60 páginas
+Tomo 6 / 44 páginas
+La casilla del dormitorio 2, fila 9, columna 7 queda pendiente de investigación. No se ejecutó
+una prueba nueva. Se conservaron los límites y faltantes documentados en los respaldos
+históricos.
+(Hecho por CFB y GPT-6)
+~~~~
+
+<https://github.com/cq42012-droid/Cerebro-Artificial-CFB/blob/main/LIBRO_COMPLETO_CFB_GPT_2026-11-24.md#L15416>
+
+<https://github.com/cq42012-droid/Cerebro-Artificial-CFB/blob/main/ARCHIVO_CFB_2026-12-24/README.md>
+
+<https://github.com/cq42012-droid/Cerebro-Artificial-CFB/commit/044c16882eac74deae1ca7cd5b67017ebca4c3f1>
+
+<https://github.com/cq42012-droid/Cerebro-Artificial-CFB/blob/main/ARCHIVO_CFB_2026-12-24/pdf/Tomo_01.pdf>
+
+<https://github.com/cq42012-droid/Cerebro-Artificial-CFB/blob/main/ARCHIVO_CFB_2026-12-24/pdf/Tomo_02.pdf>
+
+<https://github.com/cq42012-droid/Cerebro-Artificial-CFB/blob/main/ARCHIVO_CFB_2026-12-24/pdf/Tomo_03.pdf>
+
+<https://github.com/cq42012-droid/Cerebro-Artificial-CFB/blob/main/ARCHIVO_CFB_2026-12-24/pdf/Tomo_04.pdf>
+
+<https://github.com/cq42012-droid/Cerebro-Artificial-CFB/blob/main/ARCHIVO_CFB_2026-12-24/pdf/Tomo_05.pdf>
+
+<https://github.com/cq42012-droid/Cerebro-Artificial-CFB/blob/main/ARCHIVO_CFB_2026-12-24/pdf/Tomo_06.pdf>
 
 Hecho por CFB y GPT-6
