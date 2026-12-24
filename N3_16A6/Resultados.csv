@@ -1,0 +1,8 @@
+﻿orden,escenario,objetivo_m2,limpio_m2,pendiente_m2,porcentaje,movidos,K1
+Limpiar la casa,Fijo,81.0,64.125,16.875,79.17,0,Mantener
+Limpiar la casa,Asistido,81.0,72.9375,8.0625,90.05,11,Mantener
+Limpiar la casa,Secuencia,81.0,78.9375,2.0625,97.45,13,Mantener
+Limpiar la casa,Fallo,81.0,75.9375,5.0625,93.75,12,Mantener
+Limpiar la casa,TV_libre,81.0,80.6875,0.3125,99.61,14,Mantener
+Limpiar la casa,Repaso,81.0,79.25,1.75,97.84,13,Mantener
+Limpiar la casa,Completo,81.0,81.0,0.0,100.0,14,Cerrar

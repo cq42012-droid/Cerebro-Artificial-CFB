@@ -1,0 +1,15 @@
+﻿orden,objeto,ambiente,dx_m,dy_m,huella_m2,pendiente_m2,decision
+Limpiar la casa,Cama 1,Dormitorio 1,0.0,2.0,3.0,0.0,Desplazado y repuesto
+Limpiar la casa,Escritorio 1,Dormitorio 1,0.0,0.75,0.9375,0.0,Desplazado y repuesto
+Limpiar la casa,Caja 1,Dormitorio 1,0.0,-0.75,0.9375,0.0,Desplazado y repuesto
+Limpiar la casa,Juguete 1,Dormitorio 1,0.25,0.0,0.0625,0.0,Desplazado y repuesto
+Limpiar la casa,Cama 2,Dormitorio 2,0.0,2.0,3.0,0.0,Desplazado y repuesto
+Limpiar la casa,Escritorio 2,Dormitorio 2,0.0,0.75,0.9375,0.0,Desplazado y repuesto
+Limpiar la casa,Caja 2,Dormitorio 2,0.0,-0.75,0.9375,0.0,Desplazado y repuesto
+Limpiar la casa,Juguete 2,Dormitorio 2,0.25,0.0,0.0625,0.0,Desplazado y repuesto
+Limpiar la casa,Sofá grande,Sala,0.0,1.0,2.5,0.0,Desplazado y repuesto
+Limpiar la casa,Cómoda TV,Sala,0.0,0.0,1.75,1.75,TV y cables sin verificar
+Limpiar la casa,Escritorio sala,Sala,0.0,-0.75,0.75,0.0,Desplazado y repuesto
+Limpiar la casa,Juguete 3,Sala,0.25,0.0,0.0625,0.0,Desplazado y repuesto
+Limpiar la casa,Juguete 4,Sala,0.25,0.0,0.0625,0.0,Desplazado y repuesto
+Limpiar la casa,Caja 3,Cocina,1.25,0.0,0.9375,0.0,Desplazado y repuesto

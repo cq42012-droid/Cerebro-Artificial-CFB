@@ -15512,3 +15512,29 @@ En el corte simulado de 60 segundos, la reserva local sola gastó 1,775 J. Con e
 Los anexos técnicos son reproducciones de consulta. La numeración y las advertencias históricas se conservan. Para los adjuntos de origen se deben abrir los seis PDF del índice con un lector compatible.
 
 **(Hecho por CFB y GPT-6)**
+
+## 24/12/2026 · Prueba 16 A-6 · N3 · Limpiar la casa
+
+La orden se conserva en K1 mientras quede una celda pendiente. En este banco K1 es un indicador lógico. El modelo usa reglas y un mapa conocido. La prueba geométrica es independiente del aprendizaje de 16 B-2 y deja abierta aquella validación.
+
+El plano incluye dos dormitorios, sala, cocina pequeña, dos baños y cinco umbrales. Se eligieron dos camas, cuatro juguetes, tres cajas de 1,25 × 0,75 m, un sofá grande, la cómoda de la TV y tres escritorios, uno más pequeño en la sala. El suelo objetivo suma 81 m² tras excluir sanitarios fijos y mesada. El limpiador ocupa 50 × 50 cm. No se midieron consumo, fuerza, calor ni capacidad física para arrastrar muebles.
+
+![Plano de resultados por objeto y sala](N3_16A6/Plano.png)
+
+| Escenario | m² cubiertos | Objetos movidos | Cobertura | Orden |
+|---|---:|---:|---:|---|
+| Sin mover | 64,125 | 0 | 79,17 % | Mantener |
+| Uno por uno | 72,9375 | 11 | 90,05 % | Mantener |
+| Cajas antes de camas | 78,9375 | 13 | 97,45 % | Mantener |
+| Bloqueo de la cama 2 | 75,9375 | 12 | 93,75 % | Mantener |
+| TV retirada sin repaso | 80,6875 | 14 | 99,61 % | Mantener |
+| Repaso con TV instalada | 79,25 | 13 | 97,84 % | Mantener |
+| Repaso con TV y cables ya retirados | 81 | 14 | 100 % | Cerrar |
+
+Apartar cada caja del dormitorio 1,25 m todavía impedía mover la cama. Con 2,50 m de desplazamiento lateral se liberó el recorrido y fue posible mover ambas camas por turno. En cocina, atender únicamente la huella de la caja dejó cinco celdas entre la caja y la pared. Revisar todo el suelo accesible antes de reponer cada objeto recuperó 0,3125 m². La cómoda ocupa los últimos 1,75 m². En la escena principal queda pendiente hasta verificar la TV. El ensayo ideal supone que otra intervención ya retiró la TV y los cables. No se entrenó una IA para hacerlo.
+
+[Informe con plano y resultados](N3_16A6/N3_16A6.pdf) · [Código](N3_16A6/N3.py) · [Resultados](N3_16A6/Resultados.csv) · [Movimientos](N3_16A6/Repaso_acciones.csv) · [Ambientes](N3_16A6/Repaso_ambientes.csv) · [Banco reproducible y recorridos](N3_16A6/N3_16A6_banco.zip)
+
+El banco se volvió a ejecutar desde el ZIP y se verificaron sus 29 CSV. [Tomo 6, revisión 017, 56 páginas](N3_16A6/CFB_GPT6_Chat_Acumulado_Volumen_06_017.pdf). El diálogo transcrito continúa en la página 47 hasta la firma previa al guardado. El informe ocupa las páginas 54 a 56. El PDF histórico de 404 páginas permanece en su corte anterior.
+
+**(Hecho por CFB y GPT-6)**
