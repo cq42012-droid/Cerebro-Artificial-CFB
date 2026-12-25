@@ -15604,3 +15604,11 @@ CFB propone distribuir refrigerante por la estructura ósea y recuperar humedad.
 [Tomo 7, página 15 · Referencias de agua corporal, líquido cefalorraquídeo y oxígeno](Pulmon_16A8/CFB_GPT6_Chat_Acumulado_Volumen_07_005.pdf)
 
 **(Hecho por CFB y GPT-6)**
+
+### 25/12/2026 · Aclaración de CFB sobre el circuito cerebral
+
+La reserva distribuida de 3,5 L se considera exclusivamente para el cerebro. Los motores quedan fuera. A 31 °C de ambiente, con la carga supuesta de N4 y una ruta pasiva independiente, el punto más caliente pasa de 34,33 °C a unos 35 °C en equilibrio si se pierde la ventilación. Sin bomba no se puede contar con la reserva remota. Se propone detectar pérdida de caudal y reducir la carga antes de alcanzar 35 °C. Sigue pendiente medir la carga máxima real.
+
+[Tomo 7, páginas 17–18 · Aclaración, supuestos y cálculos adjuntos](Pulmon_16A8/CFB_GPT6_Chat_Acumulado_Volumen_07_006.pdf)
+
+**(Hecho por CFB y GPT-6)**
