@@ -15668,3 +15668,13 @@ El filtro limpio restablece el caudal por diseño. La retención ideal de partí
 [Informe](Prueba_17/Prueba_17.pdf) · [Código](Prueba_17/Prueba17.py) · [Resultados](Prueba_17/Resultados.csv) · [Banco](Prueba_17/Prueba_17_banco.zip) · [Tomo 7, revisión 010](Prueba_17/CFB_GPT6_Chat_Acumulado_Volumen_07_010.pdf)
 
 **(Hecho por CFB y GPT-6)**
+
+## 25/12/2026 · 17A · Activación del 75 % y coste térmico
+
+En N4 se asignaron 6.435 unidades activas y 2.145 en espera en 858 grupos. La carga se representa mediante potencia, sin simulación de aprendizaje. Se mantiene la reserva cerebral de 3,5 L y se añade al agua el calor de la bomba y la ventilación, con presiones y rendimientos hipotéticos. Se eligió el mínimo consumo entre 451 combinaciones por condición, exigiendo un salto del agua de hasta 0,10 °C y un pico de equilibrio de hasta 34,5 °C.
+
+A 31 °C de ambiente se seleccionaron 73 pulsos y 15 respiraciones por minuto. La energía diaria fue 7,08 Wh, de los que 6,085 Wh corresponden a electrónica. El pico a 24 h es 33,82 °C y en equilibrio 34,01 °C. A 31,5 °C se requieren 73/17. Con 32 °C no se conserva el margen de medio grado. A plena actividad y 31 °C, 92/15 da 34,88 °C. Falta medir la potencia de los auxiliares y validar los umbrales.
+
+[Informe y gráfico](Prueba_17A/Prueba_17A.pdf) · [Código](Prueba_17A/Prueba17A.py) · [Escenarios](Prueba_17A/Escenarios.csv) · [Banco](Prueba_17A/Prueba_17A_banco.zip) · [Tomo 7, revisión 011](Prueba_17A/CFB_GPT6_Chat_Acumulado_Volumen_07_011.pdf)
+
+**(Hecho por CFB y GPT-6)**
