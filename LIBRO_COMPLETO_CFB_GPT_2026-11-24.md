@@ -15596,3 +15596,11 @@ A 300 K el hierro conduce unas 131 veces mejor que el agua quieta. Para 0,5 litr
 [Propiedades a 300 K, tabla A-19](https://engineering.purdue.edu/ME300/Spring%202020/ME%20300%20Property%20Table%209ed.pdf#page=36) · [Tomo 7, página 13](Pulmon_16A8/CFB_GPT6_Chat_Acumulado_Volumen_07_004.pdf)
 
 **(Hecho por CFB y GPT-6)**
+
+### 25/12/2026 · Reserva distribuida de 3,5 L
+
+CFB propone distribuir refrigerante por la estructura ósea y recuperar humedad. Los 3,5 L son una hipótesis para el androide. Con 2 °C de margen y 50 W netos, esa masa de agua bien mezclada absorbe 29.260 J durante unos 585 s. En circuito cerrado se reponen solo pérdidas. A 12,5 L/min de aire con 10 g/m³ de vapor y 50 % de captación se obtendrían unos 90 mL/día, sin descontar el coste de la condensación.
+
+[Tomo 7, página 15 · Referencias de agua corporal, líquido cefalorraquídeo y oxígeno](Pulmon_16A8/CFB_GPT6_Chat_Acumulado_Volumen_07_005.pdf)
+
+**(Hecho por CFB y GPT-6)**
