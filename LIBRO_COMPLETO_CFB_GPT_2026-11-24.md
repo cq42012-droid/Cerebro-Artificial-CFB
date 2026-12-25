@@ -15656,3 +15656,15 @@ Se propone conectar cada oreja al cráneo mediante un puente térmico independie
 [Tomo 7, página 31](Atlas_AV/CFB_GPT6_Chat_Acumulado_Volumen_07_009.pdf)
 
 **(Hecho por CFB y GPT-6)**
+
+## 25/12/2026 · Prueba 17 · Circulación, ventilación, filtrado y orejas
+
+CFB propuso las orejas como detectores térmicos ambientales y disipadores. Para que el calor del cráneo no domine la lectura se proponen sondas separadas, una aislada en el borde y otra en el disipador. El aparato digestivo, la lubricación y los sensores musculares quedan para otra etapa.
+
+Se ejecutaron doce escenarios de 24 horas simuladas sobre N4, con 3,5 L exclusivos para el cerebro. A 31 °C el máximo nominal fue 34,37 °C con 93 pulsos y 21 respiraciones por minuto. Al perder ventilación a las 12 horas, el límite de 34,5 °C llegó 9 h 30 min 10 s después con orejas y 7 h 36 min 40 s después sin ellas. La alarma fue inmediata. La diferencia depende de resistencias y masas supuestas. Si el corazón se detiene se inhibe el cálculo en el modelo, sin segunda bomba.
+
+El filtro limpio restablece el caudal por diseño. La retención ideal de partículas se calculó aparte. No hay medición de contaminantes ni química real. Una carga adicional hipotética de 0,30 W causó limitación a las 9 h y 30 s. La potencia de los auxiliares es una incertidumbre crítica.
+
+[Informe](Prueba_17/Prueba_17.pdf) · [Código](Prueba_17/Prueba17.py) · [Resultados](Prueba_17/Resultados.csv) · [Banco](Prueba_17/Prueba_17_banco.zip) · [Tomo 7, revisión 010](Prueba_17/CFB_GPT6_Chat_Acumulado_Volumen_07_010.pdf)
+
+**(Hecho por CFB y GPT-6)**
