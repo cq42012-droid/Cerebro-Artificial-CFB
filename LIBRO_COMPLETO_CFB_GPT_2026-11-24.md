@@ -15558,3 +15558,13 @@ Hubo 171.600 copias nominales correctas en 20 ensayos. Con ruido doble fallaron 
 [Tomo 6 cerrado, páginas 59 y 60](N4_16A7/CFB_GPT6_Chat_Acumulado_Volumen_06_019.pdf) · [Banco completo](N4_16A7/N4_16A7.zip) · [Código](N4_16A7/N4.py) · [Ensayos](N4_16A7/Ensayos.csv). Continuar en el tomo 7.
 
 **(Hecho por CFB y GPT-6)**
+
+## 25/12/2026 · 16 A-8 · Respiración artificial y refrigeración
+
+El refrigerante interno retorna al cerebro por un circuito cerrado. Un intercambiador entrega calor al aire exterior sin mezclarlo con el gas de los sectores. La respiración de 25 ciclos por minuto implica 2,4 s por ciclo. Con 0,5 L por ciclo circulan 12,5 L/min.
+
+Se conservan 319,61 mW de la 16 A-7 y la vía de enfriamiento original. Se añade en paralelo una conductancia estimada de 0,1475 W/K, suponiendo 60 % de aprovechamiento. La temperatura máxima de equilibrio baja de 31,01 a 30,33 °C con aire a 27 °C. Con aire a 32 °C todavía alcanza 35,33 °C. Si el paso de calor local mejora de 80 a 64 K/W se proyectan 34,85 °C, margen insuficiente para asegurar el funcionamiento. Faltan caudal de refrigerante, consumo de bomba y validación física.
+
+[Tomo 7 · diálogo y esquema](Pulmon_16A8/CFB_GPT6_Chat_Acumulado_Volumen_07_001.pdf) · [Cálculo](Pulmon_16A8/Pulmon.py) · [30 escenarios](Pulmon_16A8/Pulmon.csv)
+
+**(Hecho por CFB y GPT-6)**
