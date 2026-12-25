@@ -15546,3 +15546,15 @@ CFB pidió parar aquí. La orden «limpiar la casa» sigue pendiente en K1. Al r
 [Tomo 6, revisión 018 · 58 de 60 páginas](N3_16A6/CFB_GPT6_Chat_Acumulado_Volumen_06_018.pdf) · El plano y el cierre del diálogo están en las páginas 57 y 58.
 
 **(Hecho por CFB y GPT-6)**
+
+## 25/12/2026 · 16 A-7 · N4 conecta los seis pisos con N3
+
+Los 858 grupos de diez se reparten en 36 sectores. P1 a P6 tienen respectivamente 6.000, 600, 180, 600, 600 y 600 unidades. El cuerpo X extrae el pulso. El núcleo admite el dato con margen y los grupos votan. Las seis rutas deben confirmar la orden antes de ejecutar el plan de limpieza sobre el mapa conocido. El escenario no entrena una red ni simula músculos.
+
+Se eligieron 510 mV y 1.300 µV de señal. El margen mínimo sobre 475 mV fue 8,544 mV. Con 27 °C de ambiente y 319,61 mW estimados se proyectan 29,35 °C a cinco minutos y 31,01 °C en equilibrio. A 32 °C se bloquearía el arranque porque la proyección supera 35 °C a los 494 s. No son mediciones físicas.
+
+Hubo 171.600 copias nominales correctas en 20 ensayos. Con ruido doble fallaron 27.390 copias, pero la votación conservó la orden. El corte del sector 3 derecho del piso 1 impidió la autorización. El plan normal dejó 1,75 m² pendientes bajo la cómoda. K1 conserva la orden. Falta evaluar la ruta alternativa y el consumo real.
+
+[Tomo 6 cerrado, páginas 59 y 60](N4_16A7/CFB_GPT6_Chat_Acumulado_Volumen_06_019.pdf) · [Banco completo](N4_16A7/N4_16A7.zip) · [Código](N4_16A7/N4.py) · [Ensayos](N4_16A7/Ensayos.csv). Continuar en el tomo 7.
+
+**(Hecho por CFB y GPT-6)**
