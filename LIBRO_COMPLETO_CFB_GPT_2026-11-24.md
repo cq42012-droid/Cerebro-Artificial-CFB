@@ -15568,3 +15568,13 @@ Se conservan 319,61 mW de la 16 A-7 y la vía de enfriamiento original. Se añad
 [Tomo 7 · diálogo y esquema](Pulmon_16A8/CFB_GPT6_Chat_Acumulado_Volumen_07_001.pdf) · [Cálculo](Pulmon_16A8/Pulmon.py) · [30 escenarios](Pulmon_16A8/Pulmon.csv)
 
 **(Hecho por CFB y GPT-6)**
+
+## 25/12/2026 · Refrigeración del cuerpo y del cerebro A/V
+
+CFB propone extender la red de gas bajo la piel para repartir el calor de los motores por todo el cuerpo. La propuesta separa el retorno corporal del refrigerante cerebral. Este último intercambia calor con el aire en el tórax. La red corporal, con bomba abdominal y ramas por extremidad, cede calor por la superficie. La piel a 35 °C es una meta de diseño. A 35 °C de aire la convección deja de extraer calor de esa superficie y por encima de esa temperatura el flujo se invierte. Falta medir la carga de motores y bombas, caudal, ropa y ambiente. El modelo cerebral de la 16 A-8 no cubre estas cargas.
+
+![Diseño conceptual de los dos circuitos](Pulmon_16A8/Cuerpo_AV.png)
+
+[Tomo 7 · revisión 002, imagen en la página 6 y explicación en la 7](Pulmon_16A8/CFB_GPT6_Chat_Acumulado_Volumen_07_002.pdf)
+
+**(Hecho por CFB y GPT-6)**
