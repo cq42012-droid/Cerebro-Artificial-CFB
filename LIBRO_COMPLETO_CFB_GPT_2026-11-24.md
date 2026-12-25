@@ -15646,3 +15646,13 @@ Los canales superficiales y depósitos de las extremidades requieren aislamiento
 [Atlas de cinco páginas](Atlas_AV/Atlas_AV_Proteccion_Cerebral.pdf) · [Tomo 7, revisión 008](Atlas_AV/CFB_GPT6_Chat_Acumulado_Volumen_07_008.pdf)
 
 **(Hecho por CFB y GPT-6)**
+
+### 25/12/2026 · Orejas disipadoras y protección autónoma
+
+CFB asigna al corazón la circulación, a los pulmones la ventilación y a los riñones el filtrado y la reposición de pérdidas. La segunda bomba solo sería respaldo de circulación. El informe de la red de la columna pasa al cerebelo artificial y al cerebro. En paralelo, el corte térmico debe poder actuar por sí mismo. Es una arquitectura propuesta para Adán y Eva.
+
+Se propone conectar cada oreja al cráneo mediante un puente térmico independiente del bombeo. A 33 °C superficiales, con 80 cm² entre ambas y 5 W/(m²·K) supuestos, la convección daría 0,24 W a 27 °C de aire y 0,04 W a 32 °C. A 35 °C entrarían 0,08 W. No hay validación física.
+
+[Tomo 7, página 31](Atlas_AV/CFB_GPT6_Chat_Acumulado_Volumen_07_009.pdf)
+
+**(Hecho por CFB y GPT-6)**
