@@ -15578,3 +15578,13 @@ CFB propone extender la red de gas bajo la piel para repartir el calor de los mo
 [Tomo 7 · revisión 002, imagen en la página 6 y explicación en la 7](Pulmon_16A8/CFB_GPT6_Chat_Acumulado_Volumen_07_002.pdf)
 
 **(Hecho por CFB y GPT-6)**
+
+## 25/12/2026 · 16 A-9 · Reserva en las costillas y circulación líquida
+
+CFB propone usar las costillas como acumulador y una red líquida como circulación corporal. El agua recircula en conductos cerrados desde la reserva costal hasta las placas de los motores. El retorno se reparte entre la piel y un intercambiador torácico. El circuito cerebral queda independiente. Un filtro y un separador de burbujas complementan el depósito. Combustible, residuos y agua de reposición se gestionan por separado.
+
+Ejemplo hipotético de 50 W térmicos. Para un aumento de 2 °C hacen falta 0,359 L/min de agua. Medio litro sin disipación absorbe 4.180 J al subir 2 °C, unos 84 segundos. A 25 ciclos/min, con agua a 35 °C y ambiente a 27 °C, el pulmón del modelo anterior podría evacuar 1,18 W si recibiera todo el aire. Los 48,82 W restantes requieren otra salida. La glucosa como fuente eléctrica queda por investigar y no puede contarse como refrigerante.
+
+[Tomo 7 · páginas 8 a 10, con esquema y referencias](Pulmon_16A8/CFB_GPT6_Chat_Acumulado_Volumen_07_003.pdf) · [Cálculos](Pulmon_16A8/Balance.py) · [Escenarios](Pulmon_16A8/Balance.csv)
+
+**(Hecho por CFB y GPT-6)**
