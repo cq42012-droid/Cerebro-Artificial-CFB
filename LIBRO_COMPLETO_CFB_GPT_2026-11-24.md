@@ -15612,3 +15612,13 @@ La reserva distribuida de 3,5 L se considera exclusivamente para el cerebro. Los
 [Tomo 7, páginas 17–18 · Aclaración, supuestos y cálculos adjuntos](Pulmon_16A8/CFB_GPT6_Chat_Acumulado_Volumen_07_006.pdf)
 
 **(Hecho por CFB y GPT-6)**
+
+## 25/12/2026 · 16 A-10 · Pulso, respiración y estado del refrigerante
+
+CFB propone adaptar el bombeo al esfuerzo y reservar una segunda bomba para emergencias. Se compararon 3.608 combinaciones en ocho escenarios. Con 0,5 mL por impulso y 0,5 L por respiración, desde 70 y 15 en reposo se pasa a 92 y 15 a carga nominal con 27 °C de ambiente y a 93 y 21 con 31 °C. Se minimiza la suma de aumentos relativos con límites provisionales de 0,10 °C por paso de agua y 34,5 °C en la estimación con margen. No se optimiza consumo real ni se prescribe un ritmo humano.
+
+La rama renal controla partículas, caudal, presión, pH y conductividad. La rama de gas se mantiene sellada y se controla por pureza, humedad y fugas. Ningún plazo de cambio queda validado. Ante pérdida de caudal se requiere una ruta independiente o reducción de carga.
+
+[Tomo 7, páginas 19–21](Pulmon_16A8/CFB_GPT6_Chat_Acumulado_Volumen_07_007.pdf) · [Código](Pulmon_16A8/Ritmos.py) · [Tabla](Pulmon_16A8/Ritmos.csv)
+
+**(Hecho por CFB y GPT-6)**
