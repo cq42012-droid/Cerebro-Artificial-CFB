@@ -15588,3 +15588,11 @@ Ejemplo hipotético de 50 W térmicos. Para un aumento de 2 °C hacen falta 0,35
 [Tomo 7 · páginas 8 a 10, con esquema y referencias](Pulmon_16A8/CFB_GPT6_Chat_Acumulado_Volumen_07_003.pdf) · [Cálculos](Pulmon_16A8/Balance.py) · [Escenarios](Pulmon_16A8/Balance.csv)
 
 **(Hecho por CFB y GPT-6)**
+
+### 25/12/2026 · Conducir calor y transportarlo con agua
+
+A 300 K el hierro conduce unas 131 veces mejor que el agua quieta. Para 0,5 litros y 2 °C de aumento, el agua absorbe 4.164 J y el hierro 3.518 J. El hierro pesa 3,935 kg frente a 0,498 kg de agua. Se propone estudiar placas de aluminio en contacto térmico con los motores y canales de agua sellados hasta la piel. La salida al aire depende también del área, la ropa y el ambiente.
+
+[Propiedades a 300 K, tabla A-19](https://engineering.purdue.edu/ME300/Spring%202020/ME%20300%20Property%20Table%209ed.pdf#page=36) · [Tomo 7, página 13](Pulmon_16A8/CFB_GPT6_Chat_Acumulado_Volumen_07_004.pdf)
+
+**(Hecho por CFB y GPT-6)**
