@@ -15622,3 +15622,27 @@ La rama renal controla partículas, caudal, presión, pH y conductividad. La ram
 [Tomo 7, páginas 19–21](Pulmon_16A8/CFB_GPT6_Chat_Acumulado_Volumen_07_007.pdf) · [Código](Pulmon_16A8/Ritmos.py) · [Tabla](Pulmon_16A8/Ritmos.csv)
 
 **(Hecho por CFB y GPT-6)**
+
+## 25/12/2026 · Atlas A/V · Protección cerebral autónoma
+
+> El cerebro no debería depender de su capacidad de pensar para protegerse de un sobrecalentamiento que precisamente le impide pensar.
+
+![Cuerpo completo](Atlas_AV/01_Cuerpo.png)
+
+La propuesta reserva 3,5 L al circuito del cerebro y mantiene separados los motores. El módulo ámbar tiene alimentación propia y recibe las sondas térmicas y la señal de caudal sin depender de los seis pisos.
+
+![Cráneo y tórax](Atlas_AV/02_Craneo.png)
+
+Las sondas vigilan puntos calientes y el retorno. El aire en el tórax queda separado del líquido. Las costillas forman reservas distribuidas.
+
+![Bombas y filtros](Atlas_AV/03_Bombas.png)
+
+Una pérdida de caudal debe activar la reserva, limitar la potencia y confirmar la circulación. Si el calor sigue subiendo, el corte aísla el cálculo y conserva la supervisión y el enfriamiento disponible. Cada rama necesita su propio filtro, válvulas y alimentación. Un filtro común podría bloquear las dos.
+
+![Brazo y pierna](Atlas_AV/04_Extremidades.png)
+
+Los canales superficiales y depósitos de las extremidades requieren aislamiento del calor de los motores y protección contra pinzamientos. Las vistas son conceptuales, sin validación física de tiempos de corte ni caudal.
+
+[Atlas de cinco páginas](Atlas_AV/Atlas_AV_Proteccion_Cerebral.pdf) · [Tomo 7, revisión 008](Atlas_AV/CFB_GPT6_Chat_Acumulado_Volumen_07_008.pdf)
+
+**(Hecho por CFB y GPT-6)**
