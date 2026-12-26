@@ -15846,3 +15846,44 @@ Los originales PNG se conservaron sin modificación. Las páginas del PDF se pre
 [Atlas de piel y microporos](Piel_AV/Atlas_AV_Piel_Microporos.pdf) · [Tomo 7 — revisión 015](Piel_AV/CFB_GPT6_Chat_Acumulado_Volumen_07_015.pdf)
 
 **(Hecho por CFB y GPT-6)**
+
+
+## 26/12/2026 · N5-B · Diferencia térmica cerebro-cuerpo y cierre del Tomo 7
+
+**Mensaje literal de CFB:**
+> el cuerpo es un gran radiador so tenemos casi toda la superficie del cuerpo para reducir drasticamente el calor pero el cerebro deve mantener un lvl minimo si el cuerpo soporta 36 C creo que esa es la temperatura corporal humana , y el cerebro unos 30 C estriamos un poco por encima con unos 35 C de temperatura cerebral y casi 38 a 40 corporea , me podria equivocar con un maximo del 20 % de error mio
+
+Claudio, la idea central es buena: podemos utilizar casi todo el cuerpo como superficie de intercambio térmico. Pero hay que corregir dos valores de referencia y mantener independientes las temperaturas.
+
+1. Temperaturas humanas y artificiales
+
+En un humano, la temperatura corporal habitual es aproximadamente 37 °C, con variaciones. MedlinePlus recoge un intervalo de 36,1 a 37,2 °C. Una temperatura corporal de 38 °C o más suele indicar fiebre. Una investigación de 2022 con 40 adultos sanos estimó una temperatura cerebral media de 38,5 °C mediante espectroscopia por resonancia magnética. Por tanto, los 30 °C no corresponden al valor cerebral humano habitual.
+
+Nuestro cerebro artificial tiene otros materiales y necesidades. El límite de 35 °C sigue siendo una condición de diseño que elegimos, pendiente de validar físicamente.
+
+Zona del androide | Parámetro inicial propuesto para N5-B
+Cerebro artificial | 30–33 °C como objetivo de ensayo.
+Cerebro artificial | 34,5 °C de alerta; 35 °C de corte o limitación.
+Interior corporal | 36–38 °C como escenario de simulación; 40 °C solo como estrés interno.
+Piel exterior | Ensayar 32–34 °C, objetivo táctil provisional, pendiente de comprobar.
+
+2. La gran ventaja y la complicación
+
+Si estimamos una superficie expuesta de 1,7 m², piel a 34 °C, aire a 31 °C y un coeficiente de convección hipotético de 5 W/(m²·K), la capacidad estimada de disipación por convección sería 25,5 W. Es un ejemplo de capacidad térmica a esas temperaturas, no una medición ni una garantía; faltan ropa, humedad, movimiento del aire y el calor del cuerpo.
+
+Pero si el cerebro está a 33 °C y el refrigerante corporal a 38 °C, no puede cederle calor pasivamente. La rama cerebral necesita su propia vía hacia un punto más frío, o refrigeración activa. La evaporación puede ayudar a expulsar calor incluso cuando el aire está caliente, según las condiciones ambientales.
+
+Tu margen del 20 % queda anotado como incertidumbre de la propuesta. Para la temperatura utilizaremos diferencias en grados Celsius, no porcentajes sobre su escala.
+
+N5-B debe comprobar la separación de los dos circuitos y el balance térmico de toda la superficie corporal, con humedad, consumo, evaporación y carga mecánica. No hemos ejecutado ese ensayo todavía.
+
+Fuentes: MedlinePlus, Temperatura corporal normal; Rzechorzek y colaboradores (2022), A daily temperature rhythm in the human brain predicts survival after brain injury, Brain; https://pubmed.ncbi.nlm.nih.gov/35691613/.
+
+(Hecho por CFB y GPT-6)
+
+
+[Temperatura corporal normal — MedlinePlus](https://medlineplus.gov/spanish/ency/article/001982.htm) · [Termometría cerebral — Rzechorzek et al. 2022](https://pubmed.ncbi.nlm.nih.gov/35691613/).
+
+[Cierre del Tomo 7 — 60 páginas](Piel_AV/CFB_GPT6_Chat_Acumulado_Volumen_07_016_FINAL.pdf) · Próximo volumen 8. La propuesta térmica todavía no se ha ensayado en N5-B.
+
+**(Hecho por CFB y GPT-6)**
