@@ -15887,3 +15887,47 @@ Fuentes: MedlinePlus, Temperatura corporal normal; Rzechorzek y colaboradores (2
 [Cierre del Tomo 7 — 60 páginas](Piel_AV/CFB_GPT6_Chat_Acumulado_Volumen_07_016_FINAL.pdf) · Próximo volumen 8. La propuesta térmica todavía no se ha ensayado en N5-B.
 
 **(Hecho por CFB y GPT-6)**
+
+
+## 26/12/2026 · Tomo 8 · N5-B · Red térmica neuronal y corporal
+
+**Mensaje literal de CFB:**
+> 34 W de disipasion no es nada , mejor dicho es mucho pero una red compleja de neuronas asumiendo que el refrigerante rodea las neuronas atraves de los espasios que dejan las conecciones de neurona a neurona como atomoespasios mas los gases de enfriamiento mas la piel como radiadores mas pulmones mas riniones a esto sumamos los likidos refrigerantes de la sangre y electrolitos cutaneos y subcutaneos con micro capilares sanguineos epidermicos
+
+Claudio, aquí estás ampliando la refrigeración desde la neurona hasta toda la superficie del cuerpo.
+
+Los 34 W de la prueba interactiva anterior eran una capacidad hipotética de convección con piel a 34 °C, ambiente a 30 °C, 1,7 m² expuestos y un coeficiente de 5 W/(m²·K). No era una medición del androide. Comparada con los 0,72 W del escenario N5, sería unas 47 veces esa potencia, pero todavía falta el consumo real de todas las neuronas, los músculos, los motores y el resto del cuerpo.
+
+1. Red térmica desde dentro hacia fuera.
+
+| Escala | Elemento | Función |
+| Neurona | Cuerpo X y núcleo | Ceder calor por superficies aisladas a los conductos próximos. |
+| Grupos neuronales | Atomoespacios y microcanales | Reservar caminos de circulación y comparar conductividad y presión. |
+| Sector, piso y hemisferio | Ramificaciones y gases | Recoger el calor y dirigirlo al circuito cerebral cerrado; gases por evaluar. |
+| Cuerpo | Corazón, líquidos y microcapilares | Distribuir calor hacia intercambiadores y piel. |
+| Exterior | Pulmones, piel y microporos | Expulsar calor mediante ventilación, convección, radiación y evaporación. |
+| Mantenimiento | Riñones artificiales | Filtrar y controlar el estado de los líquidos y electrolitos. |
+
+Si los atomoespacios fueran de tamaño atómico real, no podemos dar por supuesta la circulación convencional de un líquido. Debemos determinar qué tamaño permite una red de microcanales sin perjudicar contactos superficie-superficie del cuerpo X, su aislamiento ni el volumen disponible.
+
+Encontré un antecedente directamente relacionado: van Erp y colaboradores, publicado en Nature (2020), fabricaron electrónica con una red de microcanales integrada en el semiconductor. También IBM investigó la refrigeración entre capas de chips apilados. Estos resultados respaldan el principio de acercar el refrigerante a la fuente térmica, aunque no validan una neurona esférica de nuestra arquitectura.
+
+2. Una sola cuenta de energía.
+
+El gas y los líquidos pueden transportar calor; los intercambiadores lo transfieren; el corazón mueve los fluidos; los riñones mantienen su calidad. La piel y la ventilación son vías de salida al ambiente. No sumaremos cada transferencia intermedia como si todas fueran disipación adicional del mismo calor.
+
+Para N5-B contabilizaremos potencia cerebral y corporal, potencia de bombas, calor neto evacuado por piel y ventilación, agua evaporada, temperaturas por sector y energía acumulada. Usaremos rutas paralelas de refrigeración y mantendremos el cerebro protegido por su circuito independiente por debajo de 35 °C, incluso si otros componentes internos alcanzan 38 °C. Los gases, electrolitos y líquido ferroso siguen siendo candidatos sin eficiencia medida.
+
+Las vías de refrigeración se complementan: extracción cerca del núcleo, transporte distribuido y salida al ambiente. Ahora debemos comprobar el balance sostenido de toda esa red. La N5-B aún está pendiente de ejecutar.
+
+Referencias: van Erp, R.; Soleimanzadeh, R.; Nela, L.; Kampitsis, G.; Matioli, E. Co-designing electronics with microfluidics for more sustainable cooling. Nature 585, 211–216 (2020). DOI 10.1038/s41586-020-2666-1. https://www.nature.com/articles/s41586-020-2666-1
+Brunschwiler, T.; Sridhar, A.; Ong, C. L.; Schlottig, G. Benchmarking study on the thermal management landscape for three-dimensional integrated circuits: From back-side to volumetric heat removal. ASME Journal of Electronic Packaging (2016). https://research.ibm.com/publications/benchmarking-study-on-the-thermal-management-landscape-for-three-dimensional-integrated-circuits-from-back-side-to-volumetric-heat-removal
+
+(Hecho por CFB y GPT-6)
+
+
+El antecedente de refrigeración integrada en semiconductores no constituye evidencia de circulación de líquido en espacios interatómicos ni de viabilidad física de las neuronas propuestas. El simulador de convección original se conservó en una reproducción funcional HTML con controles y fórmula idénticos a los mostrados en chat, adjunta al PDF.
+
+[Tomo 8, revisión 001](Tomo_08/CFB_GPT6_Chat_Acumulado_Volumen_08_001.pdf) · [Simulador de convección reproducible](Tomo_08/Simulador_conveccion.html)
+
+**(Hecho por CFB y GPT-6)**
