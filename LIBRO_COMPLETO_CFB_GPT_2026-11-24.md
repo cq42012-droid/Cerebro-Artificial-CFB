@@ -15678,3 +15678,38 @@ A 31 °C de ambiente se seleccionaron 73 pulsos y 15 respiraciones por minuto. L
 [Informe y gráfico](Prueba_17A/Prueba_17A.pdf) · [Código](Prueba_17A/Prueba17A.py) · [Escenarios](Prueba_17A/Escenarios.csv) · [Banco](Prueba_17A/Prueba_17A_banco.zip) · [Tomo 7, revisión 011](Prueba_17A/CFB_GPT6_Chat_Acumulado_Volumen_07_011.pdf)
 
 **(Hecho por CFB y GPT-6)**
+
+
+## 26/12/2026 · N5 · 86.000 millones de neuronas al 75 % · concentración y reparto térmico
+
+**Mensaje literal de CFB:**
+> la prueva n5 seria con 86k millones de neuronas al 75% de uso no de modelo que venimos usando pero viendo este concentrado de energia en un sector da por entendido que llegamos al maximo de 37 C en algun pico horario de 24 horas so al tener un punto de referencia tan consentrado dedusco que al tener mas espasio o sea de casi 9k neuronas a mas cantidad el calor no se concentra se expande a lugares donde si esta mas refrigerado tenemos un error del 1 % por ahora
+
+## Prueba N5 — 86.000 millones de neuronas
+
+Claudio, ya está ejecutada la simulación de 24 horas a escala completa de población. Se representan las neuronas por sectores y grupos, mediante un modelo agregado, sin simular individualmente sus operaciones lógicas.
+
+Conservamos la distribución original del Tomo 1: piso 1 K1 30.000 millones, piso 2 K1 23.000 millones, piso 3 K1 16.000 millones, piso 4 K2 16.000 millones, piso 5 K3 990 millones y piso 6 K4 10 millones. Total de 86.000 millones, 64.500 millones activas, 21.500 millones en espera, 8.600 millones de grupos de diez, 36 sectores, dos hemisferios.
+
+### Lo que ocurrió en 24 horas
+
+Corriente supuesta | Pico concentrado sin intercambio | Pico con intercambio térmico | Energía diaria
+10 pA | 31,77 °C | 31,15 °C | 9,15 Wh
+20 pA | 34,72 °C | 33,21 °C | 17,31 Wh
+30 pA | 37,75 °C | 35,28 °C | 25,47 Wh
+100 pA | 58,95 °C | 49,75 °C | 82,58 Wh
+
+Con 30 pA, el sector concentrado alcanza 37,75 °C a las 18:00. El intercambio ideal reduce el máximo 2,47 °C con la misma energía. Todavía superamos 35 °C. Con 20 pA y el mismo intercambio, el máximo es 33,21 °C a las 23:52. A 31 °C exteriores constantes llega a 34,48 °C en 24 horas, pero con carga normal tendería a 35,74 °C si se prolongara. Por eso no podemos llamarlo estable indefinidamente.
+
+En el escenario de 20 pA, el cerebro consume 0,680 W, los auxiliares 0,041 W y en total 17,31 Wh diarios. El ritmo es de 73 pulsaciones y 15 respiraciones/minuto, con 3,5 L de agua reservada al cerebro. Las proyecciones por encima del límite son escenarios de estrés sin corte, no una autorización de funcionamiento. El siguiente paso sería simular el corte independiente y calor del resto del cuerpo.
+
+Tu deducción queda respaldada dentro del modelo. El calor puede repartirse; hay que comprobar que existan rutas físicas eficientes hacia las zonas refrigeradas y una forma de expulsar calor al ambiente. Las corrientes, la conductancia y la geometría térmica son hipotéticas. No conocemos todavía el consumo de una neurona física SMOSFET A/V. El 1 % sigue siendo un objetivo pendiente de medir durante transmisión, recuperación de información y operación prolongada.
+
+(Hecho por CFB y GPT-6)
+
+
+Parámetros y balance: población histórica del Tomo 1, p. 37; 510 mV, reposo al 10 % de la corriente activa, ambiente cíclico 27–31 °C, pico de carga P1-EI-S1 de 17:00 a 18:00. R térmica sectorial 80 K/W, C 3 J/K, intercambio ideal k=3. La carga global y el consumo se mantienen iguales entre escenarios comparados. Se ejecutaron 28 escenarios; diferencia numérica 0,000114 °C entre pasos de 5 y 1 s para el caso 30 pA con intercambio. Se contabiliza el calor almacenado y evacuado. No se estima error físico ni se valida el 1 % de pérdida de información. La carga normal de 20 pA a 31 °C exteriores constantes tendería a 35,74 °C; hace falta regulación autónoma para uso prolongado y modelar carga térmica externa del resto del cuerpo.
+
+[Informe con gráficos](Prueba_N5/Prueba_N5.pdf) · [Código](Prueba_N5/N5.py) · [Escenarios](Prueba_N5/Escenarios.csv) · [Banco con hojas CSV, curva y código](Prueba_N5/Prueba_N5_banco.zip) · [Tomo 7, revisión 012](Prueba_N5/CFB_GPT6_Chat_Acumulado_Volumen_07_012.pdf)
+
+**(Hecho por CFB y GPT-6)**
