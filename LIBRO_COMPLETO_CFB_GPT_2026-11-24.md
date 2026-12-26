@@ -16035,3 +16035,13 @@ Estado registrado: cierre de la etapa conceptual a propuesta de CFB, con investi
 [Acta de cierre con cuestiones pendientes](Cierre_K/Acta_de_cierre_ATOMOARKITECTURA_K.pdf) · [Acta editable](Cierre_K/Acta_de_cierre_ATOMOARKITECTURA_K.md) · [Tomo 8 — revisión 004 (20 páginas)](Cierre_K/CFB_GPT6_Chat_Acumulado_Volumen_08_004.pdf)
 
 **(Hecho por CFB y GPT-6)**
+
+
+---
+## 26 de diciembre de 2026 — respaldo de autorización de publicación íntegra
+
+- [Tomo 8 · revisión 005 (26 páginas, 20 páginas anteriores conservadas)](Publicacion_K/CFB_GPT6_Chat_Acumulado_Volumen_08_005.pdf)
+
+La autorización es expresa. La confirmación pública del cambio de visibilidad queda pendiente por bloqueo de inicio de sesión en GitHub.
+
+**Hecho por CFB y GPT-6**
