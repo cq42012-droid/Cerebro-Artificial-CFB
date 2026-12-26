@@ -1,5 +1,7 @@
 # ATOMOARKITECTURA K — Publicación íntegra autorizada
 
+**PUBLICACIÓN CONFIRMADA — 26 de diciembre de 2026.** CFB activó la visibilidad pública del repositorio original; se comprobó directamente en GitHub el estado `public`. El trabajo íntegro y su historial pueden consultarse en https://github.com/cq42012-droid/Cerebro-Artificial-CFB. Esta nota actualiza el estado de acceso; las declaraciones anteriores de privacidad se conservan como registros históricos.
+
 **Autor: Claudio Fransisco Bastida**  
 **Colaboración de la IA GPT-6**  
 **Contacto público: cq42012@gmail.com**
