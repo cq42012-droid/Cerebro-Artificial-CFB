@@ -1,0 +1,13 @@
+﻿fase,recuerdos_objeto,escena,casa,variante,modo,objetos,guardados_correctamente,no_completados,acciones_ok,acciones_erroneas,ciclos,caidas,roturas,deslizamientos_detectados,alertas_presion,correcciones,pedidos_ayuda
+primera,24,memoria_N1_manual_1,N1_manual,aprendido_retroalimentado,manual,12,12,0,48,0,0,0,0,2,0,2,0
+repeticion,24,memoria_N1_manual_2,N1_manual,aprendido_retroalimentado,manual,12,12,0,48,0,0,0,0,0,0,0,0
+cambio_friccion,24,memoria_N1_manual_3,N1_manual,aprendido_retroalimentado,manual,12,12,0,48,0,0,0,0,14,0,14,0
+primera,16,memoria_N2_automatico_1,N2_automatico,aprendido_retroalimentado,automatico,12,12,0,36,0,1,0,0,7,0,7,0
+repeticion,16,memoria_N2_automatico_2,N2_automatico,aprendido_retroalimentado,automatico,12,12,0,36,0,1,0,0,0,0,0,0
+cambio_friccion,16,memoria_N2_automatico_3,N2_automatico,aprendido_retroalimentado,automatico,12,12,0,36,0,1,0,0,10,0,10,0
+primera,24,memoria_N3_equipo_averiado_1,N3_equipo_averiado,aprendido_retroalimentado,manual,12,12,0,48,0,0,0,0,5,0,5,0
+repeticion,24,memoria_N3_equipo_averiado_2,N3_equipo_averiado,aprendido_retroalimentado,manual,12,12,0,48,0,0,0,0,0,0,0,0
+cambio_friccion,24,memoria_N3_equipo_averiado_3,N3_equipo_averiado,aprendido_retroalimentado,manual,12,12,0,48,0,0,0,0,13,0,13,0
+primera,24,memoria_N4_automatico_humedo_1,N4_automatico_humedo,aprendido_retroalimentado,automatico,12,12,0,48,0,1,0,0,5,0,5,0
+repeticion,24,memoria_N4_automatico_humedo_2,N4_automatico_humedo,aprendido_retroalimentado,automatico,12,12,0,48,0,1,0,0,0,0,0,0
+cambio_friccion,24,memoria_N4_automatico_humedo_3,N4_automatico_humedo,aprendido_retroalimentado,automatico,12,12,0,48,0,1,0,0,14,0,14,0

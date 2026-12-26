@@ -15931,3 +15931,50 @@ El antecedente de refrigeración integrada en semiconductores no constituye evid
 [Tomo 8, revisión 001](Tomo_08/CFB_GPT6_Chat_Acumulado_Volumen_08_001.pdf) · [Simulador de convección reproducible](Tomo_08/Simulador_conveccion.html)
 
 **(Hecho por CFB y GPT-6)**
+
+
+## 26/12/2026 · Prueba N6 · Aprendizaje observacional cotidiano
+
+**Mensaje literal de CFB:**
+> ok prueba emulasion n6 observar , aprendisage por si solo es una prueva que llevaria a la ia observar y aprender de un humano cosas cotidianas , lavar platos , secarlo , acomodarlos en su lugar segun el modelo de casa , ya saves que ahi casas que tienen sus lavaplatos automaticos otra las lavas a mano , esas acciones u ordenes terminan en cuanta presion deve aplicar a un plato , cubierto y como agarrarlos , no se si me ago entender ver que cnatidad deneuronas de un srebro de 86k millones de neuronas usando el 75 % y un remanente de uno 25% de neuroras como memorias o recuerdos de las acciones para info y repuesta rapida , me dejo explicar o lo complique del todo ?
+
+Claudio, te explicaste perfectamente. N6 corresponde al primer aprendizaje cotidiano mediante observación, memoria y corrección del propio agarre.
+
+1. Ejecuté la emulación con 86.000 millones de neuronas representadas mediante la arquitectura agrupada: 64.500 millones activas y 21.500 millones reservadas para memoria, es decir, 75 % y 25 %. Se conservan seis pisos, dos hemisferios, 36 sectores y grupos de diez.
+
+Piso | K | Total (millones) | Activas (millones) | Reserva (millones)
+1 | K1 | 30.000 | 22.500 | 7.500
+2 | K1 | 23.000 | 17.250 | 5.750
+3 | K1 | 16.000 | 12.000 | 4.000
+4 | K2 | 16.000 | 12.000 | 4.000
+5 | K3 | 990 | 742,5 | 247,5
+6 | K4 | 10 | 7,5 | 2,5
+Total | | 86.000 | 64.500 | 21.500
+
+K1 conserva la memoria temporal; K2, K3 y K4 contienen reservas de memoria para escritura, recuperación y aprendizaje. Para esta prueba el 25 % es una reserva arquitectónica hipotética, no una medición de las neuronas realmente necesarias. La recuperación de recuerdos debe respetar el límite total de actividad.
+
+2. Observación y aprendizaje. Generé demostraciones simbólicas en cuatro cocinas y probé cuatro cocinas distintas, con lavado manual, automático, lavavajillas averiado y lavavajillas que deja utensilios húmedos. El aprendiz dedujo nueve reglas de acción, ocho contextos de agarre según objeto húmedo o seco y los destinos observados. No se usaron vídeos reales ni se programó una IA visual. El simulador conoce las reglas de la cocina; el aprendiz aprende las transiciones observadas.
+
+3. Resultados en 480 objetos por variante.
+
+Variante | Guardados correctos | Caídas simuladas | Solicitudes de ayuda
+Fuerza fija | 340 / 480 (70,83 %) | 140 | 0
+Agarre aprendido sin realimentación | 340 / 480 (70,83 %) | 140 | 0
+Aprendizaje, memoria y sensores | 472 / 480 (98,33 %) | 0 | 8
+
+En la última variante se solicitaron ocho ayudas por vasos especialmente resbaladizos. No hubo roturas ni caídas simuladas con el sensor ideal de presión y deslizamiento. El 1,67 % sin completar no equivale a error físico ni a pérdida de información y no cumple un objetivo de menos de 1 % si contamos todos los objetos. En un diagnóstico aparte faltaba la ubicación del vaso; el emulador guardó los otros tres objetos y pidió indicaciones.
+
+4. Fuerza y presión. El plato se agarró por el borde; el vaso por el cuerpo; el cubierto por el mango. En el modelo, las medianas de fuerza seca/húmeda fueron 6,93/11,76 N para plato, 4,10/6,48 N para vaso, 1,23/2,05 N para cubierto y 5,87/9,65 N para cuenco. La presión del modelo es fuerza dividida por el área de contacto hipotética. Esos valores son exclusivamente parámetros del emulador, no instrucciones de agarre de objetos reales.
+
+5. Memoria y respuesta rápida. En un ensayo separado de 48 objetos, las correcciones bajaron de 19 en la primera ejecución a cero al repetir con los recuerdos conservados. Al reducir un 18 % la fricción simulada en los mismos objetos, volvió a corregir 51 veces y completó los 48. Esto demuestra una recuperación funcional de memoria en el emulador, no una latencia neuronal real.
+
+La N6 deja demostrado el flujo simbólico de observar, aprender, recordar, ejecutar y corregir. Sigue pendiente la observación de personas reales, la percepción visual, la física de una mano, la validación de temperaturas y energía durante el trabajo y el cálculo del número de neuronas que haría falta de verdad. No se han emulado individualmente 86.000 millones de neuronas.
+
+(Hecho por CFB y GPT-6)
+
+
+Se conserva la semilla, las 728 observaciones sintéticas de entrenamiento, los 121 escenarios de evaluación incl. diagnóstico, los intentos de agarre, ubicaciones y política aprendida; el ensayo adicional de memoria tiene 12 escenas, 48 objetos por fase. Verificada repetibilidad de CSV y JSON. El modelo emplea sensor ideal anticipado; no hay evidencia física de seguridad o fuerza real. La memoria persistente se representa con registros de acción, ubicación, identidad y estado húmedo/seco. El 98,33 % corresponde al porcentaje guardado en el simulador y el 1,67 % a abstenciones. Los recuentos neuronales se asignan según hipótesis de N5, sin ejecución de transistores ni cálculo de requerimiento neuronal real.
+
+[Informe](Prueba_N6/Prueba_N6.pdf) · [Banco completo, CSV y memoria](Prueba_N6/Prueba_N6_banco.zip) · [Código](Prueba_N6/N6.py) · [Resultados](Prueba_N6/Resumen.csv) · [Prueba de memoria](Prueba_N6/Memoria_repeticion.csv) · [Asignación](Prueba_N6/Asignacion_neuronal.csv) · [Sectores](Prueba_N6/Sectores.csv) · [Tomo 8, revisión 002](Prueba_N6/CFB_GPT6_Chat_Acumulado_Volumen_08_002.pdf)
+
+**(Hecho por CFB y GPT-6)**

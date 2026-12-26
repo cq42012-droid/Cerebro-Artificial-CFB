@@ -1,0 +1,10 @@
+﻿variante,modo,escenas,objetos,guardados_correctamente,no_completados,acciones_ok,acciones_erroneas,ciclos,caidas,roturas,deslizamientos_detectados,alertas_presion,correcciones,pedidos_ayuda,exito_pct
+fuerza_fija,manual,20,240,160,80,688,0,0,80,0,0,0,0,0,66.66666666666667
+fuerza_fija,automatico,20,240,180,60,670,0,20,60,0,0,0,0,0,75.0
+fuerza_fija,total,40,480,340,140,1358,0,20,140,0,0,0,0,0,70.83333333333333
+aprendido_sin_feedback,manual,20,240,158,82,644,0,0,82,0,0,0,0,0,65.83333333333333
+aprendido_sin_feedback,automatico,20,240,182,58,641,0,20,58,0,0,0,0,0,75.83333333333333
+aprendido_sin_feedback,total,40,480,340,140,1285,0,20,140,0,0,0,0,0,70.83333333333333
+aprendido_retroalimentado,manual,20,240,236,4,944,0,0,0,0,165,12,177,4,98.33333333333333
+aprendido_retroalimentado,automatico,20,240,236,4,826,0,20,0,0,109,15,124,4,98.33333333333333
+aprendido_retroalimentado,total,40,480,472,8,1770,0,20,0,0,274,27,301,8,98.33333333333333
