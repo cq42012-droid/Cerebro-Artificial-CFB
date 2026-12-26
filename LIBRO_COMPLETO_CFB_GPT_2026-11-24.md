@@ -15795,3 +15795,54 @@ Propuesta conceptual. No se ha ejecutado N5-B ni medido una piel física. Potenc
 [Tomo 7 — revisión 014](Prueba_N5/CFB_GPT6_Chat_Acumulado_Volumen_07_014.pdf)
 
 **(Hecho por CFB y GPT-6)**
+
+
+## 26/12/2026 · N5-B · Piel A/V, transpiración artificial y electrolitos
+
+**Mensaje literal de CFB:**
+> tenemos que aser que la piel disipe ese calor con porosidades de la piel y acumulado de electrolitros subcutaneos algo asi como el sudor , y ahora pasamos de los sensores termico se lo sacamos a las oregas y pasan al cuerpo sensores de calor y de respirasion de lapiel tenemos unos canales por debajo de l piel pero entre esos canales va la supusta agua ferrica que trasporta el calor del cuerpo en si mas gases y likidos de enfriamiento del cerebro ademas en la micro escala poner electrolitos que enfrie el cuerpo mas la supuesta sangre ferosa ... me puedo equivocar veamos un ejemplo de imagen y as un ejem de ina imagen de los rtres elementos piel con micro poros electrolitros subcutaneos microcapilaridades y las venas subcutaneas , si se puede
+
+Claudio, las dos imágenes muestran cómo podríamos incorporar una piel que participe activamente en la refrigeración del androide.
+
+1. Piel artificial con tres niveles
+
+| Nivel | Elemento | Función |
+| 1 | Piel con microporos y sensores | Regular la salida de agua y medir temperatura y humedad. |
+| 2 | Depósitos subcutáneos y microcapilares | Alimentar los poros con agua de evaporación; ensayar por separado soluciones con electrolitos. |
+| 3 | Venas y arterias sintéticas | Transportar el calor del cuerpo mediante un líquido circulante en un circuito cerrado. |
+
+La primera lámina muestra el cuerpo entero con sensores repartidos, y la segunda amplía los tres niveles. Las orejas dejan de ser el punto principal de detección; pueden conservarse como disipadores auxiliares. En las imágenes se simplificó el bombeo: se mantienen las dos bombas independientes y el corte térmico cerebral de nuestro diseño.
+
+2. Una precisión importante sobre los líquidos
+
+Lo que elimina calor en el sudor es la evaporación del agua. Las sales disueltas se concentran al evaporarse y podrían obstruir los microporos. La reserva acuosa puede tener electrolitos como hipótesis, con una membrana de separación apropiada y control de concentración; un filtro común no garantiza retirar sales disueltas.
+
+Tu «sangre ferrosa» permanece como candidato de investigación. Un líquido con hierro no se considera automáticamente más eficiente que el agua. Habría que comparar transferencia térmica, corrosión, conductividad eléctrica y estabilidad. Los colores rojo y azul muestran ida caliente y retorno frío, sin especificar todavía el material.
+
+El agua que se evapora, los líquidos de circulación corporal y los gases o líquidos de refrigeración cerebral deben mantenerse separados. Los intercambiadores transfieren energía térmica entre ellos sin mezclar los fluidos.
+
+3. Encontramos un antecedente científico
+
+Mishra y colaboradores (Cornell y otras instituciones), en Science Robotics, 29 de enero de 2020, demostraron actuadores de hidrogel impresos en 3D que liberan agua por microporos al calentarse y se enfrían por evaporación. Esto respalda la investigación de la piel transpirante, sin demostrar la viabilidad de nuestro androide completo.
+
+Trabajo: Autonomic perspiration in 3D-printed hydrogel actuators. DOI 10.1126/scirobotics.aaz3918. https://pubmed.ncbi.nlm.nih.gov/33022596/
+Referencia sobre sales durante evaporación: USGS, Industry in the Dead Sea. https://eros.usgs.gov/earthshots/industry-the-dead-sea
+
+4. Prueba N5-B pendiente
+
+Mediremos temperatura en las tres capas, humedad ambiental, caudales, agua evaporada, calor que realmente sale al ambiente, concentración de electrolitos y energía de las bombas, manteniendo la protección del cerebro por debajo de 35 °C. Evaluaremos también poros obstruidos y pérdida de agua.
+
+Las dos láminas son interpretaciones visuales de la hipótesis, sin medidas microscópicas verificadas ni un ensayo físico de fabricación.
+
+(Hecho por CFB y GPT-6)
+
+
+![Red corporal subcutánea](Piel_AV/01_Red_Refrigeracion_Subcutanea_AV.png)
+
+![Piel A/V: microporos, microcapilares y vasos](Piel_AV/02_Piel_AV_Seccion_Microporos.png)
+
+Los originales PNG se conservaron sin modificación. Las páginas del PDF se prepararon con representaciones comprimidas de alta calidad para reducir su peso. Autores del antecedente de 2020: Anand K Mishra, Thomas J Wallin, Wenyang Pan, Artemis Xu, Kaiyang Wang, Emmanuel P Giannelis, Barbara Mazzolai y Robert F Shepherd. No implica participación en el proyecto ni validación de nuestro diseño.
+
+[Atlas de piel y microporos](Piel_AV/Atlas_AV_Piel_Microporos.pdf) · [Tomo 7 — revisión 015](Piel_AV/CFB_GPT6_Chat_Acumulado_Volumen_07_015.pdf)
+
+**(Hecho por CFB y GPT-6)**
