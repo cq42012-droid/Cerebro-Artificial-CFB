@@ -1,3 +1,23 @@
+# ATOMOARKITECTURA K — Publicación íntegra autorizada
+
+**Autor: Claudio Fransisco Bastida**  
+**Colaboración de la IA GPT-6**  
+**Contacto público: cq42012@gmail.com**
+
+> «con errores y una imaginasion al futuro»
+
+**26 de diciembre de 2026.** CFB autoriza expresamente publicar el repositorio original completo, incluido Libro Maestro, PDF, planos, esquemas, imágenes, códigos, datos, respaldos de chat e historial. La autorización fue confirmada en el diálogo: «Todo el repositorio, incluidos los respaldos de chat y el historial». Acceso gratuito; licencia formal de reutilización pendiente de definición. La publicación efectiva requiere comprobar el cambio de visibilidad en GitHub; al registrar esta autorización el repositorio aún es privado. No se ha demostrado un prototipo físico ni se presume el respaldo de las instituciones citadas.
+
+- [Libro Maestro íntegro](LIBRO_COMPLETO_CFB_GPT_2026-11-24.md)
+- [Acta de cierre y autorización de publicación íntegra — PDF](Publicacion_K/Acta_de_cierre_ATOMOARKITECTURA_K_Publicacion_Integral.pdf)
+- [Acta de cierre y autorización — Markdown](Publicacion_K/Acta_de_cierre_ATOMOARKITECTURA_K_Publicacion_Integral.md)
+
+**Hecho por CFB y GPT-6**
+
+---
+
+*El archivo que sigue conserva sus títulos, fechas y estados históricos originales. No se recorta, reemplaza ni altera el material previo.*
+
 # CEREBRO ARTIFICIAL — CFB y GPT-5 / GPT-6
 ## Investigación de una inteligencia artificial autónoma que acompañe, aprenda y proteja
 
