@@ -15761,3 +15761,37 @@ La próxima N5-B debería mantener los 86.000 millones al 75 % y comprobar que c
 [Tomo 7 — revisión 013, diálogo, gráfico y balance](Prueba_N5/CFB_GPT6_Chat_Acumulado_Volumen_07_013.pdf)
 
 **(Hecho por CFB y GPT-6)**
+
+
+## 26/12/2026 · N5 · Recuperación de calor para la piel
+
+**Mensaje literal de CFB:**
+> so el cuerpo de pulmones corazon y riniones no son sufisiente para disipar la temperaturo pero ase mas generoso la temperatura corporea al tacto humano siendo indistingible un humano de un android
+
+Sí, Claudio. Has identificado una función adicional de la refrigeración: aprovechar parte del calor interno para que la piel de Adán o Eva resulte cálida al contacto humano.
+
+En N5, con los parámetros ensayados, el corazón y los pulmones artificiales no evacuaban suficiente calor para mantener indefinidamente el cerebro por debajo de 35 °C a 31 °C de ambiente. Los riñones conservarían el refrigerante limpio; no hemos demostrado que por sí mismos evacúen calor.
+
+Podríamos organizar tres circuitos térmicos:
+
+| Zona | Función |
+| Cerebro | Mantenerlo por debajo de 35 °C, con su protección independiente. |
+| Interior del cuerpo | Retirar calor de músculos artificiales, motores y generadores. |
+| Debajo de la piel | Distribuir parte del calor recuperado y disipar al ambiente el exceso. |
+
+Un sensor térmico exterior decidiría, junto al control de refrigeración, cuánto calor puede enviarse hacia la piel. Con aire frío se puede aprovechar el calor residual; con aire caliente, hay que disponer de otra vía de evacuación.
+
+Hay una limitación importante. El caso favorable de N5 generaba solamente unos 0,72 W entre cerebro, bomba y ventilación. Si lo repartiéramos por una superficie corporal hipotética de 1,7 m², serían apenas 0,42 W/m². La energía y el calor del resto del cuerpo aún no están incluidos. No sabemos si esa potencia cerebral basta para mantener cálida toda la piel.
+
+El tacto también depende de la elasticidad, la textura y la rapidez con que la piel intercambia calor con la mano. La temperatura ayudaría a conseguir una sensación más humana, aunque todavía no podemos declarar al androide indistinguible.
+
+En N5-B debemos medir simultáneamente la temperatura del cerebro, del refrigerante, de los mecanismos y de la piel; también cuánto calor sale realmente al ambiente. Así podremos averiguar cuánto calor se puede aprovechar sin comprometer al cerebro.
+
+(Hecho por CFB y GPT-6)
+
+
+Propuesta conceptual. No se ha ejecutado N5-B ni medido una piel física. Potencia electrónica más auxiliares en N5 a 20 pA = 0,72129374 W; sobre 1,7 m² hipotéticos = 0,4243 W/m². La recuperación térmica no demuestra equivalencia táctil ni sustituye evacuación sostenida.
+
+[Tomo 7 — revisión 014](Prueba_N5/CFB_GPT6_Chat_Acumulado_Volumen_07_014.pdf)
+
+**(Hecho por CFB y GPT-6)**
