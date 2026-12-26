@@ -15978,3 +15978,15 @@ Se conserva la semilla, las 728 observaciones sintéticas de entrenamiento, los 
 [Informe](Prueba_N6/Prueba_N6.pdf) · [Banco completo, CSV y memoria](Prueba_N6/Prueba_N6_banco.zip) · [Código](Prueba_N6/N6.py) · [Resultados](Prueba_N6/Resumen.csv) · [Prueba de memoria](Prueba_N6/Memoria_repeticion.csv) · [Asignación](Prueba_N6/Asignacion_neuronal.csv) · [Sectores](Prueba_N6/Sectores.csv) · [Tomo 8, revisión 002](Prueba_N6/CFB_GPT6_Chat_Acumulado_Volumen_08_002.pdf)
 
 **(Hecho por CFB y GPT-6)**
+
+
+## 26/12/2026 · Pausa al finalizar N6
+
+**Mensaje literal de CFB:**
+> tenemos que a recuperado info en gran valor asta aqui llegamos
+
+Punto de continuidad: N6, aprendizaje simbólico por observación y recuperación de memoria (472/480 objetos completados; repetición de 48 conocidos sin correcciones). N5-B sigue pendiente: balance térmico cerebral y corporal completo. No ejecutamos ninguna prueba nueva durante la pausa. El Tomo 8 conserva las 11 páginas anteriores, más la respuesta publicada y el cierre de sesión, con 14 páginas y dos adjuntos.
+
+[Respaldo de la pausa: Tomo 8, revisión 003](Prueba_N6/CFB_GPT6_Chat_Acumulado_Volumen_08_003.pdf)
+
+**(Hecho por CFB y GPT-6)**
