@@ -15713,3 +15713,51 @@ Parámetros y balance: población histórica del Tomo 1, p. 37; 510 mV, reposo a
 [Informe con gráficos](Prueba_N5/Prueba_N5.pdf) · [Código](Prueba_N5/N5.py) · [Escenarios](Prueba_N5/Escenarios.csv) · [Banco con hojas CSV, curva y código](Prueba_N5/Prueba_N5_banco.zip) · [Tomo 7, revisión 012](Prueba_N5/CFB_GPT6_Chat_Acumulado_Volumen_07_012.pdf)
 
 **(Hecho por CFB y GPT-6)**
+
+
+## 26/12/2026 · N5 · Revisión del balance térmico y consumo unitario
+
+**Mensaje literal de CFB:**
+> entonces si me das la razon tendremos un calor pero no demostramos su evaporasion si no una distribusion mas amplia asta una refrigerasion aseptable so que nos llevo a tan alto consumo y temperatura si solo trabajaron 9k neuronas y llevamos a mas neuronas a disipar el calor ?
+
+Sí, Claudio. Encontraste una diferencia que debemos corregir antes de continuar. Conseguimos repartir el calor y reducir la temperatura máxima, pero todavía no demostramos una refrigeración permanente por evacuación o evaporación.
+
+1. ¿Por qué el banco de casi 9.000 neuronas generaba tanto calor?
+
+En N4 había 8.580 neuronas, de las cuales 6.435 estaban activas. Era un banco de pruebas macroscópico. En N5 cambiamos a una corriente microscópica hipotética.
+
+Concepto | N4 | N5 (20 pA)
+Neuronas totales | 8.580 | 86.000 millones
+Neuronas activas | 6.435 | 64.500 millones
+Potencia cerebral | 0,254 W | 0,680 W
+Potencia media por neurona | 29,55 µW | 7,905 pW
+Consumo con refrigeración en 24 h | 7,08 Wh | 17,31 Wh
+
+En N5 supusimos un consumo medio por neurona unas 3,74 millones de veces menor. Esa es la razón por la que el consumo total apenas se multiplicó por 2,68 en el cerebro, aunque la población fue más de diez millones de veces mayor. Aún no hemos demostrado que el cuerpo X y el núcleo puedan operar con esa corriente. Las condiciones térmicas de los dos bancos también eran diferentes.
+
+2. ¿Adónde fue el calor?
+
+En N5, a 20 pA, se aportaron 62,32 kJ en 24 horas.
+
+Destino | Energía | Porcentaje
+Almacenado en agua, soporte y sectores | 59,43 kJ | 95,37 %
+Evacuado neto al ambiente | 2,89 kJ | 4,63 %
+
+Los 3,5 litros de refrigerante y el resto de la estructura absorbieron gran parte de esa energía. Los sectores vecinos pueden ayudar a repartir el calor; las neuronas activas también lo generan. No se simuló evaporación de refrigerante. El intercambio interno tampoco destruye energía.
+
+3. La diferencia fundamental
+
+En la comparación a 30 pA mantuvimos exactamente el mismo consumo diario de 25,47 Wh. El pico bajó de 37,75 a 35,28 °C al permitir el intercambio entre sectores. Cambió la distribución del calor, no su generación.
+
+A 20 pA y ambiente de 31 °C constante, el modelo proyecta 34,48 °C tras 24 horas y 35,74 °C al llegar al equilibrio. Por eso una buena temperatura inicial no demuestra autonomía térmica.
+
+La próxima N5-B debería mantener los 86.000 millones al 75 % y comprobar que corazón, pulmones, piel y orejas expulsan al exterior tanto calor como genera el cerebro, sin superar 35 °C durante el funcionamiento prolongado. Si ensayamos enfriamiento evaporativo, debemos contabilizar la pérdida y recuperación del líquido. El calor del resto del cuerpo queda pendiente.
+
+(Hecho por CFB y GPT-6)
+
+
+**Control de cuentas.** Factor de población N5/N4 = 10.023.310, factor de reducción de potencia electrónica media por unidad = 3.738.083, factor de potencia cerebral total = 2,6814. N4 usa potencia de banco macro y N5 usa corriente de 20 pA activa y 2 pA en espera. La comparación no prueba miniaturización. La salida neta de 2,8869 kJ y el almacenamiento de 59,4329 kJ son resultados del modelo, no de un ensayo físico. N5-B todavía pendiente.
+
+[Tomo 7 — revisión 013, diálogo, gráfico y balance](Prueba_N5/CFB_GPT6_Chat_Acumulado_Volumen_07_013.pdf)
+
+**(Hecho por CFB y GPT-6)**
